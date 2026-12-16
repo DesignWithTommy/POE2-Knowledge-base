@@ -1,0 +1,32 @@
+# Bloodrite Guard
+source: https://www.poe2wiki.net/wiki/Bloodrite_Guard
+last_edit: 2025-01-29T02:30:58Z
+status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
+categories: Act 3 monsters, Monsters, Normal monsters, Trial monsters
+
+{{MonsterBox
+| name = Bloodrite Guard
+| rarity = Normal
+| image = 
+| imagealt =
+| level = 
+| location = Temple of Kopec, The Trial of Chaos
+| resistance = 
+| weakness = 
+| damage = 
+| skill =
+| modifier =
+| aura = 
+| quest =
+}}
+Bloodrite Guard is a monster located in Temple of Kopec in Act 3. It is also found in The Trial of Chaos.
+
+## Skills
+## Version history
+{{Version history table header}}
+{{Version history table row|0.1.0|
+* Introduced to the game.
+}}
+{{Version history table end}}
+
+{{Navbox Monsters}}

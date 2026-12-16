@@ -1,0 +1,24 @@
+# Ancient Rune of Mechanism
+source: https://www.poe2wiki.net/wiki/Ancient_Rune_of_Mechanism
+last_edit: 2026-12-16T03:04:55Z
+categories: Base items, Items without a release version, Runes
+
+{{Item
+|name = Ancient Rune of Mechanism
+|class_id = SoulCore
+|rarity_id = normal
+|metadata_id = Metadata/Items/SoulCores/RuneOfTheAncients29
+|size_x = 1
+|size_y = 1
+|tags = rune, default
+|drop_level = 12
+|required_level = 30
+|help_text = Place into an empty Augment Socket in a Weapon or Armour to apply its effect to that item. Once socketed it cannot be retrieved but can be replaced by other Augment items.
+|augment_limit = 1
+|augment_stat_text = Traps: Traps have 15% Surpassing Chance to Rearm
+|augment_stat_text_bonded = Traps: 20% increased Impale Magnitude
+|augment_type = Rune
+|augment_type_id = Rune
+|stack_size = 10
+|stack_size_currency_tab = 5000
+}}

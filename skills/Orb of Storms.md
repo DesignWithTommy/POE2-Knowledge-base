@@ -1,0 +1,375 @@
+# Orb of Storms
+source: https://www.poe2wiki.net/wiki/Orb_of_Storms
+last_edit: 2026-12-09T17:11:05Z
+status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
+categories: AoE skill gems, Base items, Chaining skill gems, Duration skill gems, Intelligence skill gems, Item tables without results, Lightning skill gems, Orb skill gems, Remnant skill gems, Repeatable skill gems, Spell skill gems, Sustained skill gems
+
+{{Item
+|rarity_id                               = normal
+|name                                    = Orb of Storms
+|class_id                                = Active Skill Gem
+|size_x                                  = 1
+|size_y                                  = 1
+|tags                                    = up_to_level_8_gem, gem, default
+|metadata_id                             = Metadata/Items/Gems/SkillGemOrbOfStorms
+|help_text                               = Skills can be managed in the Skills Panel.
+|intelligence_percent                    = 100
+|gem_tags                                = Spell, AoE, Sustained, Lightning, Duration, Chaining, Orb, Remnant, Repeatable
+|gem_tier                                = 3
+|skill_id                                = OrbOfStormsPlayer
+|gem_description                         = Create an Orb of electricity that fires Chaining Lightning bolts at nearby enemies. The Orb leaves behind a Lightning Infusion Remnant when it expires.
+|active_skill_name                       = Orb of Storms
+|cast_time                               = 0.8
+|static_cost_types                       = Mana
+|quality_type1_weight                    = 1
+|quality_type1_stat_text                 = Chains +(0.15-3) times
+|quality_type1_breakpoints               = 6.666666666666667
+|quality_type1_stat1_id                  = number_of_chains
+|quality_type1_stat1_value               = 150
+|static_critical_strike_chance           = 10
+|static_damage_multiplier                = 100
+|static_attack_speed_multiplier          = 100
+|static_duration                         = 12
+|static_stat1_id                         = active_skill_base_area_of_effect_radius
+|static_stat1_value                      = 56
+|static_stat2_id                         = arc_chain_distance
+|static_stat2_value                      = 35
+|static_stat3_id                         = can_perform_skill_while_moving
+|static_stat3_value                      = 1
+|static_stat4_id                         = damage_cannot_be_reflected_or_leech_if_used_by_other_object
+|static_stat4_value                      = 1
+|static_stat5_id                         = disable_visual_hit_effect
+|static_stat5_value                      = 1
+|static_stat6_id                         = movement_speed_+%_final_while_performing_action
+|static_stat6_value                      = -70
+|static_stat7_id                         = movement_speed_acceleration_+%_per_second_while_performing_action
+|static_stat7_value                      = 160
+|static_stat8_id                         = movement_speed_while_performing_action_locked_duration_%
+|static_stat8_value                      = 50
+|static_stat9_id                         = orb_of_storms_maximum_placement_range_%
+|static_stat9_value                      = 75
+|static_stat10_id                        = orb_of_storms_minimum_placement_range_%
+|static_stat10_value                     = 25
+|static_stat11_id                        = skill_can_add_multiple_charges_per_action
+|static_stat11_value                     = 1
+|static_stat12_id                        = orb_of_storms_base_bolt_frequency_ms
+|static_stat12_value                     = 4000
+|static_stat13_id                        = active_skill_base_secondary_area_of_effect_radius
+|static_stat13_value                     = 36
+|static_stat14_id                        = base_skill_effect_duration
+|static_stat14_value                     = 12000
+|static_stat15_id                        = orb_of_storms_base_maximum_number_of_orbs
+|static_stat15_value                     = 1
+|static_stat16_id                        = orb_of_storms_maximum_number_of_hits
+|static_stat16_value                     = 6
+|stat_text                               = Deals (1-14) to (8-260) Lightning Damage
+Chains (3-5) times
+Fires a bolt every 4 seconds, and when you
+cast a Spell near the Orb
+Orb radius is 3.6 metres
+Orb duration is 12 seconds
+Limit 1 Orb of Storms
+Orb expires after firing 6 bolts
+|level1                                  = 1
+|level1_level_requirement                = 0
+|level1_intelligence_requirement         = 0
+|level1_cost_amounts                     = 12
+|level1_stat_text                        = Deals 1 to 8 Lightning Damage
+Chains 3 times
+|level1_stat1_id                         = spell_minimum_base_lightning_damage
+|level1_stat1_value                      = 1
+|level1_stat2_id                         = spell_maximum_base_lightning_damage
+|level1_stat2_value                      = 8
+|level1_stat3_id                         = number_of_chains
+|level1_stat3_value                      = 3
+|level2                                  = 2
+|level2_level_requirement                = 3
+|level2_intelligence_requirement         = 9
+|level2_cost_amounts                     = 14
+|level2_stat_text                        = Deals 1 to 11 Lightning Damage
+Chains 3 times
+|level2_stat1_id                         = spell_minimum_base_lightning_damage
+|level2_stat1_value                      = 1
+|level2_stat2_id                         = spell_maximum_base_lightning_damage
+|level2_stat2_value                      = 11
+|level2_stat3_id                         = number_of_chains
+|level2_stat3_value                      = 3
+|level3                                  = 3
+|level3_level_requirement                = 6
+|level3_intelligence_requirement         = 14
+|level3_cost_amounts                     = 17
+|level3_stat_text                        = Deals 1 to 15 Lightning Damage
+Chains 3 times
+|level3_stat1_id                         = spell_minimum_base_lightning_damage
+|level3_stat1_value                      = 1
+|level3_stat2_id                         = spell_maximum_base_lightning_damage
+|level3_stat2_value                      = 15
+|level3_stat3_id                         = number_of_chains
+|level3_stat3_value                      = 3
+|level4                                  = 4
+|level4_level_requirement                = 10
+|level4_intelligence_requirement         = 21
+|level4_cost_amounts                     = 20
+|level4_stat_text                        = Deals 1 to 19 Lightning Damage
+Chains 3 times
+|level4_stat1_id                         = spell_minimum_base_lightning_damage
+|level4_stat1_value                      = 1
+|level4_stat2_id                         = spell_maximum_base_lightning_damage
+|level4_stat2_value                      = 19
+|level4_stat3_id                         = number_of_chains
+|level4_stat3_value                      = 3
+|level5                                  = 5
+|level5_level_requirement                = 14
+|level5_intelligence_requirement         = 28
+|level5_cost_amounts                     = 23
+|level5_stat_text                        = Deals 1 to 25 Lightning Damage
+Chains 3 times
+|level5_stat1_id                         = spell_minimum_base_lightning_damage
+|level5_stat1_value                      = 1
+|level5_stat2_id                         = spell_maximum_base_lightning_damage
+|level5_stat2_value                      = 25
+|level5_stat3_id                         = number_of_chains
+|level5_stat3_value                      = 3
+|level6                                  = 6
+|level6_level_requirement                = 18
+|level6_intelligence_requirement         = 35
+|level6_cost_amounts                     = 26
+|level6_stat_text                        = Deals 2 to 30 Lightning Damage
+Chains 3 times
+|level6_stat1_id                         = spell_minimum_base_lightning_damage
+|level6_stat1_value                      = 2
+|level6_stat2_id                         = spell_maximum_base_lightning_damage
+|level6_stat2_value                      = 30
+|level6_stat3_id                         = number_of_chains
+|level6_stat3_value                      = 3
+|level7                                  = 7
+|level7_level_requirement                = 22
+|level7_intelligence_requirement         = 41
+|level7_cost_amounts                     = 30
+|level7_stat_text                        = Deals 2 to 37 Lightning Damage
+Chains 3 times
+|level7_stat1_id                         = spell_minimum_base_lightning_damage
+|level7_stat1_value                      = 2
+|level7_stat2_id                         = spell_maximum_base_lightning_damage
+|level7_stat2_value                      = 37
+|level7_stat3_id                         = number_of_chains
+|level7_stat3_value                      = 3
+|level8                                  = 8
+|level8_level_requirement                = 26
+|level8_intelligence_requirement         = 48
+|level8_cost_amounts                     = 34
+|level8_stat_text                        = Deals 2 to 44 Lightning Damage
+Chains 4 times
+|level8_stat1_id                         = spell_minimum_base_lightning_damage
+|level8_stat1_value                      = 2
+|level8_stat2_id                         = spell_maximum_base_lightning_damage
+|level8_stat2_value                      = 44
+|level8_stat3_id                         = number_of_chains
+|level8_stat3_value                      = 4
+|level9                                  = 9
+|level9_level_requirement                = 31
+|level9_intelligence_requirement         = 57
+|level9_cost_amounts                     = 39
+|level9_stat_text                        = Deals 3 to 53 Lightning Damage
+Chains 4 times
+|level9_stat1_id                         = spell_minimum_base_lightning_damage
+|level9_stat1_value                      = 3
+|level9_stat2_id                         = spell_maximum_base_lightning_damage
+|level9_stat2_value                      = 53
+|level9_stat3_id                         = number_of_chains
+|level9_stat3_value                      = 4
+|level10                                 = 10
+|level10_level_requirement               = 36
+|level10_intelligence_requirement        = 65
+|level10_cost_amounts                    = 44
+|level10_stat_text                       = Deals 3 to 62 Lightning Damage
+Chains 4 times
+|level10_stat1_id                        = spell_minimum_base_lightning_damage
+|level10_stat1_value                     = 3
+|level10_stat2_id                        = spell_maximum_base_lightning_damage
+|level10_stat2_value                     = 62
+|level10_stat3_id                        = number_of_chains
+|level10_stat3_value                     = 4
+|level11                                 = 11
+|level11_level_requirement               = 41
+|level11_intelligence_requirement        = 74
+|level11_cost_amounts                    = 49
+|level11_stat_text                       = Deals 4 to 73 Lightning Damage
+Chains 4 times
+|level11_stat1_id                        = spell_minimum_base_lightning_damage
+|level11_stat1_value                     = 4
+|level11_stat2_id                        = spell_maximum_base_lightning_damage
+|level11_stat2_value                     = 73
+|level11_stat3_id                        = number_of_chains
+|level11_stat3_value                     = 4
+|level12                                 = 12
+|level12_level_requirement               = 46
+|level12_intelligence_requirement        = 82
+|level12_cost_amounts                    = 55
+|level12_stat_text                       = Deals 4 to 85 Lightning Damage
+Chains 4 times
+|level12_stat1_id                        = spell_minimum_base_lightning_damage
+|level12_stat1_value                     = 4
+|level12_stat2_id                        = spell_maximum_base_lightning_damage
+|level12_stat2_value                     = 85
+|level12_stat3_id                        = number_of_chains
+|level12_stat3_value                     = 4
+|level13                                 = 13
+|level13_level_requirement               = 52
+|level13_intelligence_requirement        = 92
+|level13_cost_amounts                    = 62
+|level13_stat_text                       = Deals 5 to 98 Lightning Damage
+Chains 4 times
+|level13_stat1_id                        = spell_minimum_base_lightning_damage
+|level13_stat1_value                     = 5
+|level13_stat2_id                        = spell_maximum_base_lightning_damage
+|level13_stat2_value                     = 98
+|level13_stat3_id                        = number_of_chains
+|level13_stat3_value                     = 4
+|level14                                 = 14
+|level14_level_requirement               = 58
+|level14_intelligence_requirement        = 103
+|level14_cost_amounts                    = 69
+|level14_stat_text                       = Deals 6 to 114 Lightning Damage
+Chains 4 times
+|level14_stat1_id                        = spell_minimum_base_lightning_damage
+|level14_stat1_value                     = 6
+|level14_stat2_id                        = spell_maximum_base_lightning_damage
+|level14_stat2_value                     = 114
+|level14_stat3_id                        = number_of_chains
+|level14_stat3_value                     = 4
+|level15                                 = 15
+|level15_level_requirement               = 64
+|level15_intelligence_requirement        = 113
+|level15_cost_amounts                    = 77
+|level15_stat_text                       = Deals 7 to 131 Lightning Damage
+Chains 5 times
+|level15_stat1_id                        = spell_minimum_base_lightning_damage
+|level15_stat1_value                     = 7
+|level15_stat2_id                        = spell_maximum_base_lightning_damage
+|level15_stat2_value                     = 131
+|level15_stat3_id                        = number_of_chains
+|level15_stat3_value                     = 5
+|level16                                 = 16
+|level16_level_requirement               = 66
+|level16_intelligence_requirement        = 116
+|level16_cost_amounts                    = 86
+|level16_stat_text                       = Deals 8 to 151 Lightning Damage
+Chains 5 times
+|level16_stat1_id                        = spell_minimum_base_lightning_damage
+|level16_stat1_value                     = 8
+|level16_stat2_id                        = spell_maximum_base_lightning_damage
+|level16_stat2_value                     = 151
+|level16_stat3_id                        = number_of_chains
+|level16_stat3_value                     = 5
+|level17                                 = 17
+|level17_level_requirement               = 72
+|level17_intelligence_requirement        = 126
+|level17_cost_amounts                    = 95
+|level17_stat_text                       = Deals 9 to 173 Lightning Damage
+Chains 5 times
+|level17_stat1_id                        = spell_minimum_base_lightning_damage
+|level17_stat1_value                     = 9
+|level17_stat2_id                        = spell_maximum_base_lightning_damage
+|level17_stat2_value                     = 173
+|level17_stat3_id                        = number_of_chains
+|level17_stat3_value                     = 5
+|level18                                 = 18
+|level18_level_requirement               = 78
+|level18_intelligence_requirement        = 137
+|level18_cost_amounts                    = 105
+|level18_stat_text                       = Deals 10 to 198 Lightning Damage
+Chains 5 times
+|level18_stat1_id                        = spell_minimum_base_lightning_damage
+|level18_stat1_value                     = 10
+|level18_stat2_id                        = spell_maximum_base_lightning_damage
+|level18_stat2_value                     = 198
+|level18_stat3_id                        = number_of_chains
+|level18_stat3_value                     = 5
+|level19                                 = 19
+|level19_level_requirement               = 84
+|level19_intelligence_requirement        = 147
+|level19_cost_amounts                    = 117
+|level19_stat_text                       = Deals 12 to 227 Lightning Damage
+Chains 5 times
+|level19_stat1_id                        = spell_minimum_base_lightning_damage
+|level19_stat1_value                     = 12
+|level19_stat2_id                        = spell_maximum_base_lightning_damage
+|level19_stat2_value                     = 227
+|level19_stat3_id                        = number_of_chains
+|level19_stat3_value                     = 5
+|level20                                 = 20
+|level20_level_requirement               = 90
+|level20_intelligence_requirement        = 157
+|level20_cost_amounts                    = 129
+|level20_stat_text                       = Deals 14 to 260 Lightning Damage
+Chains 5 times
+|level20_stat1_id                        = spell_minimum_base_lightning_damage
+|level20_stat1_value                     = 14
+|level20_stat2_id                        = spell_maximum_base_lightning_damage
+|level20_stat2_value                     = 260
+|level20_stat3_id                        = number_of_chains
+|level20_stat3_value                     = 5
+|skill_icon                              = Orb of Storms
+|release_version                         = 0.1.0
+}}
+Orb of Storms is a lightning spell skill that creates a stationary orb that hits nearby enemies with chaining lightning bolts periodically or when the user casts a spell while within its area. When the orb expires, it leaves behind a Lightning Infusion.
+
+## Skill functions and interactions
+## Gem level progression
+{{Skill progression
+|c1_abbr              = Lightning
+Damage
+  |c1_header          = Deals x to y Lightning Damage
+  |c1_pattern_extract = Deals (%d+) to (%d+) Lightning Damage
+  |c1_pattern_value   = %d&nbsp;to&nbsp;%d
+|c2_abbr              = Chains
+  |c2_header          = Chains x times
+  |c2_pattern_extract = Chains (%d+) times
+  |c2_pattern_value   = %d
+}}
+
+## Recommended support gems
+{{Recommended support gems
+|t1_1 = Chain I
+|t1_2 = Overabundance I
+|t1_3 = Prolonged Duration I
+|t2_1 = Considered Casting
+|t2_2 = Mana Flare
+|t2_3 = Shock Conduction
+|t3_1 = Harmonic Remnants II
+|t3_2 = Neural Overload
+|t3_3 = Zenith II
+|t4_1 = Lightning Exposure
+|t4_2 = Overabundance II
+|t5_1 = Chain III
+|t5_2 = Lightning Mastery
+}}
+
+{{Item acquisition}}
+
+{{Alternate skill effect list}}
+
+## Version history
+{{Version history table header}}
+{{Version history table row|1.0.0|
+* Now offered as a Tier 5 Skill Gem (previously Tier 3).
+* Infusions generated with Living Bomb, Frost Bomb and Orb of Storms are now automatically collected by the caster, no matter how far away they are.
+}}
+{{Version history table row|0.3.0c|
+* Fixed an issue preventing Orb of Storms and Solar Orb from being supported by Unleash. These skills are still unintentionally unable to be supported by Spell Echo and Spell Cascade — this will be fixed at a later date.
+}}
+{{Version history table row|0.3.0|
+* The base damage scaling of all player spell and secondary damage skills has been tweaked to scale better in the late game.
+* Orb of Storms: Now triggers from casting any spell in its radius (previously only lightning spells, but incorrectly described as all lightning skills). It now creates a Lightning Infusion Remnant if all of its bolts are used up or its duration expires. It now has a maximum of 6 bolts at all Gem levels (previously 12–29 at Gem levels 3–20). It now has a base radius of 3.6 metres (previously 2.8 metres). It now deals 1–15 damage at gem level 3 (previously 4–12), scaling up to 14–260 damage at gem level 20 (previously 63–190). Now fires a bolt every 4 seconds, and when you use a Lightning Skill near the Orb (previously every 3.4-2.55 seconds at Gem levels 3-20). Orb duration is now 12 seconds (previously 10).
+* Added "Remnant" gem tag. {{undocumented}}
+}}
+{{Version history table row|0.2.0|
+* Many Skills have had their base damage and/or damage growth per level rebalanced. Most of these changes are not specifically mentioned below as the changes are too widespread.
+}}
+{{Version history table row|0.1.0|
+* Introduced to the game.
+}}
+{{Version history table end}}
+
+{{Navbox Skills}}
