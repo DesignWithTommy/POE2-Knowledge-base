@@ -29,4 +29,6 @@ python -I _tools/enrich.py <this folder>
 ```
 
 ## License
+
+Released under [CC BY-NC-SA 3.0](LICENSE) (attribution, non-commercial, share-alike), the license of the source wiki. Credit: poe2wiki.net contributors.
 Content is copied from [poe2wiki.net](https://www.poe2wiki.net) and is licensed under [CC BY-NC-SA 3.0](https://creativecommons.org/licenses/by-nc-sa/3.0/). Each page links its source. Path of Exile 2 is a trademark of Grinding Gear Games; this repo is not affiliated with them.
