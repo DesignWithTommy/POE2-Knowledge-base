@@ -25,56 +25,38 @@ Other skills granted from items and passive skills such as from ascendancy class
 
 You cannot socket more than one copy of the same skill gem, but it is still possible to acquire multiple versions of the same the same skill if it comes from an item or passive. Skill gems which store a captured monster (e.g. Bind Spectre, Tame Beast) count as different skills if a different monster is bound to them.
 
-## Obtaining skills
 ### Skill gems
 All skill gems grant skills.
 
 ### Hybrid gems
-{{main|List of hybrid gems}}
 
 Support gems may sometimes have a skill component, usually as a trigger; these are sometimes called "hybrid gems".
 
 ### Items granting inherent skills
-{{main|List of items granting inherent weapon skills}}
 
 All wands, staves, and sceptres grant inherent skills as an implicit modifier. All shields grant the Raise Shield skill, all bucklers grant the Parry skill, and all spears grant the Spear Throw skill. All martial weapons grant a "Default Attack" skill, but this skill is not listed in its mods. Some unique items may also grant a skill, either directly or through a trigger.
 
 ### Items granting existing skills
-{{main|List of items granting existing skills}}
 
 Certain items may grant skills that exist as skill gems as an explicit modifier. These are functionally identical to their gem counterparts, but cannot be corrupted or have their skill level increased using uncut gems. The number of sockets on these skills can be increased by using a Jeweller's Orb on the item.
 
 Skills granted by items do not have a base cost, even if their regular gem counterparts do.
 
 ### Passives granting skills
-{{main|List of passive skills granting skills}}
 
 Certain passive skills, typically ascendancy passive skills, can grant exclusive unique skills. These gain skill levels and gem sockets based on your character level.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* You can no longer socket multiple copies of the same Skill Gem into your main skill sockets. Skills not granted by gems and skills socketed into Persistent Buff Skill Gems do not count towards this limit. You can still have multiple copies of Spectres or Tamed Beasts, but only one of each kind of monster.
-* Attribute Requirements on Skill Gems have been lowered, particularly at endgame. Endgame Skill Gems on average have around ~20-25% less Attribute Requirements.
-* Having a Skill with socketed Support Gems you do not meet the attribute requirements for now disables just those Supports instead of disabling the entire Skill.
-* Fixed a bug where refunding an Ascendancy Passive Skill that granted a Skill would destroy any Support Gems that were socketed into that Skill. These Skills will now stay visible in the Skills menu until all Supports are removed.
-}}
-{{Version history table row|0.2.1|
-* Added a new gem tag "Barrageable" to indicate Skills that can be made to repeat, to clarify which Skills Barrage and similar effects can and cannot affect.
-}}
-{{Version history table row|0.2.0g|
-* Most Skills that have no mana cost which you don't cast yourself are now also granted a hidden no skill cost stat preventing them from gaining additional costs, such as from Lich's Eldritch Empowerment Notable Passive Skill. Examples include Elemental Discharge, Impending Doom's Doom Blast and Blink. Spells you cast yourself granted from Wands and Staves will still be able to get additional costs.
-}}
-{{Version history table row|0.2.0|
-* Fixed a bug where Quality on Sceptres multiplied the amount of Spirit they granted instead of granting Quality to their inherent Skill.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.3.0: You can no longer socket multiple copies of the same Skill Gem into your main skill sockets. Skills not granted by gems and skills socketed into Persistent Buff Skill Gems do not count towards this limit. You can still have multiple copies of Spectres or Tamed Beasts, but only one of each kind of monster.; Attribute Requirements on Skill Gems have been lowered, particularly at endgame. Endgame Skill Gems on average have around ~20-25% less Attribute Requirements.; Having a Skill with socketed Support Gems you do not meet the attribute requirements for now disables just those Supports instead of disabling the entire Skill.; Fixed a bug where refunding an Ascendancy Passive Skill that granted a Skill would destroy any Support Gems that were socketed into that Skill. These Skills will now stay visible in the Skills menu until all Supports are removed.
+
+- 0.2.1: Added a new gem tag "Barrageable" to indicate Skills that can be made to repeat, to clarify which Skills Barrage and similar effects can and cannot affect.
+
+- 0.2.0g: Most Skills that have no mana cost which you don't cast yourself are now also granted a hidden no skill cost stat preventing them from gaining additional costs, such as from Lich's Eldritch Empowerment Notable Passive Skill. Examples include Elemental Discharge, Impending Doom's Doom Blast and Blink. Spells you cast yourself granted from Wands and Staves will still be able to get additional costs.
+
+- 0.2.0: Fixed a bug where Quality on Sceptres multiplied the amount of Spirit they granted instead of granting Quality to their inherent Skill.
+
+- 0.1.0: Introduced to the game.
 
 ## See also
 * Skill bar
-
-{{Navbox Skills}}
-{{sister|poewiki}}

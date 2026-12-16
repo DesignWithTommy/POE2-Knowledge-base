@@ -8,12 +8,6 @@ Stats: 3% increased effect of Explicit Modifiers on your Waystones for each Tabl
 
 Enigmatic Intensification is a Notable Atlas passive skill. 
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.2.0: Introduced to the game.

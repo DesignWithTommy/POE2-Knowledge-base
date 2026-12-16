@@ -5,32 +5,29 @@ categories: Challenges
 
 The Conquerors of Wraeclast league launched on December 11, 2026 and includes 8 optional challenges. Completing them awards the following microtransactions.
 
-{{TOC right}}
 ## Rewards
-{| class="wikitable" style="text-align: center;"
-|-
-! Challenges !! Reward
-|-
+
+| Challenges !! Reward
+
 | 1 || Conquerors of Wraeclast Challenger Trophy
-|-
+
 | 2 || Lordsworn Boots
 Conquerors of Wraeclast Challenger Trophy
-|-
+
 | 3 || Conquerors of Wraeclast Challenger Trophy
-|-
+
 | 4 || Lordsworn Gloves
 Conquerors of Wraeclast Challenger Trophy
-|-
+
 | 5 || Conquerors of Wraeclast Challenger Trophy
-|-
+
 | 6 || Lordsworn Body Armour
 Conquerors of Wraeclast Challenger Trophy
-|-
+
 | 7 || Conquerors of Wraeclast Challenger Trophy
-|-
+
 | 8 || Lordsworn Helmet
 Conquerors of Wraeclast Challenger Trophy
-|}
 
 The Lordsworn Body Armour also has 9 cloak variations which are unlocked by defeating the following corresponding pinnacle bosses:
 
@@ -44,7 +41,6 @@ The Lordsworn Body Armour also has 9 cloak variations which are unlocked by defe
 * Atziri, the Red Queen
 * Sevira, Sovereign of Silas
 
-## Challenges
 ### The General
 Complete the following Missions in the Campaign.
 
@@ -123,5 +119,3 @@ Defeat the following Conquerors of Wraeclast Bosses.
 * Rithva, Warlord of Lazarin
 * Eldra, Warlord of Rathmire
 * Laukoto, Warlord of Morukoa
-
-{{#ev:youtube|G8qaLROgcC8|400|left}}

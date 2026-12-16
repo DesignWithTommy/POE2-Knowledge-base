@@ -8,15 +8,8 @@ Stats: 40% increased chance of Strongboxes
 
 Likely Ambush is a Notable Atlas passive skill. 
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Now grants "Your Maps have 100% increased chance to contain Strongboxes" (previously "Your Maps have +10% chance to contain a Strongbox").{{Undocumented}}
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.2.0: Now grants "Your Maps have 100% increased chance to contain Strongboxes" (previously "Your Maps have +10% chance to contain a Strongbox").
+
+- 0.1.0: Introduced to the game.

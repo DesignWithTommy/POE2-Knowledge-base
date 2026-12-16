@@ -4,47 +4,24 @@ last_edit: 2026-06-01T17:42:33Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Attack support gems, Base items, Strength support gems
 
-{{Item
-|rarity_id                               = normal
-|name                                    = Defy II
-|class_id                                = Support Skill Gem
-|size_x                                  = 1
-|size_y                                  = 1
-|tags                                    = support_gem, gem, default
-|metadata_id                             = Metadata/Items/Gem/SupportGemDefyTwo
-|help_text                               = Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.
-|strength_percent                        = 100
-|gem_tags                                = Support, Attack
-|gem_tier                                = 5
-|skill_id                                = SupportDefyPlayerTwo
-|support_gem_category                    = Defy
-|gem_description                         = Supports Attack Skills you use yourself. Hit Damage from Supported Skills is Lucky and Insufficient Mana doesn't prevent Supported Skills from being used if you are Surrounded.
-|static_cost_multiplier                  = 100
-|static_damage_multiplier                = 100
-|static_attack_speed_multiplier          = 100
-|static_stat1_id                         = attack_damage_is_lucky_if_surrounded
-|static_stat1_value                      = 1
-|static_stat2_id                         = skills_are_usable_without_mana_cost_while_surrounded
-|static_stat2_value                      = 1
-|stat_text                               = Attack Damage with Hits with Supported Skills is Lucky while you are Surrounded
+- name: Defy II
+- strength_percent: 100
+- gem_tags: Support, Attack
+- gem_tier: 5
+- support_gem_category: Defy
+- gem_description: Supports Attack Skills you use yourself. Hit Damage from Supported Skills is Lucky and Insufficient Mana doesn't prevent Supported Skills from being used if you are Surrounded.
+- static_cost_multiplier: 100
+- static_damage_multiplier: 100
+- static_attack_speed_multiplier: 100
+- stat_text: Attack Damage with Hits with Supported Skills is Lucky while you are Surrounded
 Insufficient Mana doesn't prevent the use of Supported Skills while Surrounded
-|level1                                  = 1
-|inventory_icon                          = Defy I
-|release_version                         = 0.3.0
-}}
+- level1: 1
+- release_version: 0.3.0
 
 Defy II is a support gem.
 
 __TOC__
 
-## Skill functions and interactions
-{{Item acquisition}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Skills}}
+- 0.3.0: Introduced to the game.

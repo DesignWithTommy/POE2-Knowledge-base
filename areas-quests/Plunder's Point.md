@@ -4,13 +4,9 @@ last_edit: 2026-09-07T02:40:38Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 4 areas, Areas
 
-{{Query area infoboxes
-|where=areas.id="G4_13"
-|cats=yes
-}}
 Plunder's Point is an area in Act 4. This area has a waypoint and is connected to Kingsmarch. 
 
-This area can be accessed after collecting all four {{c|quest|Torn Map Piece}} and is the final destination of {{ql|Forgotten Bounty}}. 
+This area can be accessed after collecting all four Torn Map Piece and is the final destination of Forgotten Bounty. 
 
 The player can summon Dannig to provide an introduction to the Expedition encounter. This quest version of a very large expedition encounter grants 18 explosives.
 
@@ -31,7 +27,7 @@ Plunder's Point is a small circular area with an elevated section across the cen
 * Dannig (summonable)
 
 ## Quests
-* {{ql|Forgotten Bounty}}
+* Forgotten Bounty
 
 ## Monsters
 This area contains no naturally spawning enemies.
@@ -43,16 +39,8 @@ Inside Abandoned Post:
 * Unearthed Soldier
 * Unearthed Urchin
 
-{{Area item drops|area_id=G4_13}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* You can no longer enter Plunder's Point until you have turned in all 4 Map Pieces in Kingsmarch.
-}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox World}}
+- 0.5.0: You can no longer enter Plunder's Point until you have turned in all 4 Map Pieces in Kingsmarch.
+
+- 0.3.0: Introduced to the game.

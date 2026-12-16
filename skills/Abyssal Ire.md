@@ -8,13 +8,6 @@ Stats: 25% chance for Abyssal Depths in Level 78+ Areas to contain a Boss / 25% 
 
 Abyssal Ire is a Notable Abyss Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Abyss}}
-{{Navbox Endgame}}
+- 0.4.0: Introduced to the game.

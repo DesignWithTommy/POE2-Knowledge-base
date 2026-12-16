@@ -9,11 +9,7 @@ Stats: 40% increased maximum Energy Shield / 5% of Damage taken bypasses Energy 
 Heavy Buffer is a notable passive skill.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* The Heavy Buffer Notable Passive Skill now grants 5% of Damage taken bypasses Energy Shield, instead of 10% reduced Maximum Life.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: The Heavy Buffer Notable Passive Skill now grants 5% of Damage taken bypasses Energy Shield, instead of 10% reduced Maximum Life.
+
+- 0.1.0: Introduced to the game.

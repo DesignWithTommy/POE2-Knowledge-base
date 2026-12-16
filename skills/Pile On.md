@@ -9,11 +9,7 @@ Stats: 30% increased effect of Fully Broken Armour
 Pile On is a notable passive skill.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* The Pile On Notable Passive Skill now grants 30% increased Armour Break Debuff Effect instead of its previous effects.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: The Pile On Notable Passive Skill now grants 30% increased Armour Break Debuff Effect instead of its previous effects.
+
+- 0.1.0: Introduced to the game.

@@ -4,54 +4,29 @@ last_edit: 2026-06-01T17:30:00Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Base items, Shields
 
-{{Item
-|rarity_id                               = normal
-|name                                    = Mercenary Targe
-|class_id                                = Shield
-|size_x                                  = 2
-|size_y                                  = 3
-|drop_level                              = 51
-|drop_rarities_ids                       = normal, magic, rare, unique
-|tags                                    = str_dex_armour, str_dex_shield, shield, armour, default
-|metadata_id                             = Metadata/Items/Armours/Shields/FourShieldStrDex3Cruel
-|inherent_skill1_id                      = ShieldBlockPlayer
-|inherent_skill1_min_level               = 0
-|inherent_skill1_max_level               = 0
-|required_level                          = 51
-|required_strength                       = 40
-|required_dexterity                      = 40
-|armour_min                              = 89
-|armour_max                              = 89
-|evasion_min                             = 81
-|evasion_max                             = 81
-|movement_speed                          = -1.5
-|block                                   = 25
-|inventory_icon                          = Studded Targe
-|drop_enabled                            = false
-|release_version                         = 0.1.0
-|removal_version                         = 0.3.0
-}}
+- name: Mercenary Targe
+- drop_level: 51
+- inherent_skill1_min_level: 0
+- inherent_skill1_max_level: 0
+- required_level: 51
+- required_strength: 40
+- required_dexterity: 40
+- armour_min: 89
+- armour_max: 89
+- evasion_min: 81
+- evasion_max: 81
+- movement_speed: -1.5
+- block: 25
+- drop_enabled: false
+- release_version: 0.1.0
+- removal_version: 0.3.0
 
 Mercenary Targe is a shield base type. 
 
-## Modifiers
-{{Main|List of modifiers for shields (strength/dexterity)}}
-
-{{Item unique versions}}
-
-{{Item acquisition}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Drop disabled.
-}}
-{{Version history table row|0.2.0|
-* "Advanced Studded Targe" renamed to "Mercenary Targe".
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Items}}
+- 0.3.0: Drop disabled.
+
+- 0.2.0: "Advanced Studded Targe" renamed to "Mercenary Targe".
+
+- 0.1.0: Introduced to the game.

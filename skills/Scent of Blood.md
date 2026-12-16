@@ -6,11 +6,8 @@ categories: Notable passive skills, Paths Not Taken passive skills
 
 Stats: 20% increased Bleeding Duration / 40% chance for Attack Hits to apply Incision / 3% increased Movement Speed
 
-Scent of Blood is a notable passive skill. It is normally hidden and can only be allocated if the character has allocated the Oracle's {{psl|The Unseen Path}}.
+Scent of Blood is a notable passive skill. It is normally hidden and can only be allocated if the character has allocated the Oracle's The Unseen Path.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

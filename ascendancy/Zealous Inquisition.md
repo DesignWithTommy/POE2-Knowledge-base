@@ -9,8 +9,5 @@ Stats: 10% chance for Enemies you Kill to Explode, dealing 100% / of their maxim
 Zealous Inquisition is a notable Ascendancy passive skill for the Witchhunter that gives enemies you kill a chance to explode, dealing physical damage proportional to their maximum life. The chance is doubled against undead and demons.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

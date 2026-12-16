@@ -9,11 +9,7 @@ Stats: You can apply an additional Curse / Curses you inflict have infinite Dura
 Incessant Cacophony is a notable Ascendancy passive skill for the Lich and Abyssal Lich that increases your maximum curse limit and makes your curses to have infinite duration.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* The Dominion over Flesh Notable Passive Skill has been renamed to Incessant Cacophany. It now grants Your Curses have infinite Duration instead of Your Curses can affect Hexproof Enemies.
-}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.3.0: The Dominion over Flesh Notable Passive Skill has been renamed to Incessant Cacophany. It now grants Your Curses have infinite Duration instead of Your Curses can affect Hexproof Enemies.
+
+- 0.2.0: Introduced to the game.

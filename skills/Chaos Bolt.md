@@ -4,340 +4,198 @@ last_edit: 2026-06-01T17:18:45Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Base items, Chaos skill gems, Intelligence skill gems, Item granted skills, Item tables without results, Pages with broken item links, Projectile skill gems, Repeatable skill gems, Spell skill gems
 
-{{Item
-|rarity_id                               = normal
-|name                                    = Chaos Bolt
-|class_id                                = Active Skill Gem
-|size_x                                  = 1
-|size_y                                  = 1
-|tags                                    = gem, default
-|metadata_id                             = Metadata/Items/Gems/SkillGemChaosbolt
-|help_text                               = Skills can be managed in the Skills Panel.
-|intelligence_percent                    = 100
-|gem_tags                                = Spell, Projectile, Chaos, Repeatable
-|gem_tier                                = 0
-|skill_id                                = WeaponGrantedChaosboltPlayer
-|gem_description                         = Fire a burst of Chaos energy at the target.
-|active_skill_name                       = Chaos Bolt
-|cast_time                               = 0.75
-|static_cost_types                       = Mana
-|quality_type1_weight                    = 1
-|quality_type1_stat_text                 = (2-40)% increased Projectile Speed
-|quality_type1_stat1_id                  = base_projectile_speed_+%
-|quality_type1_stat1_value               = 2000
-|static_cost_amounts                     = 0
-|static_critical_strike_chance           = 7
-|static_damage_multiplier                = 100
-|static_attack_speed_multiplier          = 100
-|static_stat1_id                         = base_is_projectile
-|static_stat1_value                      = 1
-|static_stat2_id                         = can_perform_skill_while_moving
-|static_stat2_value                      = 1
-|static_stat3_id                         = check_for_targets_between_initiator_and_projectile_source
-|static_stat3_value                      = 1
-|static_stat4_id                         = maintain_projectile_direction_when_using_contact_position
-|static_stat4_value                      = 1
-|static_stat5_id                         = monster_projectile_variation
-|static_stat5_value                      = 1109
-|static_stat6_id                         = movement_speed_+%_final_while_performing_action
-|static_stat6_value                      = -70
-|static_stat7_id                         = movement_speed_acceleration_+%_per_second_while_performing_action
-|static_stat7_value                      = 160
-|static_stat8_id                         = movement_speed_while_performing_action_locked_duration_%
-|static_stat8_value                      = 50
-|static_stat9_id                         = precise_cursor_targeting_uses_contact_point_height_offset
-|static_stat9_value                      = 1
-|static_stat10_id                        = projectile_uses_contact_position
-|static_stat10_value                     = 1
-|static_stat11_id                        = should_use_additive_aiming_animation
-|static_stat11_value                     = 1
-|static_stat12_id                        = active_skill_withered_base_duration_ms
-|static_stat12_value                     = 4000
-|stat_text                               = Deals (5-200) to (9-371) Chaos Damage
+- name: Chaos Bolt
+- intelligence_percent: 100
+- gem_tags: Spell, Projectile, Chaos, Repeatable
+- gem_tier: 0
+- gem_description: Fire a burst of Chaos energy at the target.
+- active_skill_name: Chaos Bolt
+- cast_time: 0.75
+- static_cost_types: Mana
+- quality_type1_stat_text: (2-40)% increased Projectile Speed
+- static_cost_amounts: 0
+- static_critical_strike_chance: 7
+- static_damage_multiplier: 100
+- static_attack_speed_multiplier: 100
+- stat_text: Deals (5-200) to (9-371) Chaos Damage
 Inflicts (1-3) Withered Debuffs on Hit
 Withered lasts 4 seconds
-|level1                                  = 1
-|level1_level_requirement                = 0
-|level1_intelligence_requirement         = 0
-|level1_stat_text                        = Deals 5 to 9 Chaos Damage
+- level1: 1
+- level1_level_requirement: 0
+- level1_intelligence_requirement: 0
+- level1_stat_text: Deals 5 to 9 Chaos Damage
 Inflicts Withered on Hit
-|level1_stat1_id                         = spell_minimum_base_chaos_damage
-|level1_stat1_value                      = 5
-|level1_stat2_id                         = spell_maximum_base_chaos_damage
-|level1_stat2_value                      = 9
-|level1_stat3_id                         = apply_x_wither_on_hit
-|level1_stat3_value                      = 1
-|level2                                  = 2
-|level2_level_requirement                = 3
-|level2_intelligence_requirement         = 9
-|level2_stat_text                        = Deals 7 to 13 Chaos Damage
+- level1_stat1_value: 5
+- level1_stat2_value: 9
+- level1_stat3_value: 1
+- level2: 2
+- level2_level_requirement: 3
+- level2_intelligence_requirement: 9
+- level2_stat_text: Deals 7 to 13 Chaos Damage
 Inflicts Withered on Hit
-|level2_stat1_id                         = spell_minimum_base_chaos_damage
-|level2_stat1_value                      = 7
-|level2_stat2_id                         = spell_maximum_base_chaos_damage
-|level2_stat2_value                      = 13
-|level2_stat3_id                         = apply_x_wither_on_hit
-|level2_stat3_value                      = 1
-|level3                                  = 3
-|level3_level_requirement                = 6
-|level3_intelligence_requirement         = 14
-|level3_stat_text                        = Deals 10 to 19 Chaos Damage
+- level2_stat1_value: 7
+- level2_stat2_value: 13
+- level2_stat3_value: 1
+- level3: 3
+- level3_level_requirement: 6
+- level3_intelligence_requirement: 14
+- level3_stat_text: Deals 10 to 19 Chaos Damage
 Inflicts Withered on Hit
-|level3_stat1_id                         = spell_minimum_base_chaos_damage
-|level3_stat1_value                      = 10
-|level3_stat2_id                         = spell_maximum_base_chaos_damage
-|level3_stat2_value                      = 19
-|level3_stat3_id                         = apply_x_wither_on_hit
-|level3_stat3_value                      = 1
-|level4                                  = 4
-|level4_level_requirement                = 10
-|level4_intelligence_requirement         = 21
-|level4_stat_text                        = Deals 14 to 25 Chaos Damage
+- level3_stat1_value: 10
+- level3_stat2_value: 19
+- level3_stat3_value: 1
+- level4: 4
+- level4_level_requirement: 10
+- level4_intelligence_requirement: 21
+- level4_stat_text: Deals 14 to 25 Chaos Damage
 Inflicts Withered on Hit
-|level4_stat1_id                         = spell_minimum_base_chaos_damage
-|level4_stat1_value                      = 14
-|level4_stat2_id                         = spell_maximum_base_chaos_damage
-|level4_stat2_value                      = 25
-|level4_stat3_id                         = apply_x_wither_on_hit
-|level4_stat3_value                      = 1
-|level5                                  = 5
-|level5_level_requirement                = 14
-|level5_intelligence_requirement         = 28
-|level5_stat_text                        = Deals 18 to 32 Chaos Damage
+- level4_stat1_value: 14
+- level4_stat2_value: 25
+- level4_stat3_value: 1
+- level5: 5
+- level5_level_requirement: 14
+- level5_intelligence_requirement: 28
+- level5_stat_text: Deals 18 to 32 Chaos Damage
 Inflicts Withered on Hit
-|level5_stat1_id                         = spell_minimum_base_chaos_damage
-|level5_stat1_value                      = 18
-|level5_stat2_id                         = spell_maximum_base_chaos_damage
-|level5_stat2_value                      = 32
-|level5_stat3_id                         = apply_x_wither_on_hit
-|level5_stat3_value                      = 1
-|level6                                  = 6
-|level6_level_requirement                = 18
-|level6_intelligence_requirement         = 35
-|level6_stat_text                        = Deals 22 to 41 Chaos Damage
+- level5_stat1_value: 18
+- level5_stat2_value: 32
+- level5_stat3_value: 1
+- level6: 6
+- level6_level_requirement: 18
+- level6_intelligence_requirement: 35
+- level6_stat_text: Deals 22 to 41 Chaos Damage
 Inflicts Withered on Hit
-|level6_stat1_id                         = spell_minimum_base_chaos_damage
-|level6_stat1_value                      = 22
-|level6_stat2_id                         = spell_maximum_base_chaos_damage
-|level6_stat2_value                      = 41
-|level6_stat3_id                         = apply_x_wither_on_hit
-|level6_stat3_value                      = 1
-|level7                                  = 7
-|level7_level_requirement                = 22
-|level7_intelligence_requirement         = 41
-|level7_stat_text                        = Deals 27 to 51 Chaos Damage
+- level6_stat1_value: 22
+- level6_stat2_value: 41
+- level6_stat3_value: 1
+- level7: 7
+- level7_level_requirement: 22
+- level7_intelligence_requirement: 41
+- level7_stat_text: Deals 27 to 51 Chaos Damage
 Inflicts Withered on Hit
-|level7_stat1_id                         = spell_minimum_base_chaos_damage
-|level7_stat1_value                      = 27
-|level7_stat2_id                         = spell_maximum_base_chaos_damage
-|level7_stat2_value                      = 51
-|level7_stat3_id                         = apply_x_wither_on_hit
-|level7_stat3_value                      = 1
-|level8                                  = 8
-|level8_level_requirement                = 26
-|level8_intelligence_requirement         = 48
-|level8_stat_text                        = Deals 33 to 62 Chaos Damage
+- level7_stat1_value: 27
+- level7_stat2_value: 51
+- level7_stat3_value: 1
+- level8: 8
+- level8_level_requirement: 26
+- level8_intelligence_requirement: 48
+- level8_stat_text: Deals 33 to 62 Chaos Damage
 Inflicts Withered on Hit
-|level8_stat1_id                         = spell_minimum_base_chaos_damage
-|level8_stat1_value                      = 33
-|level8_stat2_id                         = spell_maximum_base_chaos_damage
-|level8_stat2_value                      = 62
-|level8_stat3_id                         = apply_x_wither_on_hit
-|level8_stat3_value                      = 1
-|level9                                  = 9
-|level9_level_requirement                = 31
-|level9_intelligence_requirement         = 57
-|level9_stat_text                        = Deals 41 to 75 Chaos Damage
+- level8_stat1_value: 33
+- level8_stat2_value: 62
+- level8_stat3_value: 1
+- level9: 9
+- level9_level_requirement: 31
+- level9_intelligence_requirement: 57
+- level9_stat_text: Deals 41 to 75 Chaos Damage
 Inflicts Withered on Hit
-|level9_stat1_id                         = spell_minimum_base_chaos_damage
-|level9_stat1_value                      = 41
-|level9_stat2_id                         = spell_maximum_base_chaos_damage
-|level9_stat2_value                      = 75
-|level9_stat3_id                         = apply_x_wither_on_hit
-|level9_stat3_value                      = 1
-|level10                                 = 10
-|level10_level_requirement               = 36
-|level10_intelligence_requirement        = 65
-|level10_stat_text                       = Deals 48 to 91 Chaos Damage
+- level9_stat1_value: 41
+- level9_stat2_value: 75
+- level9_stat3_value: 1
+- level10: 10
+- level10_level_requirement: 36
+- level10_intelligence_requirement: 65
+- level10_stat_text: Deals 48 to 91 Chaos Damage
 Inflicts 2 Withered Debuffs on Hit
-|level10_stat1_id                        = spell_minimum_base_chaos_damage
-|level10_stat1_value                     = 48
-|level10_stat2_id                        = spell_maximum_base_chaos_damage
-|level10_stat2_value                     = 91
-|level10_stat3_id                        = apply_x_wither_on_hit
-|level10_stat3_value                     = 2
-|level11                                 = 11
-|level11_level_requirement               = 41
-|level11_intelligence_requirement        = 74
-|level11_stat_text                       = Deals 58 to 108 Chaos Damage
+- level10_stat1_value: 48
+- level10_stat2_value: 91
+- level10_stat3_value: 2
+- level11: 11
+- level11_level_requirement: 41
+- level11_intelligence_requirement: 74
+- level11_stat_text: Deals 58 to 108 Chaos Damage
 Inflicts 2 Withered Debuffs on Hit
-|level11_stat1_id                        = spell_minimum_base_chaos_damage
-|level11_stat1_value                     = 58
-|level11_stat2_id                        = spell_maximum_base_chaos_damage
-|level11_stat2_value                     = 108
-|level11_stat3_id                        = apply_x_wither_on_hit
-|level11_stat3_value                     = 2
-|level12                                 = 12
-|level12_level_requirement               = 46
-|level12_intelligence_requirement        = 82
-|level12_stat_text                       = Deals 68 to 125 Chaos Damage
+- level11_stat1_value: 58
+- level11_stat2_value: 108
+- level11_stat3_value: 2
+- level12: 12
+- level12_level_requirement: 46
+- level12_intelligence_requirement: 82
+- level12_stat_text: Deals 68 to 125 Chaos Damage
 Inflicts 2 Withered Debuffs on Hit
-|level12_stat1_id                        = spell_minimum_base_chaos_damage
-|level12_stat1_value                     = 68
-|level12_stat2_id                        = spell_maximum_base_chaos_damage
-|level12_stat2_value                     = 125
-|level12_stat3_id                        = apply_x_wither_on_hit
-|level12_stat3_value                     = 2
-|level13                                 = 13
-|level13_level_requirement               = 52
-|level13_intelligence_requirement        = 92
-|level13_stat_text                       = Deals 78 to 145 Chaos Damage
+- level12_stat1_value: 68
+- level12_stat2_value: 125
+- level12_stat3_value: 2
+- level13: 13
+- level13_level_requirement: 52
+- level13_intelligence_requirement: 92
+- level13_stat_text: Deals 78 to 145 Chaos Damage
 Inflicts 2 Withered Debuffs on Hit
-|level13_stat1_id                        = spell_minimum_base_chaos_damage
-|level13_stat1_value                     = 78
-|level13_stat2_id                        = spell_maximum_base_chaos_damage
-|level13_stat2_value                     = 145
-|level13_stat3_id                        = apply_x_wither_on_hit
-|level13_stat3_value                     = 2
-|level14                                 = 14
-|level14_level_requirement               = 58
-|level14_intelligence_requirement        = 103
-|level14_stat_text                       = Deals 90 to 167 Chaos Damage
+- level13_stat1_value: 78
+- level13_stat2_value: 145
+- level13_stat3_value: 2
+- level14: 14
+- level14_level_requirement: 58
+- level14_intelligence_requirement: 103
+- level14_stat_text: Deals 90 to 167 Chaos Damage
 Inflicts 2 Withered Debuffs on Hit
-|level14_stat1_id                        = spell_minimum_base_chaos_damage
-|level14_stat1_value                     = 90
-|level14_stat2_id                        = spell_maximum_base_chaos_damage
-|level14_stat2_value                     = 167
-|level14_stat3_id                        = apply_x_wither_on_hit
-|level14_stat3_value                     = 2
-|level15                                 = 15
-|level15_level_requirement               = 64
-|level15_intelligence_requirement        = 113
-|level15_stat_text                       = Deals 103 to 192 Chaos Damage
+- level14_stat1_value: 90
+- level14_stat2_value: 167
+- level14_stat3_value: 2
+- level15: 15
+- level15_level_requirement: 64
+- level15_intelligence_requirement: 113
+- level15_stat_text: Deals 103 to 192 Chaos Damage
 Inflicts 2 Withered Debuffs on Hit
-|level15_stat1_id                        = spell_minimum_base_chaos_damage
-|level15_stat1_value                     = 103
-|level15_stat2_id                        = spell_maximum_base_chaos_damage
-|level15_stat2_value                     = 192
-|level15_stat3_id                        = apply_x_wither_on_hit
-|level15_stat3_value                     = 2
-|level16                                 = 16
-|level16_level_requirement               = 66
-|level16_intelligence_requirement        = 116
-|level16_stat_text                       = Deals 118 to 220 Chaos Damage
+- level15_stat1_value: 103
+- level15_stat2_value: 192
+- level15_stat3_value: 2
+- level16: 16
+- level16_level_requirement: 66
+- level16_intelligence_requirement: 116
+- level16_stat_text: Deals 118 to 220 Chaos Damage
 Inflicts 2 Withered Debuffs on Hit
-|level16_stat1_id                        = spell_minimum_base_chaos_damage
-|level16_stat1_value                     = 118
-|level16_stat2_id                        = spell_maximum_base_chaos_damage
-|level16_stat2_value                     = 220
-|level16_stat3_id                        = apply_x_wither_on_hit
-|level16_stat3_value                     = 2
-|level17                                 = 17
-|level17_level_requirement               = 72
-|level17_intelligence_requirement        = 126
-|level17_stat_text                       = Deals 135 to 251 Chaos Damage
+- level16_stat1_value: 118
+- level16_stat2_value: 220
+- level16_stat3_value: 2
+- level17: 17
+- level17_level_requirement: 72
+- level17_intelligence_requirement: 126
+- level17_stat_text: Deals 135 to 251 Chaos Damage
 Inflicts 2 Withered Debuffs on Hit
-|level17_stat1_id                        = spell_minimum_base_chaos_damage
-|level17_stat1_value                     = 135
-|level17_stat2_id                        = spell_maximum_base_chaos_damage
-|level17_stat2_value                     = 251
-|level17_stat3_id                        = apply_x_wither_on_hit
-|level17_stat3_value                     = 2
-|level18                                 = 18
-|level18_level_requirement               = 78
-|level18_intelligence_requirement        = 137
-|level18_stat_text                       = Deals 154 to 286 Chaos Damage
+- level17_stat1_value: 135
+- level17_stat2_value: 251
+- level17_stat3_value: 2
+- level18: 18
+- level18_level_requirement: 78
+- level18_intelligence_requirement: 137
+- level18_stat_text: Deals 154 to 286 Chaos Damage
 Inflicts 2 Withered Debuffs on Hit
-|level18_stat1_id                        = spell_minimum_base_chaos_damage
-|level18_stat1_value                     = 154
-|level18_stat2_id                        = spell_maximum_base_chaos_damage
-|level18_stat2_value                     = 286
-|level18_stat3_id                        = apply_x_wither_on_hit
-|level18_stat3_value                     = 2
-|level19                                 = 19
-|level19_level_requirement               = 84
-|level19_intelligence_requirement        = 147
-|level19_stat_text                       = Deals 176 to 326 Chaos Damage
+- level18_stat1_value: 154
+- level18_stat2_value: 286
+- level18_stat3_value: 2
+- level19: 19
+- level19_level_requirement: 84
+- level19_intelligence_requirement: 147
+- level19_stat_text: Deals 176 to 326 Chaos Damage
 Inflicts 3 Withered Debuffs on Hit
-|level19_stat1_id                        = spell_minimum_base_chaos_damage
-|level19_stat1_value                     = 176
-|level19_stat2_id                        = spell_maximum_base_chaos_damage
-|level19_stat2_value                     = 326
-|level19_stat3_id                        = apply_x_wither_on_hit
-|level19_stat3_value                     = 3
-|level20                                 = 20
-|level20_level_requirement               = 90
-|level20_intelligence_requirement        = 157
-|level20_stat_text                       = Deals 200 to 371 Chaos Damage
+- level19_stat1_value: 176
+- level19_stat2_value: 326
+- level19_stat3_value: 3
+- level20: 20
+- level20_level_requirement: 90
+- level20_intelligence_requirement: 157
+- level20_stat_text: Deals 200 to 371 Chaos Damage
 Inflicts 3 Withered Debuffs on Hit
-|level20_stat1_id                        = spell_minimum_base_chaos_damage
-|level20_stat1_value                     = 200
-|level20_stat2_id                        = spell_maximum_base_chaos_damage
-|level20_stat2_value                     = 371
-|level20_stat3_id                        = apply_x_wither_on_hit
-|level20_stat3_value                     = 3
-|inventory_icon                          = Item
-|drop_enabled                            = false
-|drop_text                               = Granted as an inherent weapon skill from a Withered Wand.
-|release_version                         = 0.1.0
-}}
+- level20_stat1_value: 200
+- level20_stat2_value: 371
+- level20_stat3_value: 3
+- drop_enabled: false
+- drop_text: Granted as an inherent weapon skill from a Withered Wand.
+- release_version: 0.1.0
 
 Chaos Bolt is a chaos spell skill that shoots a projectile to the direction of the cursor, dealing chaos damage to a target.
 
 It is granted as an inherent weapon skill from a Withered Wand.
 
-## Skill functions and interactions
-## Gem level progression
-{{Skill progression
-|c1_abbr              = Chaos Damage
-  |c1_header          = Deals X to Y Chaos Damage
-  |c1_pattern_extract = Deals (%d+) to (%d+) Chaos Damage
-  |c1_pattern_value   = %d&nbsp;to&nbsp;%d
-}}
-
-## Recommended support gems
-{{Recommended support gems
-|t1_1 = Rapid Casting I
-|t1_2 = Withering Touch
-|t1_3 = Zenith I
-|t2_1 = Bounty I
-|t2_2 = Considered Casting
-|t2_3 = Multishot II
-|t3_1 = Extraction
-|t3_2 = Gambleshot
-|t3_3 = Pierce II
-|t4_1 = Bounty II
-|t4_2 = Nova Projectiles II
-|t4_3 = Rapid Casting II
-|t5_1 = Chaos Mastery
-|t5_2 = Pierce III
-|t5_3 = Wildshards II
-}}
-
-{{Item acquisition}}
-
-{{Alternate skill effect list}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* The base damage scaling of all player spell and secondary damage skills has been tweaked to scale better in the late game. 
-* The following skills found as inherent skills on Wands and Staves now deal approximately 12% more Damage from skill level 11 onwards: Bone Blast, Chaos Bolt, Decompose, Firebolt, Freezing Shards, Lightning Bolt, Power Siphon, and Solar Orb.
-* Chaos Bolt, granted by Withered Wand: Now inflicts 1-3 stacks of Withered for 4 seconds on hit at Gem levels 1-20.
-* Removed "Barrageable" gem tag. {{undocumented}}
-}}
-{{Version history table row|0.2.1|
-* Added "Barrageable" gem tag. {{undocumented}}
-}}
-{{Version history table row|0.2.0|
-* Many Skills have had their base damage and/or damage growth per level rebalanced. Most of these changes are not specifically mentioned below as the changes are too widespread.
-}}
-{{Version history table row|0.1.0e|
-* Increased the damage growth per level on Essence Drain, Contagion, Profane Ritual and Chaos Bolt (Wand Skill). Results in approximately 33% more damage at Gem Level 25.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Skills}}
+- 0.3.0: The base damage scaling of all player spell and secondary damage skills has been tweaked to scale better in the late game.; The following skills found as inherent skills on Wands and Staves now deal approximately 12% more Damage from skill level 11 onwards: Bone Blast, Chaos Bolt, Decompose, Firebolt, Freezing Shards, Lightning Bolt, Power Siphon, and Solar Orb.; Chaos Bolt, granted by Withered Wand: Now inflicts 1-3 stacks of Withered for 4 seconds on hit at Gem levels 1-20.; Removed "Barrageable" gem tag.
+
+- 0.2.1: Added "Barrageable" gem tag.
+
+- 0.2.0: Many Skills have had their base damage and/or damage growth per level rebalanced. Most of these changes are not specifically mentioned below as the changes are too widespread.
+
+- 0.1.0e: Increased the damage growth per level on Essence Drain, Contagion, Profane Ritual and Chaos Bolt (Wand Skill). Results in approximately 33% more damage at Gem Level 25.
+
+- 0.1.0: Introduced to the game.

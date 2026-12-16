@@ -3,8 +3,8 @@ source: https://www.poe2wiki.net/wiki/Stealth
 last_edit: 2026-12-14T04:48:31Z
 categories: Game mechanics, Newly released content, Pages with broken keywords, Pages with script errors
 
-{{New content|1.0.0}}
-{{Keyword infobox|Stealth}}
+1.0.0
+Stealth
 
 Stealth is a game mechanic primarily utilized by dagger and trap skills.
 
@@ -15,14 +15,11 @@ When the character enters an enemy's detection radius, a red cone will expand ou
 
 Cooldowns do not recover while in stealth, but all trap skills gain one cooldown upon entering stealth. You have no presence while in stealth, disabling any Presence-related effects temporarily.
 
-Upon entering or breaking stealth, enemies will go into High Alert for 8 seconds. High Alert increases detection radius by 30%, causes enemies to move around more erratically, and {{c|unique|unique}} monsters cannot be blinded.
+Upon entering or breaking stealth, enemies will go into High Alert for 8 seconds. High Alert increases detection radius by 30%, causes enemies to move around more erratically, and unique monsters cannot be blinded.
 
 ### Ambush
 Attacks used out of stealth are Ambushing, which enhances certain skills and consumes all stacks of Darkness to deal more damage.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: Introduced to the game.

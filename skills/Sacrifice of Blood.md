@@ -12,13 +12,7 @@ Sacrifice of Blood is a keystone passive skill exclusively granted by Undying Ha
 This keystone will conquer any keystones within the radius of a Undying Hate jewel with modifier Glorifying the defilement of 79-30977 souls in tribute to Tecrod.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* The Sacrifice of Blood Keystone granted by the Undying Hate Unique now grants Regenerate 1 Life per second per 16 Life spent in the past 4 seconds (previously 1 Life per second per 8 Life spent in the past 8 seconds). Now has 20% more Life Cost of Skills (previously 50%).
-}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.4.0: The Sacrifice of Blood Keystone granted by the Undying Hate Unique now grants Regenerate 1 Life per second per 16 Life spent in the past 4 seconds (previously 1 Life per second per 8 Life spent in the past 8 seconds). Now has 20% more Life Cost of Skills (previously 50%).
+
+- 0.3.0: Introduced to the game.

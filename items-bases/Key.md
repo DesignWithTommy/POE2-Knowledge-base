@@ -10,28 +10,11 @@ Most boss keys from bosses in the Atlas have a chance to drop multiple copies ba
 
 __TOC__
 
-## List of keys
-{{Drop enabled base item table
-|where= items.class_id="MapFragment" OR items.class_id="PinnacleKey" OR items.class_id="PinnacleKeyStackable"
-|orderBy= items.metadata_id
-|large=1
-|drop_level=1
-|stack_size=1
-|help_text=1
-|flavour_text=1
-}}
-
 ## See also
 * Miscellaneous map item
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* *The following Boss Fragments no longer scale their drop chance with the increased Waystones found in Area Tablet Modifier, but still scale with Waystone chance found on Waystones themselves: Ancient Crisis Fragment, Faded Crisis Fragment, Weathered Crisis Fragment, Origin Cradle, and Origin Spark.
-}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Sister|poewiki=Map fragment}}
+- 1.0.0: The following Boss Fragments no longer scale their drop chance with the increased Waystones found in Area Tablet Modifier, but still scale with Waystone chance found on Waystones themselves: Ancient Crisis Fragment, Faded Crisis Fragment, Weathered Crisis Fragment, Origin Cradle, and Origin Spark.
+
+- 0.5.0: Introduced to the game.

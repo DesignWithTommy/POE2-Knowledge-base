@@ -8,12 +8,6 @@ Stats: 100% increased chance for Shrines to be Enlightening Shrines / 100% incre
 
 Prayer for Wisdom is a Atlas passive tree.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.2.0: Introduced to the game.

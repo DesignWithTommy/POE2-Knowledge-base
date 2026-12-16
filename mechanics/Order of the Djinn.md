@@ -11,9 +11,5 @@ It was first introduced in Path of Exile's Betrayal league storyline, during whi
 * Jun (mention only)
 * Jado
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
-{{sister|poewiki}}
+
+- 0.3.0: Introduced to the game.

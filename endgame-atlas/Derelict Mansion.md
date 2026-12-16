@@ -3,11 +3,6 @@ source: https://www.poe2wiki.net/wiki/Derelict_Mansion
 last_edit: 2026-12-11T12:54:05Z
 categories: Areas, Articles with missing files, Map areas
 
-{{Query area infoboxes
-|where=areas.id="MapDerelictMansion"
-|cats=yes
-}}
-
 Derelict Mansion is a map location on the Atlas, found in the Swamp, Grass, and Forest biomes.
 
 Its bosses are anomaly bosses Varloch, the Ashen Lord and Avelyne, the Withered Rose.
@@ -29,16 +24,9 @@ The boss of this map will always drop one of the following:
 A framed board contain various types of fish can be found in this map.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* The following Maps can now be failed, meaning they cannot be repeated on death: The Jade Isles, Sacred Reservoir, Derelict Mansion, Sealed Vault, The Patriarch Halls, and The Matriarch Halls.
-}}
-{{Version history table row|0.5.0b|
-* (Hotfix 6) Sealed Vault, Derelict Mansion, The Jade Isles, and Sacred Reservoir are no longer possible to fail. Any existing such maps that were failed have been made available.
-}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 1.0.0: The following Maps can now be failed, meaning they cannot be repeated on death: The Jade Isles, Sacred Reservoir, Derelict Mansion, Sealed Vault, The Patriarch Halls, and The Matriarch Halls.
+
+- 0.5.0b: (Hotfix 6) Sealed Vault, Derelict Mansion, The Jade Isles, and Sacred Reservoir are no longer possible to fail. Any existing such maps that were failed have been made available.
+
+- 0.3.0: Introduced to the game.

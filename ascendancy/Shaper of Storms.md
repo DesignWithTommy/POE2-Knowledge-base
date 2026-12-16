@@ -9,8 +9,5 @@ Stats: All Damage from Hits Contributes to Shock Chance
 Shaper of Storms is a notable Ascendancy passive skill for the Stormweaver that lets all damage type from hits to contribute towards Shock chance.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

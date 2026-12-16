@@ -4,21 +4,17 @@ last_edit: 2025-12-22T15:25:14Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Derived items, Unique body armours, Unique items with legacy variants
 
-{{Item
-|rarity_id                               = unique
-|name                                    = Widow's Reign
-|class_id                                = Body Armour
-|base_item                               = Knight Armour
-|explicit1                               = (100-150)% increased Armour and Evasion
-|explicit2                               = +(100-150) to maximum Life
-|explicit3                               = +(17-23)% to Chaos Resistance
-|explicit4                               = +(200-300) to Ailment Threshold
-|explicit5                               = Life that would be lost by taking Damage is instead Reserved / until you take no Damage to Life for 3 seconds
-|flavour_text                            = That day, both the Unblinking Eye and
+- name: Widow's Reign
+- base_item: Knight Armour
+- explicit1: (100-150)% increased Armour and Evasion
+- explicit2: +(100-150) to maximum Life
+- explicit3: +(17-23)% to Chaos Resistance
+- explicit4: +(200-300) to Ailment Threshold
+- explicit5: Life that would be lost by taking Damage is instead Reserved / until you take no Damage to Life for 3 seconds
+- flavour_text: That day, both the Unblinking Eye and
 their enemies stood in silence. That day,
 the sky was clear, but it was raining.
-|release_version                         = 0.2.0
-}}
+- release_version: 0.2.0
 
 Widow's Reign is a unique Knight Armour.
 
@@ -43,37 +39,18 @@ Eternal Youth allows Life to recharge instead of Energy Shield, and as with Ener
 
 Life Recharge from Eternal Youth recovers a significant amount of Life per second (12.5% by default). This value can be modified by modifiers to Energy Shield Recharge Rate and Life Recovery Rate. This Recharge can sustain high Life Costs or Sacrificed Life, such as from Rathpith Globe.
 
-{{Item acquisition}}
-
 ## Legacy variants
 Widow's Reign has a legacy variant.
 
-{{legacy variant table header}}
-{{legacy variant table row|0.4.0
-|explicit=
-* (100-150)% increased Armour and Evasion
-* +(100-150) to maximum Life
-* +(17-23)% to Chaos Resistance
-* +(200-300) to Ailment Threshold
-* Life that would be lost by taking Damage is instead Reserved until you take no Damage to Life for 5 seconds
-}}
-{{Legacy variant table end}}
+0.4.0
 
-## Gallery
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Widow's Reign now has "Life that would be lost by taking Damage is instead Reserved until you take No Damage to Life for 3 Seconds" (previously 5 seconds).
-}}
-{{Version history table row|0.3.0c|
-* Items with Required Level 46 now require Level 45 instead, and their requirements and stats have been adjusted. Armour reduced to 148 (from 151) and Evasion reduced to 133 (from 136). This change applies to existing items. {{Undocumented}}
-}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Widow's Reign now has "Life that would be lost by taking Damage is instead Reserved until you take No Damage to Life for 3 Seconds" (previously 5 seconds).
+
+- 0.3.0c: Items with Required Level 46 now require Level 45 instead, and their requirements and stats have been adjusted. Armour reduced to 148 (from 151) and Evasion reduced to 133 (from 136). This change applies to existing items.
+
+- 0.2.0: Introduced to the game.
 
 ## See also
 * poewiki:Dissolution of the Flesh
-
-{{Navbox Unique Items}}

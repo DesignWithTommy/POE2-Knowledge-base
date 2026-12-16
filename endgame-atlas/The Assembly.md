@@ -4,10 +4,6 @@ last_edit: 2026-10-15T23:28:36Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Areas, Articles with missing files, Map areas
 
-{{Query area infoboxes
-|where=areas.id="MapVaalFactory"
-|cats=yes
-}}
 The Assembly is a map location on the Atlas, found in the Vaal City biome.
 
 Its boss is Tetzcatl, the Blazing Guardian.
@@ -28,13 +24,7 @@ To quickly reveal the entrire area:
 * Cross straight through the map to reach the final checkpoint
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* The Vaal Factory Map has been renamed to The Assembly. {{Undocumented}}
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.3.0: The Vaal Factory Map has been renamed to The Assembly.
+
+- 0.1.0: Introduced to the game.

@@ -8,10 +8,6 @@ Stats: When you gain Combo, gain an additional Combo / -0.2 seconds to current E
 
 Martial Adept is a notable Ascendancy passive skill for the Martial Artist that grants an additional Combo whenever the user gains Combo. It also reduces energy shield recharge delay time based on the amount of Combo expended.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.5.0: Introduced to the game.

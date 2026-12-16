@@ -6,30 +6,8 @@ categories: Item tables without results, Passive skill items, Quest items
 
 Passive skill items are consumable quest items that can be used to gain passive skill points for the passive skill tree or the Atlas passive skill tree.
 
-## Character passive skill items
-{{Drop enabled item table
-|where=
-    items.class_id="QuestItem" 
-    AND items.name LIKE "%Book of Specialisation%"
-|large=1
-|description=1
-}}
-
-## Atlas passive skill items
-{{Drop enabled item table
-|where=
-    items.class_id="QuestItem" 
-    AND items.name LIKE "%Book of%Knowledge%"
-|large=1
-|description=1
-}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Book of Knowledge was removed in Version 0.2.0 and replaced by Crystalline Core of Knowledge and Book of Unique Knowledge.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Book of Knowledge was removed in Version 0.2.0 and replaced by Crystalline Core of Knowledge and Book of Unique Knowledge.
+
+- 0.1.0: Introduced to the game.

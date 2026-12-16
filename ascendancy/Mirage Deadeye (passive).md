@@ -9,8 +9,5 @@ Stats: Grants Skill: Mirage Deadeye
 Mirage Deadeye is a notable Ascendancy passive skill for the Deadeye that grants the skill Mirage Deadeye, a Meta skill which creates a mirage that uses socketed ranged attack skills for a duration when you use a ranged attack skill.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

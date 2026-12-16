@@ -12,11 +12,7 @@ The Mhacha's Gift is a notable Ascendancy passive skill for the Spirit Walker th
 This skill will cause you to gain a feather every 2.67 seconds from 4.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Primal Bounty now interacts more favourably with the Olroth's Conviction Lineage Support when the Mhacha's Gift passive skill is allocated. It now tracks the number of skill empowerments remaining separately for each owl feather you spend, rather than always removing the buff after three empowerments.
-}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: Primal Bounty now interacts more favourably with the Olroth's Conviction Lineage Support when the Mhacha's Gift passive skill is allocated. It now tracks the number of skill empowerments remaining separately for each owl feather you spend, rather than always removing the buff after three empowerments.
+
+- 0.5.0: Introduced to the game.

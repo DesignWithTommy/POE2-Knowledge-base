@@ -8,19 +8,10 @@ Stats: (not in wiki data)
 
 Isn't it tempting? is a Notable Delirium Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0c|
-* (Hotfix 26) Fixed a bug where the "Isn't it tempting?" Atlas passive node wasn't functional.
-}}
-{{Version history table row|0.4.0|
-* The Isn't it tempting? Delirium Atlas Notable has been reworked, it now provides Currency which drops from Delirium Monsters in your Maps is stolen by the Map Boss, Each stolen Currency has a +20% chance to be Duplicated upon defeating the Map Boss if under the affects of Delirium.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Delirium}}
-{{Navbox Endgame}}
+- 0.4.0c: (Hotfix 26) Fixed a bug where the "Isn't it tempting?" Atlas passive node wasn't functional.
+
+- 0.4.0: The Isn't it tempting? Delirium Atlas Notable has been reworked, it now provides Currency which drops from Delirium Monsters in your Maps is stolen by the Map Boss, Each stolen Currency has a +20% chance to be Duplicated upon defeating the Map Boss if under the affects of Delirium.
+
+- 0.1.0: Introduced to the game.

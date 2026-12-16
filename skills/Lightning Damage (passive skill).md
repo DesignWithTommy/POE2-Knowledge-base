@@ -7,11 +7,7 @@ categories: Small passive skills
 Lightning Damage is a small passive skill. It can be found in several locations around the tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0e|
-* Added a new Lightning Damage and Electrocute Cluster to the passive tree in between the Ranger and Monk sections.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0e: Added a new Lightning Damage and Electrocute Cluster to the passive tree in between the Ranger and Monk sections.
+
+- 0.1.0: Introduced to the game.

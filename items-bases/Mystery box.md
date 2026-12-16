@@ -12,19 +12,15 @@ Some mystery boxes were created for Path of Exile 2 and their items are enabled 
 
 ## List of mystery boxes
 The following mystery boxes were released since Path of Exile 2's launch:
-{| class="wikitable sortable"
-! Mystery Box !! data-sort-type="date"|Starting Date !! data-sort-type="date"|Ending Date
-|-
-| Curse of the Allflame Mystery Box || July 24, 2026 ||
-|-
-| Return of the Ancients Mystery Box || May 29, 2026 ||
-|-
-| The Last of the Druids Mystery Box || December 16, 2025 || May 29, 2026 
-|-
-| The Third Edict Mystery Box || August 30, 2025 || December 16, 2025 
-|-
-| Dawn of the Hunt Mystery Box || April 9, 2025 || August 29, 2025
-|-
-|}
 
-{{sister|poewiki}}
+| Mystery Box !! data-sort-type="date"|Starting Date !! data-sort-type="date"|Ending Date
+
+| Curse of the Allflame Mystery Box || July 24, 2026 ||
+
+| Return of the Ancients Mystery Box || May 29, 2026 ||
+
+| The Last of the Druids Mystery Box || December 16, 2025 || May 29, 2026 
+
+| The Third Edict Mystery Box || August 30, 2025 || December 16, 2025 
+
+| Dawn of the Hunt Mystery Box || April 9, 2025 || August 29, 2025

@@ -9,8 +9,5 @@ Stats: Modifiers to Fire Resistance also grant Cold and Lightning Resistance at 
 Coal Stoker is a notable Ascendancy passive skill for the Smith of Kitava that grants cold and lightning resistance equal to a portion of your fire resistance.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Introduced to the game.

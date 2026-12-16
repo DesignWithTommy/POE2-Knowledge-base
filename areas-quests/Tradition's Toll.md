@@ -4,14 +4,12 @@ last_edit: 2025-09-27T22:11:52Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 2 quests, Quests
 
-{{Quest
-|name = Tradition's Toll
-|required = No
-|start = Interact with the Abandoned Rhoa in Deshar.
-|objective = Find the Final Letter.
-|completion = Deliver the Final Letter to Shambrin.
-|act = 2
-}}
+- name: Tradition's Toll
+- required: No
+- start: Interact with the Abandoned Rhoa in Deshar.
+- objective: Find the Final Letter.
+- completion: Deliver the Final Letter to Shambrin.
+- act: 2
 
 Tradition's Toll is a quest in the act 2 area Deshar.
 
@@ -23,8 +21,7 @@ __TOC__
 ## Walkthrough
 After blowing the Horn of the Vastiri, Shambrin will offer this quest.
 
-Shambrin: {{quote|As we approach Deshar, I feel I must ask something of you once more. There is someone... I care about. Let us leave it at that. I have learned she went on a lone journey to the spires three moons past... and she has not returned. The others cannot know of this, for there was neither sickness nor injury involved. Do you understand? I simply wish to know the truth of what happened, to end the pain of not knowing. If you happen to find Lailuma's body in the dunes below the spires... And if you bring me something of hers, then I will know. If you do not, then no one ever will...
-}}
+Shambrin: As we approach Deshar, I feel I must ask something of you once more. There is someone... I care about. Let us leave it at that. I have learned she went on a lone journey to the spires three moons past... and she has not returned. The others cannot know of this, for there was neither sickness nor injury involved. Do you understand? I simply wish to know the truth of what happened, to end the pain of not knowing. If you happen to find Lailuma's body in the dunes below the spires... And if you bring me something of hers, then I will know. If you do not, then no one ever will...
 
 ----
 
@@ -40,9 +37,9 @@ You found a final letter that has no named recipient. Return to the Ardura Carav
 
 * Return to the Caravan
 
-Sekhema Asala: {{quote|Why would you show me this? You fool! This folly is only harmless because there are no names on this letter. Otherwise, tradition would demand unhappy duties of me. I value each and every one of my dekhara. This why I say: get this out of my sight}}
+Sekhema Asala: Why would you show me this? You fool! This folly is only harmless because there are no names on this letter. Otherwise, tradition would demand unhappy duties of me. I value each and every one of my dekhara. This why I say: get this out of my sight
 
-Zarka: {{quote|Ah. I see. You would do well, child, not to show that letter to any other pair of eyes. If I am asked about its contents, I shall feign dementia. I suggest you... dispose of it... by giving it to someone who cannot read it. Am I being clear?}}
+Zarka: Ah. I see. You would do well, child, not to show that letter to any other pair of eyes. If I am asked about its contents, I shall feign dementia. I suggest you... dispose of it... by giving it to someone who cannot read it. Am I being clear?
 
 At this point, the player will need to speak to Shambrin to continue the quest.
 
@@ -67,7 +64,7 @@ You found a recent corpse and a final letter that has no named recipient. Return
 
 * Return the Final Letter to Shambrin
 
-Shambrin: {{quote|You found a letter? For your sake, do not speak of its contents. I will burn it. When I have the opportunity, I intend to return to Deshar and mark the location of Lailuma's body... A stone perhaps, something inconspicuous. Others will not know, but I will. She will be remembered.}}
+Shambrin: You found a letter? For your sake, do not speak of its contents. I will burn it. When I have the opportunity, I intend to return to Deshar and mark the location of Lailuma's body... A stone perhaps, something inconspicuous. Others will not know, but I will. She will be remembered.
 
 ### Speak to Shambrin
 You have returned the final letter to Shambrin. Speak to her for your reward.
@@ -85,10 +82,5 @@ You have returned the final letter to Shambrin and she has given you a Book of S
 Quest Complete - You searched Deshar and found a final letter. Shambrin burned it without reading it, but intends to secretly remember the person that wrote it.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Quests}}
+- 0.1.0: Introduced to the game.

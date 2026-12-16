@@ -4,23 +4,13 @@ last_edit: 2025-12-25T07:56:59Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Base items, Currency items
 
-{{Item
-|rarity_id                               = normal
-|name                                    = Perfect Exalted Orb
-|class_id                                = StackableCurrency
-|size_x                                  = 1
-|size_y                                  = 1
-|drop_level                              = 79
-|tags                                    = currency, default
-|metadata_id                             = Metadata/Items/Currency/CurrencyAddModToRare3
-|stack_size                              = 20
-|description                             = Augments a Rare item with a new random modifier
-|help_text                               = Right click this item then left click a rare item to apply it. Rare items can have up to six random modifiers.
-|stack_size_currency_tab                 = 5000
-|crafting_mod_level_min                  = 50
-|inventory_icon                          = Exalted Orb
-|release_version                         = 0.3.0
-}}
+- name: Perfect Exalted Orb
+- drop_level: 79
+- stack_size: 20
+- description: Augments a Rare item with a new random modifier
+- stack_size_currency_tab: 5000
+- crafting_mod_level_min: 50
+- release_version: 0.3.0
 
 Perfect Exalted Orb is a currency item that can be used to add another modifier with minimum modifier level of 50 to a rare item.
 
@@ -32,25 +22,13 @@ When combined with Omen of Greater Exaltation, both added modifiers are affected
 
 ## Related omens
 These omens can be used alongside a Perfect Exalted Orb:
-{{Drop enabled base item table
-|where = items.class_id = "omen" AND items.description LIKE "%Exalted Orb%"
-|large=1
-|description=1
-}}
 
 * Omen of Homogenising Exaltation (legacy)
-
-{{Item acquisition}}
 
 ## See also
 * Exalted Orb
 * Greater Exalted Orb
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Items}}
+- 0.3.0: Introduced to the game.

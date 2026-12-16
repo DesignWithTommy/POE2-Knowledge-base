@@ -11,11 +11,7 @@ Choice of Life is an Ascendancy passive skill for the Acolyte of Chayula that ca
 This passive requires Lucid Dreaming to be allocated first. It is mutually exclusive with Choice of Mana and Choice of Power.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Choice of Power, Choice of Life and Choice of Mana now all also grant 50% increased effect of Remnants, and 50% increased Remnant Pickup Range.
-}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Choice of Power, Choice of Life and Choice of Mana now all also grant 50% increased effect of Remnants, and 50% increased Remnant Pickup Range.
+
+- 0.3.0: Introduced to the game.

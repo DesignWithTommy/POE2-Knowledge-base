@@ -8,13 +8,6 @@ Stats: (not in wiki data)
 
 Would you like to see my face? is a Notable Delirium Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Delirium}}
-{{Navbox Endgame}}
+- 0.1.0: Introduced to the game.

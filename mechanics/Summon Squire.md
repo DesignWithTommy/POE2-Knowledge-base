@@ -4,7 +4,7 @@ last_edit: 2026-11-29T19:30:52Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Upcoming content
 
-{{New content|1.0.0}}
+1.0.0
 
 Summon Squire is a notable Ascendancy passive skill for the Knight that grants the ability to summon a Squire companion which uses socketed skills and can be equipped with its own set of equipment.
 
@@ -19,8 +19,5 @@ Class-wise, it is considered a STR/DEX class like the Duelist. It will always co
 It is somewhat similar to Path of Exile 1's Mercenaries or Animated Guardian.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: Introduced to the game.

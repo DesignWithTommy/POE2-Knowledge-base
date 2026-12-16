@@ -9,7 +9,7 @@ The Passive Skill Tree is a vast, interconnected web of passive skill in Path of
 Passive Tree Nodes are individual points on the Tree that grant specific bonuses when allocated. Nodes come in various types:
 
 * Attribute Nodes (Travel Nodes): Adds +5 to any attribute selected. This node can be changed to a different attribute for half the gold cost as refunding one passive.
-** The {{psl|Traveller's Wisdom}} passive from Pathfinder grants additional options for stat bonuses that can be selected on the attribute nodes. 
+** The Traveller's Wisdom passive from Pathfinder grants additional options for stat bonuses that can be selected on the attribute nodes. 
 * Small Passives: Provide minor bonuses to a variety of stats, such as increased damage or defenses.
 * Notable Passives: Passives which provide a significant boost to power or unique mechanics, generally requiring allocating the small passives preceding them to unlock.
 * Jewel Sockets: Special nodes that allow players to socket jewels into them, which grant highly modular bonuses. Jewels can be removed and swapped out at any time, unless they would cause a connection to break.
@@ -31,7 +31,7 @@ This structure ensures that starting positions reflect each class's core identit
 
 Some notables on the passive skill tree have prerequisite passives that need to be allocated before they can allocated or revealed. These passives do not have an Instill recipe associated with them.
 
-The Druid Ascendancy class Oracle can view exclusive passive nodes no other classes have access to. They can be allocated after taking {{psl|The Unseen Path}} passive.
+The Druid Ascendancy class Oracle can view exclusive passive nodes no other classes have access to. They can be allocated after taking The Unseen Path passive.
 
 ### Ascendancy skill tree
 Each class gains access to an Ascendancy class skill tree after completing their first Ascension Trial, which can be found within the centre circle. The Ascendancy skill tree is a small sub-tree that contains highly specialised and build-defining passive skills. They require Ascendancy passive skill points to allocate, and each difficulty of an Ascension Trial grants two Ascendancy passive points, up to 8 per character.
@@ -47,14 +47,14 @@ Characters gain one Passive Skill Point each time they gain a level. They can al
 Other sources of passive points include:
 * Site of the Chosen contains a "Mote of the Martyr's Power" interactable that only appears after a player in the league has become a Martyr of the First Edict, which grants a skill point.
 * Pathfinders can gain up to 6 passive skill points from Path Seeker and the minor nodes surrounding it.
-* Oracles can gain up to 2 passive skill points from the minor nodes preceding {{psl|The Unseen Path}} and {{psl|Entwined Realities}}.
+* Oracles can gain up to 2 passive skill points from the minor nodes preceding The Unseen Path and Entwined Realities.
 * Master-at-Arms can gain up to 1 passive skill points from the the minor nodes preceding Manifold Master.
 * Olroth's Boon grants a Weapon Set Passive Skill Point. It can be obtained from an extremely rare 10-rune Verisium Remnant.
 
 ## Weapon specialisation
 Certain quest items like the Book of Specialisation or quest rewards grant two Weapon Set Passive Skill Points, which can be allocated separately to each weapon set, with the exception of keystone passives and jewel sockets. This system provides flexibility for builds that utilize multiple weapon setups or prefer to invest in general passives. You can also allocate these passive points as regular passives instead.
 
-Each character can gain up to 24 Weapon Set Passive Skill Points throughout the course of the campaign. The Master-at-Arms passive Manifold Master converts 6 regular passives into weapon set passive points, and the Witchhunter passive {{psl|Weapon Master}} converts 100 regular passive points into weapon set passive points.
+Each character can gain up to 24 Weapon Set Passive Skill Points throughout the course of the campaign. The Master-at-Arms passive Manifold Master converts 6 regular passives into weapon set passive points, and the Witchhunter passive Weapon Master converts 100 regular passive points into weapon set passive points.
 
 One additional Weapon Set Passive Skill Point can be obtained from in Olroth's Boon, which can be obtained from extremely rare 10-rune Verisium Remnants.
 
@@ -65,224 +65,222 @@ Respecialisation, also known as "refunding" or "respeccing", is the process of r
 
 The Hooded One, and later in the game Doryani, provide this service.
 
-{| class="wikitable mw-collapsible mw-collapsed" style="width:15em"
-|+ Refund cost per level
-! Level !! Gold
+| + Refund cost per level
+| Level !! Gold
 Cost
-|-
+
 | 1 || 15
-|-
+
 | 2 || 19
-|-
+
 | 3 || 25
-|-
+
 | 4 || 31
-|-
+
 | 5 || 39
-|-
+
 | 6 || 46
-|-
+
 | 7 || 60
-|-
+
 | 8 || 73
-|-
+
 | 9 || 85
-|-
+
 | 10 || 98
-|-
+
 | 11 || 113
-|-
+
 | 12 || 128
-|-
+
 | 13 || 145
-|-
+
 | 14 || 163
-|-
+
 | 15 || 182
-|-
+
 | 16 || 211
-|-
+
 | 17 || 225
-|-
+
 | 18 || 241
-|-
+
 | 19 || 257
-|-
+
 | 20 || 273
-|-
+
 | 21 || 290
-|-
+
 | 22 || 308
-|-
+
 | 23 || 326
-|-
+
 | 24 || 344
-|-
+
 | 25 || 364
-|-
+
 | 26 || 384
-|-
+
 | 27 || 404
-|-
+
 | 28 || 425
-|-
+
 | 29 || 447
-|-
+
 | 30 || 470
-|-
+
 | 31 || 493
-|-
+
 | 32 || 517
-|-
+
 | 33 || 542
-|-
+
 | 34 || 567
-|-
+
 | 35 || 593
-|-
+
 | 36 || 620
-|-
+
 | 37 || 648
-|-
+
 | 38 || 676
-|-
+
 | 39 || 706
-|-
+
 | 40 || 736
-|-
+
 | 41 || 767
-|-
+
 | 42 || 799
-|-
+
 | 43 || 832
-|-
+
 | 44 || 866
-|-
+
 | 45 || 900
-|-
+
 | 46 || 936
-|-
+
 | 47 || 973
-|-
+
 | 48 || 1010
-|-
+
 | 49 || 1049
-|-
+
 | 50 || 1089
-|-
+
 | 51 || 1130
-|-
+
 | 52 || 1172
-|-
+
 | 53 || 1215
-|-
+
 | 54 || 1259
-|-
+
 | 55 || 1304
-|-
+
 | 56 || 1351
-|-
+
 | 57 || 1399
-|-
+
 | 58 || 1448
-|-
+
 | 59 || 1498
-|-
+
 | 60 || 1550
-|-
+
 | 61 || 1603
-|-
+
 | 62 || 1657
-|-
+
 | 63 || 1713
-|-
+
 | 64 || 1770
-|-
+
 | 65 || 1829
-|-
+
 | 66 || 1889
-|-
+
 | 67 || 1950
-|-
+
 | 68 || 2014
-|-
+
 | 69 || 2078
-|-
+
 | 70 || 2145
-|-
+
 | 71 || 2213
-|-
+
 | 72 || 2282
-|-
+
 | 73 || 2354
-|-
+
 | 74 || 2427
-|-
+
 | 75 || 2502
-|-
+
 | 76 || 2578
-|-
+
 | 77 || 2657
-|-
+
 | 78 || 2737
-|-
+
 | 79 || 2820
-|-
+
 | 80 || 2904
-|-
+
 | 81 || 3089
-|-
+
 | 82 || 3281
-|-
+
 | 83 || 3480
-|-
+
 | 84 || 3686
-|-
+
 | 85 || 3899
-|-
+
 | 86 || 4120
-|-
+
 | 87 || 4349
-|-
+
 | 88 || 4585
-|-
+
 | 89 || 4829
-|-
+
 | 90 || 5081
-|-
+
 | 91 || 5509
-|-
+
 | 92 || 5952
-|-
+
 | 93 || 6412
-|-
+
 | 94 || 6889
-|-
+
 | 95 || 7383
-|-
+
 | 96 || 7895
-|-
+
 | 97 || 8425
-|-
+
 | 98 || 8974
-|-
+
 | 99 || 9542
-|-
+
 | 100 || 10129
-|}
 
 ## Ways to interact with the skill tree
 Certain effects allow you to modify the bonuses granted by passive skills on the skill tree or even allocate passives that you haven't directly pathed into.
 
 Liquid emotions from Delirium encounters can be used to Instill an amulet or a "Raven-Touched" item to give it an enchantment modifier that allocates a notable passive skill anywhere on the tree and without using a skill point. Note that effects which allocate passives do not stack if you have already directly allocated the passive skill yourself. Additionally, certain combinations of liquid emotions can allocate special passives not normally found on the passive tree.
 
-There are also a few  on the general passive tree or certain Ascendancies that are only revealed and allocatable when either a specific combination of other notables have already been allocated (e.g. {{psl|The Hollowkeeper}}, {{psl|Path of the Renegade}}, {{psl|Sacred Unity}}) or certain conditions are unlocked (e.g. {{psl|Archon of Chayula}}).
+There are also a few  on the general passive tree or certain Ascendancies that are only revealed and allocatable when either a specific combination of other notables have already been allocated (e.g. The Hollowkeeper, Path of the Renegade, Sacred Unity) or certain conditions are unlocked (e.g. Archon of Chayula).
 
 Unique jewels such as Controlled Metamorphosis and From Nothing and certain Ascendancy passives allow you to allocate points into passives within its radius without having them be directly connected to your skill tree.
 
 Pathfinder's Path Seeker and Split Personality allows you to allocate passives from another class' starting point.
 
-Certain items and passives such as the Titan passive skill {{psl|Hulking Form}} and Time-lost jewels can additional stats granted by passives or increased their effects.
+Certain items and passives such as the Titan passive skill Hulking Form and Time-lost jewels can additional stats granted by passives or increased their effects.
 
 Unique Timeless Jewels transform passive skills within their radius, adding new modifiers or replacing them with new ones, including keystone passives, which is determined by the seed listed on its modifier.
 
@@ -292,82 +290,13 @@ Sources of Sinister Jewel Sockets can be used to obtain additional jewel sockets
 * Atlas Passive Tree
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Jewel Sockets no longer appear on the main attribute highways of the Passive Skill Tree. There are now 63 Jewel Sockets throughout the Passive Skill Tree, appearing behind Notables and connecting parts of the Passive Skill Tree. The goal with this change is to reward players for investing into the key aspects of your builds and improving the connectivity of the tree. Existing characters with missing socketed Jewels can reclaim their missing Jewels to their main inventory using the /reclaimjewels chat command.
-* Added 140 new Duelist-themed Passive Skills to the Duelist and Mercenary section of the Passive Skill Tree.
-* Added 166 new Shadow-themed Passive Skills to the Shadow and Monk section of the Passive Skill Tree.
-* Added 31 new Huntress-themed Passive Skills to the Huntress and Ranger section of the Passive Skill Tree.
-* Added 22 new Fissure-themed Passive Skills to the Warrior section of the Passive Skill Tree.
-* Added 20 new Passive Skills interacting with Fragment Skills to the Passive Skill Tree.
-* Added 37 new Totem Passive Skills to the Warrior and Druid section of the Passive Skill Tree.
-* Added 23 new Physical Spell and Pin Passive Skills to the Witch and Sorceress section of Passive Skill Tree.
-* Added 23 new Mana Flask Passive Skills to the Witch and Sorcerer section of the Passive Skill Tree.
-* Added 35 new Flask Passive Skills to the Huntress and Ranger section of the Passive Skill Tree.
-* Added 12 new Decay Passive Skills to the Witch and Sorceress section of the Passive Skill Tree.
-* Added 5 new Recoup Speed Passive Skills to the Druid section of the Passive Skill Tree. Small Passives granting Recoup now have values of 4% (previously 3%).
-* Added 8 new Ignite Speed and Fire Damage related Passive Skills to the Mercenary section of the Passive Skill Tree.
-* Added a new Keystone Passive Skill to the south-east of the Duelist/Mercenary starting location: Emergency Aid. This grants Your Companions use your Life Flasks when reaching Low Life.
-* Added a new Keystone Passive Skill to the south-east of the Duelist/Mercenary starting location: Trarthan Ingenuity. This grants You can use Grenade Skills with any Main Hand Martial Weapon and Grenade Skills require consuming 10 Mana Flask charges.
-* Added a new Keystone Passive Skill to the east of the Ranger/Huntress starting location: Arcane Archery. This grants You can equip a Wand while wielding a Bow, and 50% reduced bonuses gained from Equipped Wand.
-* Added a new Keystone Passive Skill to the north-east of the Witch/Sorceress starting location: Withering Disintegration. This grants Withered you inflict also increased Chaos Hit Damage Taken, and You deal no Damage over Time.
-* Added a new Keystone Passive Skill to the north-west of the Witch/Sorceress starting location: Indomitable Will. This provides Modifiers which add a percentage of maximum Energy Shield to your Stun or Ailment Threshold add a percentage of maximum Mana to your Stun or Ailment Threshold instead.
-* Added a new Keystone Passive Skill to the north-east of the Shadow/Monk starting location: Embrace the Night. This grants You have no Spirit, Base Maximum Nightguard is 100, +10 to Maximum Nightguard per level, Damage taken is Reserved from Nightguard before being taken from Life or Energy Shield, and Nightguard Reservation lasts for 5 seconds.
-* The Pain Attunement Keystone Passive Skill has been reworked. It now grants: "Deal 20% more Damage for 8 seconds when you are Hit by an Enemy when on Low Life" and "Hits against you have 50% more Critical Damage Bonus".
-* The Unwavering Stance Keystone Passive Skill has been reworked. It now grants: "Cannot be Light Stunned", "Hits you take while Sprinting build up 35% Heavy Stun instead of Heavily Stunning" and "Sprint bonus is halved".
-* The Dance with Death Keystone Passive Skill has been reworked and moved to the Duelist area of the passive tree, it now grants: "Hits with Parry Heavily Stun Enemies unless you have Danced with Death", "Gain Danced with Death when you Heavily Stun with Parry for 2 seconds per Monster Power", "Hits taken while using Parry Heavily Stun you, unless you started using Parry in the past 0.5 seconds" and "Using Parry causes 20% Heavy Stun buildup on you".
-* Removed sources of Maximum Endurance, Frenzy and Power Charges from the Passive Skill Tree aside from the Notable Passive Skills that granted +2, which now instead grant +1 to Maximum of a Charge.
-* Notable Passive Skills that previously had +1 Maximum Charge now instead have higher values of the other stats they were paired with.
-* All sources of Slam Aftershock chance are now Surpassing, and the amount of these stats available has been increased.
-* Removed almost all sources of increased Critical Hit chance from the Passive Skill Tree, as part of the suite of changes intended to bring crit scaling into line with other damage scaling options and prevent 100% crit chance from being easily reachable. The existing passive nodes have generally been replaced with conditional damage from Critically Hitting or Critical Damage Bonus.
-* Removed sources of Bleeding and Poison from the Passive Skill Tree, to support the goal of these ailments being harder to inflict but more powerful. This includes sources of Incision.
-* Removed sources of Armour Break, Blind, Daze and Impale from the Passive Skill Tree. These debuffs were all trivially obtainable, causing them to feel more like checkboxes than rewarding scaling vectors, and making them harder to inflict allows them to be more powerful and have more interesting interactions for builds that invest in them.
-* Flask Passive Skills that granted additional bonuses during Flask Effects have been changed to instead grant them for a fixed duration. Generally when you are using a Flask, you want to recover that resource as fast as possible, getting back to full Life or Mana to continue fighting. Previously investing into the potency of your Flasks could be a downside as the Flask effects are removed when the resource reaches Full. With fixed durations on the additional bonuses, you will get full benefit of those effects despite investing into Flasks.
-* The values of Mana Flask Recovery Rate Passive Skills have been multiplied by approximately 2.5 times their current value. This results in most granting 25% (previously 10%).
-* The values of Life Recovery from Flasks Passive Skills have been multiplied by approximately 2 times their current value. This results in most of them granting 20% (previously 10%).
-* The values of Flask Passive Skills granting Flask charges per Second has been multiplied by approximately 2.5 times their current value. This results in most granting 0.25 charges per Second (previously 0.1).
-* Removed sources of Maximum Endurance, Frenzy and Power Charges from the Passive Skill Tree aside from the Notable Passive Skills that granted +2, which now instead grants +1 to Maximum of a Charge.
-* The Growing Peril Annoint-Only Notable now grants 1% increased Chaos Damage over Time per Capped Chaos Resistance (previously 1% increased Chaos Damage over Time per Volatility).
-* The Crystal Immunities Notable Passive Skill has had its description updated to clarify that it requires more support gems of one colour than any other, not over half your support gems being the same colour.
-}}
-{{Version history table row|0.4.0d|
-* Passive Skill Tree Notable Anointment displays no longer require the player to first pickup a Distilled Emotion. These can be viewed by holding ALT when hovering a notable passive on any character.
-}}
-{{Version history table row|0.3.0|
-* Added 8 new clusters between the Warrior and Witch/Sorceress areas of the Passive Tree.
-* Added 15 new clusters to the Warrior area of the Passive Tree.
-* Added 23 new clusters to the Mercenary area of the Passive Tree.
-* Added 17 new clusters to the Ranger/Huntress area of the Passive Tree.
-* Added 17 new clusters to the Monk area of the Passive Tree.
-* Added 25 new clusters to the Witch/Sorceress areas of the Passive Tree.
-* Sources of increased Area of Effect have been lowered by approximately 25%.
-* Sources of Daze Buildup have been replaced with chance to Daze on Hit, with adjusted values.
-* Sources of reduced Reservation of Skills instead now grant increased Reservation Efficiency.
-* Many existing clusters have also received updates. These changes may result in your existing passive tree being forcefully refunded if you had allocated nodes around the areas where the layout changed.
-* A small Attribute Passive Skill has been removed on all of the outward highways between class starting locations.
-}}
-{{Version history table row|0.2.0|
-* With the addition of the Huntress and other new game mechanics we've added passive support for these throughout the Passive Skill Tree. There are many new clusters, mostly in the Huntress/Ranger area of the tree, and many existing Passive Skills have been updated. These changes may result in your existing passive tree being forcefully refunded if you had allocated nodes around the areas where the layout changed.
-* Added new Blind-related clusters.
-* Added new Volatility-related clusters.
-* Added new Ranged and Melee-related clusters.
-* Added new Hazards-related clusters.
-* Added new Companion-related clusters.
-* Added new Presence Radius and Aura-related clusters.
-* Added new Parry-related clusters.
-* Added new Banner-related clusters.
-* Added new Bleeding-related clusters.
-* Added new Thorns-related clusters.
-* Added a new Quiver-related cluster.
-* Added a new Crimson Assault Keystone Passive Skill to the south-east of the Ranger and Huntress' starting location. Crimson Assault causes Bleeding you inflict to be Aggravated, and Base Bleeding Duration to be 1 seconds.
-* Added a new Trusted Kinship Keystone Passive Skill to the south-east of the Ranger and Huntress' starting location. Trusted Kinship allows you to have two Companions of different types, causes Companions to have +1 to each Defence for every 2 of that Defence you have, and also causes you to have 30% less Defences.
-* The following Notable Passive Skills have been removed, you will no longer be able to Instil them, but existing ones will still function: Break Focus, Hold Focus, Lasting Concoctions, No Escape, Pinned Down, and Potent Concoctions.
-* 12 Jewel Sockets have been removed from the Passive Skill Tree. Existing characters with Jewels in these removed sockets can reclaim their Jewels to their main inventory using the new /reclaimjewels chat command.
-* Notable Passive Skills in the starting areas of each class can no longer be instilled (or found on Unique items like Megalomaniac). This does not fix existing items where instilled notables in the Sorceress/Witch starting area could display incorrectly on the item due to the notables being different on Witch compared to Sorceress and other classes.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki=Passive skill}}
+- 1.0.0: Jewel Sockets no longer appear on the main attribute highways of the Passive Skill Tree. There are now 63 Jewel Sockets throughout the Passive Skill Tree, appearing behind Notables and connecting parts of the Passive Skill Tree. The goal with this change is to reward players for investing into the key aspects of your builds and improving the connectivity of the tree. Existing characters with missing socketed Jewels can reclaim their missing Jewels to their main inventory using the /reclaimjewels chat command.; Added 140 new Duelist-themed Passive Skills to the Duelist and Mercenary section of the Passive Skill Tree.; Added 166 new Shadow-themed Passive Skills to the Shadow and Monk section of the Passive Skill Tree.; Added 31 new Huntress-themed Passive Skills to the Huntress and Ranger section of the Passive Skill Tree.; Added 22 new Fissure-themed Passive Skills to the Warrior section of the Passive Skill Tree.; Added 20 new Passive Skills interacting with Fragment Skills to the Passive Skill Tree.; Added 37 new Totem Passive Skills to the Warrior and Druid section of the Passive Skill Tree.; Added 23 new Physical Spell and Pin Passive Skills to the Witch and Sorceress section of Passive Skill Tree.; Added 23 new Mana Flask Passive Skills to the Witch and Sorcerer section of the Passive Skill Tree.; Added 35 new Flask Passive Skills to the Huntress and Ranger section of the Passive Skill Tree.; Added 12 new Decay Passive Skills to the Witch and Sorceress section of the Passive Skill Tree.; Added 5 new Recoup Speed Passive Skills to the Druid section of the Passive Skill Tree. Small Passives granting Recoup now have values of 4% (previously 3%).; Added 8 new Ignite Speed and Fire Damage related Passive Skills to the Mercenary section of the Passive Skill Tree.; Added a new Keystone Passive Skill to the south-east of the Duelist/Mercenary starting location: Emergency Aid. This grants Your Companions use your Life Flasks when reaching Low Life.; Added a new Keystone Passive Skill to the south-east of the Duelist/Mercenary starting location: Trarthan Ingenuity. This grants You can use Grenade Skills with any Main Hand Martial Weapon and Grenade Skills require consuming 10 Mana Flask charges.; Added a new Keystone Passive Skill to the east of the Ranger/Huntress starting location: Arcane Archery. This grants You can equip a Wand while wielding a Bow, and 50% reduced bonuses gained from Equipped Wand.; Added a new Keystone Passive Skill to the north-east of the Witch/Sorceress starting location: Withering Disintegration. This grants Withered you inflict also increased Chaos Hit Damage Taken, and You deal no Damage over Time.; Added a new Keystone Passive Skill to the north-west of the Witch/Sorceress starting location: Indomitable Will. This provides Modifiers which add a percentage of maximum Energy Shield to your Stun or Ailment Threshold add a percentage of maximum Mana to your Stun or Ailment Threshold instead.; Added a new Keystone Passive Skill to the north-east of the Shadow/Monk starting location: Embrace the Night. This grants You have no Spirit, Base Maximum Nightguard is 100, +10 to Maximum Nightguard per level, Damage taken is Reserved from Nightguard before being taken from Life or Energy Shield, and Nightguard Reservation lasts for 5 seconds.; The Pain Attunement Keystone Passive Skill has been reworked. It now grants: "Deal 20% more Damage for 8 seconds when you are Hit by an Enemy when on Low Life" and "Hits against you have 50% more Critical Damage Bonus".; The Unwavering Stance Keystone Passive Skill has been reworked. It now grants: "Cannot be Light Stunned", "Hits you take while Sprinting build up 35% Heavy Stun instead of Heavily Stunning" and "Sprint bonus is halved".; The Dance with Death Keystone Passive Skill has been reworked and moved to the Duelist area of the passive tree, it now grants: "Hits with Parry Heavily Stun Enemies unless you have Danced with Death", "Gain Danced with Death when you Heavily Stun with Parry for 2 seconds per Monster Power", "Hits taken while using Parry Heavily Stun you, unless you started using Parry in the past 0.5 seconds" and "Using Parry causes 20% Heavy Stun buildup on you".; Removed sources of Maximum Endurance, Frenzy and Power Charges from the Passive Skill Tree aside from the Notable Passive Skills that granted +2, which now instead grant +1 to Maximum of a Charge.; Notable Passive Skills that previously had +1 Maximum Charge now instead have higher values of the other stats they were paired with.; All sources of Slam Aftershock chance are now Surpassing, and the amount of these stats available has been increased.; Removed almost all sources of increased Critical Hit chance from the Passive Skill Tree, as part of the suite of changes intended to bring crit scaling into line with other damage scaling options and prevent 100% crit chance from being easily reachable. The existing passive nodes have generally been replaced with conditional damage from Critically Hitting or Critical Damage Bonus.; Removed sources of Bleeding and Poison from the Passive Skill Tree, to support the goal of these ailments being harder to inflict but more powerful. This includes sources of Incision.; Removed sources of Armour Break, Blind, Daze and Impale from the Passive Skill Tree. These debuffs were all trivially obtainable, causing them to feel more like checkboxes than rewarding scaling vectors, and making them harder to inflict allows them to be more powerful and have more interesting interactions for builds that invest in them.; Flask Passive Skills that granted additional bonuses during Flask Effects have been changed to instead grant them for a fixed duration. Generally when you are using a Flask, you want to recover that resource as fast as possible, getting back to full Life or Mana to continue fighting. Previously investing into the potency of your Flasks could be a downside as the Flask effects are removed when the resource reaches Full. With fixed durations on the additional bonuses, you will get full benefit of those effects despite investing into Flasks.; The values of Mana Flask Recovery Rate Passive Skills have been multiplied by approximately 2.5 times their current value. This results in most granting 25% (previously 10%).; The values of Life Recovery from Flasks Passive Skills have been multiplied by approximately 2 times their current value. This results in most of them granting 20% (previously 10%).; The values of Flask Passive Skills granting Flask charges per Second has been multiplied by approximately 2.5 times their current value. This results in most granting 0.25 charges per Second (previously 0.1).; Removed sources of Maximum Endurance, Frenzy and Power Charges from the Passive Skill Tree aside from the Notable Passive Skills that granted +2, which now instead grants +1 to Maximum of a Charge.; The Growing Peril Annoint-Only Notable now grants 1% increased Chaos Damage over Time per Capped Chaos Resistance (previously 1% increased Chaos Damage over Time per Volatility).; The Crystal Immunities Notable Passive Skill has had its description updated to clarify that it requires more support gems of one colour than any other, not over half your support gems being the same colour.
+
+- 0.4.0d: Passive Skill Tree Notable Anointment displays no longer require the player to first pickup a Distilled Emotion. These can be viewed by holding ALT when hovering a notable passive on any character.
+
+- 0.3.0: Added 8 new clusters between the Warrior and Witch/Sorceress areas of the Passive Tree.; Added 15 new clusters to the Warrior area of the Passive Tree.; Added 23 new clusters to the Mercenary area of the Passive Tree.; Added 17 new clusters to the Ranger/Huntress area of the Passive Tree.; Added 17 new clusters to the Monk area of the Passive Tree.; Added 25 new clusters to the Witch/Sorceress areas of the Passive Tree.; Sources of increased Area of Effect have been lowered by approximately 25%.; Sources of Daze Buildup have been replaced with chance to Daze on Hit, with adjusted values.; Sources of reduced Reservation of Skills instead now grant increased Reservation Efficiency.; Many existing clusters have also received updates. These changes may result in your existing passive tree being forcefully refunded if you had allocated nodes around the areas where the layout changed.; A small Attribute Passive Skill has been removed on all of the outward highways between class starting locations.
+
+- 0.2.0: With the addition of the Huntress and other new game mechanics we've added passive support for these throughout the Passive Skill Tree. There are many new clusters, mostly in the Huntress/Ranger area of the tree, and many existing Passive Skills have been updated. These changes may result in your existing passive tree being forcefully refunded if you had allocated nodes around the areas where the layout changed.; Added new Blind-related clusters.; Added new Volatility-related clusters.; Added new Ranged and Melee-related clusters.; Added new Hazards-related clusters.; Added new Companion-related clusters.; Added new Presence Radius and Aura-related clusters.; Added new Parry-related clusters.; Added new Banner-related clusters.; Added new Bleeding-related clusters.; Added new Thorns-related clusters.; Added a new Quiver-related cluster.; Added a new Crimson Assault Keystone Passive Skill to the south-east of the Ranger and Huntress' starting location. Crimson Assault causes Bleeding you inflict to be Aggravated, and Base Bleeding Duration to be 1 seconds.; Added a new Trusted Kinship Keystone Passive Skill to the south-east of the Ranger and Huntress' starting location. Trusted Kinship allows you to have two Companions of different types, causes Companions to have +1 to each Defence for every 2 of that Defence you have, and also causes you to have 30% less Defences.; The following Notable Passive Skills have been removed, you will no longer be able to Instil them, but existing ones will still function: Break Focus, Hold Focus, Lasting Concoctions, No Escape, Pinned Down, and Potent Concoctions.; 12 Jewel Sockets have been removed from the Passive Skill Tree. Existing characters with Jewels in these removed sockets can reclaim their Jewels to their main inventory using the new /reclaimjewels chat command.; Notable Passive Skills in the starting areas of each class can no longer be instilled (or found on Unique items like Megalomaniac). This does not fix existing items where instilled notables in the Sorceress/Witch starting area could display incorrectly on the item due to the notables being different on Witch compared to Sorceress and other classes.
+
+- 0.1.0: Introduced to the game.

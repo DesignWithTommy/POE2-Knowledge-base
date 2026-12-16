@@ -14,8 +14,5 @@ While both life and mana flasks will recover both life and mana, the flask's eff
 While Azmeri Brew is allocated, life and mana flasks will visually appear to have a red and blue swirl pattern, combining the usual UI indicators for life and mana flask charges.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Introduced to the game.

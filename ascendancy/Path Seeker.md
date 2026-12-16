@@ -8,17 +8,8 @@ Stats: (not in wiki data)
 
 Path Seeker is a notable Ascendancy passive skill for the Pathfinder that allows the player to allocate one of two skills that grant 4 passive skill points and the ability to allocate passives from either the Warrior's or Sorceress' starting points on the passive skill tree.
 
-{| class="wikitable"
-! Passive skill !! Effect
-|-
-{{psl|id=AscendancyRanger3Notable8_1|format=tablerow}}
-|-
-{{psl|id=AscendancyRanger3Notable8_3|format=tablerow}}
-|}
+| Passive skill !! Effect
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

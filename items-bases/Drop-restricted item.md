@@ -21,6 +21,5 @@ Modifiers with only numeric range changes are usually able to be rerolled using 
 Modifiers that were added or removed (unless they were simply hidden by setting the numeric value to 0) cannot be added or removed using a Divine Orb, unless otherwise specified. In some cases, this can result in "semi-legacy" items which can have a mix of current and legacy modifiers.
 
 ## Drop disabled
-{{main|List of drop-disabled items}}
 
 A drop disabled item cannot drop at all. This may be due to special item rules, the item's acquisition methods being removed from the game, or the item not being officially released. Drop-disabled items are typically finite in availability or not currently obtainable. Most drop-disabled items that do exist in-game can be traded.

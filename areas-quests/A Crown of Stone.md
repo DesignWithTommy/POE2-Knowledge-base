@@ -4,22 +4,20 @@ last_edit: 2025-09-27T20:12:29Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 2 quests, Quests
 
-{{Quest
-|name = A Crown of Stone
-|required = yes
-|start = Speak to Sekhema Asala after encountering the sandstorm at the Halani Gates
-|objective = Obtain The Flame Ruby
-|completion = Return to The Ardura Caravan and talk to Zarka
-|act = 2
-}}
+- name: A Crown of Stone
+- required: yes
+- start: Speak to Sekhema Asala after encountering the sandstorm at the Halani Gates
+- objective: Obtain The Flame Ruby
+- completion: Return to The Ardura Caravan and talk to Zarka
+- act: 2
+
 A Crown of Stone is a quest in the act 2 area The Titan Grotto.
 
-The player needs to defeat {{c|unique|Zalmarath, the Colossus}} in the Titan Grotto, who will drop {{c|quest|page=The Flame Ruby}}, which is required to finish the quest.
+The player needs to defeat Zalmarath, the Colossus in the Titan Grotto, who will drop quest, which is required to finish the quest.
 
 ## Rewards
 Level 2 Uncut Support Gem, 400 Gold
 
-## Walkthrough
 ### Use the Desert Map to travel to Valley of the Titans
 Use the Desert Map to travel to Valley of the Titans.
 
@@ -60,7 +58,7 @@ Take the Flame Ruby to the Ardura Caravan. Zarka will know what to do with it.
 
 * Give the Flame Ruby to Zarka
 
-Zarka: {{quote|This ruby is beautiful and quite haunting. Perhaps it is simply my imagination, but I feel as if there is something staring back at me from deep inside.}}
+Zarka: This ruby is beautiful and quite haunting. Perhaps it is simply my imagination, but I feel as if there is something staring back at me from deep inside.
 
 ### Take the reward from Zarka
 Zarka has offered you a reward for defeating Zalmarath, the Colossus. Take it.
@@ -73,10 +71,5 @@ Zarka rewards you with a Level 2 Uncut Support Gem and 400 Gold.
 Quest Complete - The Flame Ruby has been retrieved from the Titan Grotto and given to Zarka.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Quests}}
+- 0.1.0: Introduced to the game.

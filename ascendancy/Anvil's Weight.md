@@ -9,8 +9,5 @@ Stats: (not in wiki data)
 Anvil's Weight is a notable Ascendancy passive skill for the Warbringer that causes your hits to Break Armour proportional to the damage dealt.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

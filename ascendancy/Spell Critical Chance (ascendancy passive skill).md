@@ -7,8 +7,5 @@ categories: Ascendancy minor passive skills
 Spell Critical Chance is a minor Ascendancy passive skill for the Stormweaver that grants +12% increased Critical Hit Chance for Spells.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

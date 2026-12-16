@@ -4,31 +4,6 @@ last_edit: 2026-06-13T19:01:49Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Character classes
 
-{{Infocard
-| header = The Monk
-| 1= 
-| 2= 
-{{c|default|Gender:}} {{c|normal|M}}
-
-{{c|default|Strength:}} {{c|normal|7}}
-
-{{c|default|Dexterity:}} {{c|normal|11}}
-
-{{c|default|Intelligence:}} {{c|normal|11}}
-
-{{c|default|Weapon:}} {{c|normal|Quarterstaff}}
-* Wrapped Quarterstaff
-* Falling Thunder
-
-|3 = {{c|default|Ascendancies:}}
-
- Martial Artist
-
- Invoker
-
- Acolyte of Chayula
-
-}}
 My life has been naught but discipline and focus, preparing me for this. I fight for the Benevolent Dreamer. Free my hands, and those who seek chaos will fall before me!
 
 The Monk is a dexterity/intelligence-oriented class that specializes in unarmed and quarterstaff skills.
@@ -50,8 +25,6 @@ Years before, plagued by dreams that cast doubt on the Dreamer, the Monk had lef
 
 The Monk himself is of Ezomyte heritage.
 
-## Dialogues
-### Entering locations
 #### Act 1
 * The Riverbank: By the Dreamer's will, I have another chance.
 * Clearfell Encampment: How have the Ezomytes fallen this far?
@@ -124,7 +97,6 @@ The Monk himself is of Ezomyte heritage.
 * The Excavation: The scale of this excavation... Perhaps the Order have found something of use.
 * Heart of the Tribe: All this blood... on Tavakai’s hands. This has to end.
 
-### Boss defeated
 #### Act 1
 * The Bloated Miller: Skill always beats raw strength.
 * Beira of the Rotten Pack: —
@@ -195,7 +167,6 @@ The Monk himself is of Ezomyte heritage.
 ** Ultimate discipline!
 ** I am the master now!
 
-### Miscellaneous
 #### Full inventory
 * I carry few possessions. And I don't have room for that.
 * I must maintain a fine balance.
@@ -222,18 +193,10 @@ The Monk himself is of Ezomyte heritage.
 * Choice of an Ascendancy class: My path diverges.
 * Selecting Acolyte of Chayula Ascendancy class: The power of the Dreamer flows through me!
 
-## Gameplay video
-{{#ev:youtube|y8OL9qqnhDo}}
-
 ## Gallery
 File:Monk wanted poster.webp | The monk's wanted poster.
 File:Monk character class.jpg | 
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Characters}}
+- 0.1.0: Introduced to the game.

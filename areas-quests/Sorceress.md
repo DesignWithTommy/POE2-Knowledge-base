@@ -4,31 +4,6 @@ last_edit: 2026-08-17T13:34:34Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Character classes
 
-{{Infocard
-| header = The Sorceress
-| 1= 
-| 2= 
-{{c|default|Gender:}} {{c|normal|F}}
-
-{{c|default|Strength:}} {{c|normal|7}}
-
-{{c|default|Dexterity:}} {{c|normal|7}}
-
-{{c|default|Intelligence:}} {{c|normal|15}}
-
-{{c|default|Weapon:}} {{c|normal|Elemental Spells}}
-* Ashen Staff
-* page=Spark
-
-|3 = {{c|default|Ascendancies:}}
-
- Stormweaver
-
- Chronomancer
-
- Disciple of Varashta
-
-}}
 The elements are mine to control. I know why lightning strikes, why fire burns, and why cold freezes. They do so because I command it. The vengeance of the Maraketh will find those who have transgressed no matter where they run.
 
 The Sorceress is an intelligence-oriented class that specializes in elemental spells.
@@ -49,8 +24,6 @@ The Sorceress is a Maraketh from the Vastiri Deserts. She was banished from her 
 
 The Sorceress was also to be a tale-woman before her banishment.
 
-## Dialogues
-### Entering locations
 #### Act 1
 * The Riverbank: They... will suffer for this humiliation.
 * Clearfell Encampment: Here, there is a small trace of hope in the air.
@@ -112,7 +85,6 @@ The Sorceress was also to be a tale-woman before her banishment.
 * The Ziggurat Refuge: Did the world really just end?
 * The Temple of Chaos: The tale-women say... Chaos is a fickle master.
 
-### Boss defeated
 #### Act 1
 * The Bloated Miller: He bore the mark of Corruption... I know it.
 * Beira of the Rotten Pack: —
@@ -173,7 +145,6 @@ The Sorceress was also to be a tale-woman before her banishment.
 ** I will make my own legends now!
 ** Now, they will tell tales of me!
 
-### Miscellaneous
 #### Ascending
 * My path is clear.
 * Stormweaver: The elements are mine to wield.
@@ -200,21 +171,12 @@ The Sorceress was also to be a tale-woman before her banishment.
 * Inspiring!
 * A step closer to legend.
 
-## Gameplay video
-{{#ev:youtube|y8OL9qqnhDo}}
-
 ## Gallery
 File:Sorceress wanted poster.webp | The sorceress's wanted poster.
 File:Sorceress character class.jpg | 
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Added the new Disciple of Varashta Ascendancy Class for the Sorceress.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Characters}}
+- 0.4.0: Added the new Disciple of Varashta Ascendancy Class for the Sorceress.
+
+- 0.1.0: Introduced to the game.

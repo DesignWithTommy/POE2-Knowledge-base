@@ -15,10 +15,5 @@ This keystone's downside can be nullified if the curse is applied via methods th
 Whispers of Doom is located on the top side of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.1.0: Introduced to the game.

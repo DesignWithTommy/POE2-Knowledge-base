@@ -21,7 +21,6 @@ Recently sold items sold for Gold can be re-purchased from the Buyback tab in ca
 
 Vendors will refresh a portion of their stock whenever you level up. The Gambler gains additional chances to purchase items when you defeat unique monsters.
 
-## Locations
 ### Act 1
 In Clearfell Encampment:
 
@@ -86,9 +85,9 @@ In the Ziggurat Refuge:
 ## Disenchanting
 Any non-Normal rarity items can be destroyed and disenchanted for crafting currency shards. This process is irreversible. The resulting currency shard is solely based on the disenchanted item's rarity:
 
-* {{c|magic|Magic}} items give one Transmutation Shard
-* {{c|rare|Rare}} items give one Regal Shard, or two if it has 6+ modifiers
-* {{c|unique|Unique}} items give one Chance Shard
+* Magic items give one Transmutation Shard
+* Rare items give one Regal Shard, or two if it has 6+ modifiers
+* Unique items give one Chance Shard
 
 Disenchanting can also be used to convert basic currencies into three currencies of a lesser tier (Perfect into 3 Greaters, Greater into 3 regular).
 
@@ -100,76 +99,59 @@ Gambling lets you buy an item base of a random rarity, from a choice of a random
 ### Merchant maximum item level
 The cost of gambling is based on the item class and highest possible item level of the item bought. The item level will be the same as or lower than your character level until hitting the merchant's maximum limit. The exact formula is unknown but non-linear.
 
-{| class="wikitable"
-|+ Maximum Item Level per vendor
-|-
-! Act !! Vendor !! Maximum Item Level
-|-
+| + Maximum Item Level per vendor
+
+| Act !! Vendor !! Maximum Item Level
+
 | Act 1 || Finn || 15
-|-
+
 | Act 2 || Risu || 32
-|-
+
 | Act 3 || Alva || 44
-|-
+
 | Act 4 || Tujen || 53
-|-
+
 | Act 5 || The Hooded One || 60
-|-
+
 | Act 6 || Sekhema Asala || 64
-|-
+
 | Endgame || Ange || 82
-|}
 
 ### Item class costs
 There are eight different cost tiers. Note that quivers and jewellery have a different formula to armour and weapons. This is most stark when comparing belts to two-handed weapons.
 
-{| class="wikitable sortable"
-|+ Example costs
-|-
-! 15 ilvl cost !! Quiver-ratio !! 71 ilvl cost !! Quiver-ratio !! Item Classes
-|-
+| + Example costs
+
+| 15 ilvl cost !! Quiver-ratio !! 71 ilvl cost !! Quiver-ratio !! Item Classes
+
 | 1512 || 1.00 || 7917  || 1.00 || Quivers
-|-
+
 | 771  || 0.51 || 9067  || 1.15 || Gloves, Boots
-|-
+
 | 785  || 0.52 || 9123  || 1.15 || Shields, Foci, Helmets
-|-
+
 | 867  || 0.57 || 10081 || 1.27 || Wands, One Hand Maces, Sceptres, Bows, Spears
-|-
+
 | 1099 || 0.73 || 12897 || 1.63 || Staves, Two Hand Maces, Quarterstaves, Crossbows, Body Armours
-|-
+
 | 2420 || 1.60 || 12668 || 1.60 || Belts
-|-
+
 | 3025 || 2.00 || 15835 || 2.00 || Rings
-|-
+
 | 4537 || 3.00 || 23753 || 3.00 || Amulets
-|}
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Perfect or Greater currencies can be disenchanted at vendors for three of the lesser currencies.{{Undocumented}}
-}}
-{{Version history table row|0.2.0f|
-* Added rarity borders to items available to purchase from vendors.
-}}
-{{Version history table row|0.2.0e|
-* Disenchanting a Bind Spectre or Tame Beast gem will unbind them, allowing you to use them again.
-}}
-{{Version history table row|0.2.0|
-* Doryani now has up to 10 Waystones available to purchase, either at Tier 1, or one Tier below your highest-completed Tier.
-* The vendors in The Ziggurat Refuge and those in your Hideout now correctly have level 65 items available, rather than one having level 60 items and the other level 70.
-}}
-{{Version history table row|0.1.1|
-* Removed the level requirement to access Expedition Vendors.
-* Rarity of items in Expedition Vendor shops now increases with shop level, so shops generally have more rare items at higher levels. This doesn't affect existing shops, and you will need to use a reroll currency to generate shops with the improved rarity.
-}}
-{{Version history table row|0.1.0d|
-* (Undocumented) The Disenchanting shop menu will properly display the amount of Regal Shards gained when disenchanting a Rare item with 6 modifiers.
-}}
-{{Version history table row|0.1.0c|
-* Disenchanting Rare Items with 6 Modifiers now provides 2 Regal Shard (previously 1). The value displayed will still show as 1 until a later patch.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.3.0: Perfect or Greater currencies can be disenchanted at vendors for three of the lesser currencies.
+
+- 0.2.0f: Added rarity borders to items available to purchase from vendors.
+
+- 0.2.0e: Disenchanting a Bind Spectre or Tame Beast gem will unbind them, allowing you to use them again.
+
+- 0.2.0: Doryani now has up to 10 Waystones available to purchase, either at Tier 1, or one Tier below your highest-completed Tier.; The vendors in The Ziggurat Refuge and those in your Hideout now correctly have level 65 items available, rather than one having level 60 items and the other level 70.
+
+- 0.1.1: Removed the level requirement to access Expedition Vendors.; Rarity of items in Expedition Vendor shops now increases with shop level, so shops generally have more rare items at higher levels. This doesn't affect existing shops, and you will need to use a reroll currency to generate shops with the improved rarity.
+
+- 0.1.0d: (Undocumented) The Disenchanting shop menu will properly display the amount of Regal Shards gained when disenchanting a Rare item with 6 modifiers.
+
+- 0.1.0c: Disenchanting Rare Items with 6 Modifiers now provides 2 Regal Shard (previously 1). The value displayed will still show as 1 until a later patch.

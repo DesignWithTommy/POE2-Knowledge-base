@@ -9,8 +9,5 @@ Stats: Grants Skill: Virtuous Barrier
 Essence of Virtue is a notable Ascendancy passive skill for the Gemling Legionnaire that grants the skill Virtuous Barrier. This skill periodically generates a random Mote, which grants increased maximum life, defences, or regeneration depending on its colour. The maximum number of Motes for each colour depends on the attribute requirements of your socketed skill gems. Taking a hit removes a random Mote.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.5.0: Introduced to the game.

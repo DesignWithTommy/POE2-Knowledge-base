@@ -8,13 +8,9 @@ Stats: Melee Attack Skills have +1 to maximum number of Summoned Totems / 20% in
 
 Ancestral Artifice is a notable passive skill that increases the maximum number of Summoned Totems and the Totem Placement range.
 
-## Mechanics
 ## Location
 Ancestral Artifice is located on the bottom-left side of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

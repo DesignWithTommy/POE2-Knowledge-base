@@ -4,33 +4,26 @@ last_edit: 2026-09-06T19:21:40Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 1 quests, Articles with missing files, Expedition, Quests
 
-{{About|the league-exclusive quest in Act 1|other quests of the same name|The Runeseeker (disambiguation)}}
-{{Quest
-|name = The Runeseeker
-|required = no
-|start = Speak to Farrow
-|objective = 
-|boss = 
-|boss_image = 
-|completion = 
-|act = 1
-}}
+- name: The Runeseeker
+- required: no
+- start: Speak to Farrow
+- act: 1
+
 The Runeseeker is a quest in the Act 1 area Clearfell Encampment that serves as an introduction to the Verisium Remnant encounter and Runeforging. It is exclusive to Runes of Aldur league.
 
-Despite it being an optional quest, it has the same color in the UI as non-optional quests, such as {{ql|Secrets in the Dark}}. 
+Despite it being an optional quest, it has the same color in the UI as non-optional quests, such as Secrets in the Dark. 
 ## Rewards
 * 30x Verisium
 * Runeshape Tome
 * Verisium Anvil (unlocks Runeforging)
 
-## Walkthrough
 ### Help the man
 Help the man.
 
 ### Speak to Farrow
 Speak to Farrow.
 
-Farrow: {{Quote|Name's Farrow. Some call me Runeseeker. But Farrow'll do fine. I'm far from home. But these lands are even more... unwelcoming than I expected.}}
+Farrow: Name's Farrow. Some call me Runeseeker. But Farrow'll do fine. I'm far from home. But these lands are even more... unwelcoming than I expected.
 
 Player: 
 (Druid) Aye... couldnae have picked a worse time to visit, for you and me both. What brings ye this way, anyway? 
@@ -49,7 +42,7 @@ Player:
 
 (Witch) Unwelcoming? Really? The dead seemed quite happy to welcome you. So why are you so far from home, Farrow?  
 
-Farrow: {{Quote|Runes... inscriptions... etched into remnants from ancient times. For whatever reason, they burn brighter in all this bedlam. Now, a smith I may have been back home, but I'm no clansman. No warrior. Perhaps... we can aid each other.}}
+Farrow: Runes... inscriptions... etched into remnants from ancient times. For whatever reason, they burn brighter in all this bedlam. Now, a smith I may have been back home, but I'm no clansman. No warrior. Perhaps... we can aid each other.
 
 Player: 
 (Druid) Think I know how this goes. I keep the beasties off your back while you find what ye're lookin' for?
@@ -68,13 +61,13 @@ Player:
 
 (Witch) I take all the risk, you bask in the rewards, I take it? 
 
-Farrow (Ranger, Witch only): {{Quote|Hah! No, no. We'll share those in equal parts, of course.}}
+Farrow (Ranger, Witch only): Hah! No, no. We'll share those in equal parts, of course.
 
-Farrow: {{Quote|That's about right. But you'll also reap rewards from the knowledge we uncover...}}
+Farrow: That's about right. But you'll also reap rewards from the knowledge we uncover...
 
-Farrow: {{c|quest|Speaking of, let's investigate that remnant.}}
+Farrow: Speaking of, let's investigate that remnant.
 
-Farrow: {{Quote|Ahh... a formidable inscription. But... we can add to it. Combinations of inscriptions react to the will of the inscriber. Look here. My tome contains many runeshapes. Try your hand at one.}}
+Farrow: Ahh... a formidable inscription. But... we can add to it. Combinations of inscriptions react to the will of the inscriber. Look here. My tome contains many runeshapes. Try your hand at one.
 
 ### Use the Runeshape Tome
 Use the Runeshape Tome.
@@ -91,7 +84,7 @@ Collect your Reward.
 ### Speak to Farrow
 Speak to Farrow.
 
-Farrow: {{Quote|That was impressive. The Verisium in that remnant was mighty powerful. You did well!Now, I've travelled to Ogham because I'm researching the origins of my craft. Some Ezomytes would say runeshapes were simply brought to us by the First Ones... but I reckon there's more to the tale.}}
+Farrow: That was impressive. The Verisium in that remnant was mighty powerful. You did well!Now, I've travelled to Ogham because I'm researching the origins of my craft. Some Ezomytes would say runeshapes were simply brought to us by the First Ones... but I reckon there's more to the tale.
 
 Player: 
 (Druid) Wish I could tell ye one way or the other. Just so happens my memory's not as sharp as it once was. Now... what else d'ye need from me?  
@@ -110,9 +103,9 @@ Player:
 
 (Witch) First Ones this, First Ones that... you Ezomytes are rather dull. 
 
-Farrow (Witch only): {{Quote|Oh, come now. We mean no harm.}}
+Farrow (Witch only): Oh, come now. We mean no harm.
 
-Farrow: {{Quote|Help me in my research, and I'll do what I can to aid in your... undertakings. Seek out more remnants like this one. It'll be worth your while.}}
+Farrow: Help me in my research, and I'll do what I can to aid in your... undertakings. Seek out more remnants like this one. It'll be worth your while.
 
 ### Search the region for more Runestones
 Search the region for more Runestones.
@@ -132,7 +125,7 @@ Summon Farrow.
 ### Speak to Farrow
 Speak to Farrow.
 
-Farrow: {{c|quest|What's this then? These inscriptions... I've never laid eyes on them before. Give me a moment. Cor blimey!}}
+Farrow: What's this then? These inscriptions... I've never laid eyes on them before. Give me a moment. Cor blimey!
 
 Player: 
 (Druid) Well now... I see why ye're so taken by these runes.
@@ -151,12 +144,12 @@ Player:
 
 (Witch) How illuminating. What just happened? 
 
-Farrow (Witch only): {{Quote|Illuminating... Heh! Good one.}}
+Farrow (Witch only): Illuminating... Heh! Good one.
 
 Player: 
 (Witch) Hmph. Answer the question...  
 
-Farrow: {{Quote|The energy from the runestones seems to have... moved on. What's more, I'm picking up others in the region. If we find more like this, then I might be able to pinpoint where the energy got to.}}
+Farrow: The energy from the runestones seems to have... moved on. What's more, I'm picking up others in the region. If we find more like this, then I might be able to pinpoint where the energy got to.
 
 ### Search the region for more Runestones
 Search the region for more Runestones.
@@ -164,9 +157,9 @@ Search the region for more Runestones.
 ### Search the Hunting Grounds for Runestones
 Search the Hunting Grounds for Runestones.
 
-Farrow: {{c|quest|I'm picking up another runestone nearby!}}
+Farrow: I'm picking up another runestone nearby!
 
-Farrow: {{Quote|My tool is lighting up good and proper here. Go on. See if you can find the source. }}
+Farrow: My tool is lighting up good and proper here. Go on. See if you can find the source.
 
 Player: 
 (Druid) Aye. As ye wish. 
@@ -197,7 +190,7 @@ Summon Farrow.
 ### Speak to Farrow
 Speak to Farrow.
 
-Farrow: {{c|quest|Good work!}}
+Farrow: Good work!
 
 Player: 
 (Druid) Well now... I see why ye're so taken by these runes.
@@ -216,7 +209,7 @@ Player:
 
 (Witch) How illuminating. What just happened? 
 
-Farrow: {{Quote|Farrow: Another one... and the same result. The energy has moved on. On the bright side, it seems there's only one more signature left in the region. Seek it out!}}
+Farrow: Farrow: Another one... and the same result. The energy has moved on. On the bright side, it seems there's only one more signature left in the region. Seek it out!
 
 ### Search the region for more Runestones
 Search the region for more Runestones.
@@ -224,9 +217,9 @@ Search the region for more Runestones.
 ### Search Ogham Farmlands for Runestones
 Search Ogham Farmlands for Runestones.
 
-Farrow: {{c|quest|Well then! The last one's got to be around here somewhere!}}
+Farrow: Well then! The last one's got to be around here somewhere!
 
-Farrow: {{Quote|What's there to talk about? Only one more to find. Get on with it!}}
+Farrow: What's there to talk about? Only one more to find. Get on with it!
 
 Player: 
 (Druid) Now, boy... mind the words you choose.
@@ -245,11 +238,11 @@ Player:
 
 (Witch) Watch your tongue, Farrow, lest it forget its place in your mouth!  
 
-Farrow (Huntress): {{Quote|Ah... sorry. I get a bit... overexcited about runes. In your own time, of course.}}
+Farrow (Huntress): Ah... sorry. I get a bit... overexcited about runes. In your own time, of course.
 
-Farrow: {{Quote|You really are... Oh. You're serious. Forgive me. Just... when you have a chance.}}
+Farrow: You really are... Oh. You're serious. Forgive me. Just... when you have a chance.
 
-Farrow: {{Quote|Got a bit excited. Sorry about that. }}
+Farrow: Got a bit excited. Sorry about that.
 
 ### Touch the Runestones
 Touch the Runestones.
@@ -260,9 +253,9 @@ Summon Farrow.
 ### Speak to Farrow
 Speak to Farrow.
 
-Farrow: {{c|quest|That's it! The last one!}}
+Farrow: That's it! The last one!
 
-Farrow: {{Quote|We've done it. The energies have all coalesced. The signature is far greater now.}}
+Farrow: We've done it. The energies have all coalesced. The signature is far greater now.
 
 Player: 
 (Druid) From where does this signature stem? 
@@ -281,7 +274,7 @@ Player:
 
 (Witch) If it's so great, where is it then? 
 
-Farrow: {{Quote|Those ancient woods... That's where it's leading us.}}
+Farrow: Those ancient woods... That's where it's leading us.
 
 Player: 
 (Druid) Let's hope the Grelwood receives us with a touch more hospitality this time. Not that I'm holdin' my breath, mind.  
@@ -309,11 +302,11 @@ Summon Farrow.
 ### Speak to Farrow
 Speak to Farrow.
 
-Farrow: {{c|quest|Well, well... look at this!}}
+Farrow: Well, well... look at this!
 
-Farrow: {{Quote|The inscriptions on the tree roots match those on the runestones we found. 
+Farrow: The inscriptions on the tree roots match those on the runestones we found. 
 
-Reminds me of what I've seen in the stars, more than what I've seen at the forge. Now, if this doesn't work, I'll look a right bloody fool...}}
+Reminds me of what I've seen in the stars, more than what I've seen at the forge. Now, if this doesn't work, I'll look a right bloody fool...
 
 Player: 
 (Druid) What foul magic have you brought upon this already cursed tree?
@@ -332,15 +325,15 @@ Player:
 
 (Witch) Fancy trick! I liked that one. 
 
-Farrow (Huntress): {{Quote|A Runeseeker after all, eh?}}
+Farrow (Huntress): A Runeseeker after all, eh?
 
-Farrow: {{Quote|Not bad, eh?}}
+Farrow: Not bad, eh?
 
-Farrow: {{Quote|Nothing new, I assure you.}}
+Farrow: Nothing new, I assure you.
 
-Farrow: {{Quote|No magic of mine, I assure you.}}
+Farrow: No magic of mine, I assure you.
 
-Farrow: {{Quote|Now... best we go take a look.}}
+Farrow: Now... best we go take a look.
 
 ### Enter the Lost Catacombs
 Enter the Lost Catacombs.
@@ -354,12 +347,12 @@ Summon Farrow.
 ### Speak to Farrow
 Speak to Farrow.
 
-Farrow: {{c|quest|What is this place? Doesn't look Ezomyte... nor damned Eternal. And this... liquid Verisium... it's ancient. Good. Now I'll be able to get that out of here. But first... what's this?}}
+Farrow: What is this place? Doesn't look Ezomyte... nor damned Eternal. And this... liquid Verisium... it's ancient. Good. Now I'll be able to get that out of here. But first... what's this?
 
 ### Speak to Farrow
 Speak to Farrow.
 
-Farrow: {{Quote|This tome... hmm. Some of it is legible to me. 'Volume One: The Runes of Aldur.' 'Within the warm embrace of Aldur's teachings, he, the first Runefather, carved a future for Middengard, to liberate it from the biting frost.' Middengard? This is all... Kalguuran?}}
+Farrow: This tome... hmm. Some of it is legible to me. 'Volume One: The Runes of Aldur.' 'Within the warm embrace of Aldur's teachings, he, the first Runefather, carved a future for Middengard, to liberate it from the biting frost.' Middengard? This is all... Kalguuran?
 
 Player: 
 (Druid) Sounds like ye should've ventured to Kalguur, not Ezomyr. 
@@ -378,14 +371,14 @@ Player:
 
 (Witch) Uh oh. Are you about to have an identity crisis? 
 
-Farrow: {{Quote|I did suspect there was more to it. That's why I'm here. But yes, maybe runes are not an Ezomyte invention. I need to learn more about this 'Aldur'. 
+Farrow: I did suspect there was more to it. That's why I'm here. But yes, maybe runes are not an Ezomyte invention. I need to learn more about this 'Aldur'. 
 
-Farrow: I'll study this text further, but yes... that's what this implies. I need to learn more about this 'Aldur'.}}
+Farrow: I'll study this text further, but yes... that's what this implies. I need to learn more about this 'Aldur'.
 
 ### Speak to Farrow
 Speak to Farrow in Clearfell.
 
-Farrow: {{Quote|Here, take this. You'll need it.}}
+Farrow: Here, take this. You'll need it.
 
 ### Take the Verisium
 Take the Verisium from Farrow.
@@ -395,11 +388,11 @@ Farrow has reward you with 30x Verisium.
 ### Listen to Farrow
 Listen to Farrow.
 
-Farrow: {{Quote|Let's see what I can make with that liquid Verisium.}}
+Farrow: Let's see what I can make with that liquid Verisium.
 
 You have unlocked the Runeforging through the Verisium Anvil.
 
-Farrow: {{Quote|Now, we can do something quite powerful with this anvil. A sort of... runeforging. Let's give it a try, eh?}}
+Farrow: Now, we can do something quite powerful with this anvil. A sort of... runeforging. Let's give it a try, eh?
 
 ### Use the Verisium Anvil
 Use the Verisium Anvil to Reforge an Armour.
@@ -407,7 +400,7 @@ Use the Verisium Anvil to Reforge an Armour.
 ### Speak to Farrow
 Speak to Farrow.
 
-Farrow: {{Quote|Well... would you look at that? I'm sure we can push all this even further still. See? I told you, runeseeking is worth the risk!}}
+Farrow: Well... would you look at that? I'm sure we can push all this even further still. See? I told you, runeseeking is worth the risk!
 
 Player: 
 (Druid) Aye, lad. So it seems. 
@@ -430,11 +423,5 @@ Player:
 Quest Complete - You have activated the Runestones and unlocked the Verisium Anvil.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Quests}}
-{{Navbox Runes of Aldur}}
+- 0.5.0: Introduced to the game.

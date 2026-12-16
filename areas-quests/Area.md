@@ -4,7 +4,7 @@ last_edit: 2025-04-16T17:32:56Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Areas, Game mechanics
 
-{{distinguish|Area of effect|Area damage}}
+Area damage
 
 Area serves as generic term to describe any separately loaded zone in the game. Areas have various attributes and rule sets attributed them depending on the type of the area. Using the rules of the specific area the game creates a randomized time-limited instance of an area which can be played by the character.
 
@@ -45,17 +45,9 @@ Hostile areas:
 * Maps
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0e|
-* Increased the instance timeout time for areas with side-areas off them. This should reduce how often you return from a side area and find the main area has been reset.
-* The density of areas has been adjusted to account for level generation changes in this patch.
-}}
-{{Version history table row|0.1.1|
-* Improved and fixed inconsistencies for walkability throughout areas in the campaign as well as maps.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.2.0e: Increased the instance timeout time for areas with side-areas off them. This should reduce how often you return from a side area and find the main area has been reset.; The density of areas has been adjusted to account for level generation changes in this patch.
+
+- 0.1.1: Improved and fixed inconsistencies for walkability throughout areas in the campaign as well as maps.
+
+- 0.1.0: Introduced to the game.

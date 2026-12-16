@@ -9,8 +9,5 @@ Stats: Your speed is unaffected by Slows
 Relentless Pursuit is a notable Ascendancy passive skill for the Pathfinder that prevents slow effects from reducing your action speed.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

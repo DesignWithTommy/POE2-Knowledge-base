@@ -9,12 +9,9 @@ Stats: Reveal Weaknesses against Rare and Unique enemies / 50% more damage again
 Predatory Instinct is a notable Ascendancy passive skill for the Amazon that causes sections of a Rare or Unique enemy's life bar to have Open Weaknesses. You deal more damage against enemies whose life bar has an Open Weakness.
 
 ## Mechanics
-{{Keyword infobox|RevealWeakness}}
+RevealWeakness
 Open Weaknesses are visually distinct on an enemy's life bar. While Open Weaknesses do not inherently have any effects, they enable other stats such as the more damage modifier on Predatory Instinct or the movement and skill speed buffs granted by In for the Kill.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Introduced to the game.

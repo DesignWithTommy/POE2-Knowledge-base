@@ -4,7 +4,7 @@ last_edit: 2026-09-18T14:59:38Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Game mechanics
 
-Dodge roll is a movement skill that is possessed by default on all characters. It does not require a skill gem slot, and has a dedicated keybind {{key press|space}} by default. Holding the dodge roll button will cause your character to sprint.
+Dodge roll is a movement skill that is possessed by default on all characters. It does not require a skill gem slot, and has a dedicated keybind space by default. Holding the dodge roll button will cause your character to sprint.
 
 __TOC__
 
@@ -36,63 +36,26 @@ Certain skills and passives can modify Dodge roll or change its functions entire
 * page=Blink is a persistent buff skill that changes your dodge roll into a teleport spell with a cooldown and no longer count as dodge roll.
 * The Future-Past buff skill from Hinekora's Sight prevents dodge roll from avoiding damage while you have Foresight, but getting hit while dodge rolling with Foresight will restore your life to full and briefly prevent death afterwards.
 
-## Related skill gems
-{{Gem table
-|where = items.class_id IN ("Active Skill Gem", "Meta Skill Gem")
-  AND (items.stat_text LIKE "%dodge%" OR skill_gems.gem_description LIKE "%dodge%")
-|gem_tier = 1
-}}
-
 ## Related unique items
 These unique items have effects related to Dodge Roll:
-{{Drop enabled unique item table
-|where= items.stat_text LIKE "%dodge%"
-|large=1
-|base_item=1
-|level=1
-|stat=1
-}}
 
 ## Related passive skills
 The following passive skills are related to dodge roll:
-{{Query base passive skills
-|where=passive_skill_stats.id LIKE "%dodge%"
-}}
 
 ### Ascendancy passive skills
 The following Ascendancy passive skills are related to dodge roll:
-{{Query ascendancy passive skills
-|where= passive_skills.stat_text LIKE "%dodge%"
-   OR passive_skills.name = "Grasp of the Void"
-}}
 
 ### Keystones
 The following Keystones are related to dodge roll:
-{{Query keystone passive skills
-|where=
-     passive_skills.stat_text LIKE "%dodge%"
-}}
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0c|
-* Dodge Roll Effects and Level-up Effects are now listed under their own sections in the 'Extra' tab of the Cosmetics panel.
-}}
-{{Version history table row|0.3.0|
-* Using page=Blink no longer counts as dodge rolling.
-}}
-{{Version history table row|0.1.1|
-* More Monsters are now able to be pushed while dodge rolling. This generally applies to most Monsters smaller than a Skeleton.
-* Fixed a bug where you could briefly be unable to perform any skills if you tried to interact with an object and dodge rolled at the same time.
-* Fixed a bug where some interactables couldn't be cancelled by using dodge roll.
-* Fixed a bug with dodge roll which allowed the player to roll through Bone Walls and Frost Walls.
-* Fixed a bug with dodge roll which allowed the player to roll off of The Ardura Caravan Ramp.
-}}
-{{Version history table row|0.1.0d|
-* Player size is now set to Zero units while dodge rolling instead of One unit.
-* Some smaller monsters can now be pushed while dodge rolling. This includes monsters such as the Adorned Beetles in Keth.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.3.0c: Dodge Roll Effects and Level-up Effects are now listed under their own sections in the 'Extra' tab of the Cosmetics panel.
+
+- 0.3.0: 
+
+- 0.1.1: More Monsters are now able to be pushed while dodge rolling. This generally applies to most Monsters smaller than a Skeleton.; Fixed a bug where you could briefly be unable to perform any skills if you tried to interact with an object and dodge rolled at the same time.; Fixed a bug where some interactables couldn't be cancelled by using dodge roll.; Fixed a bug with dodge roll which allowed the player to roll through Bone Walls and Frost Walls.; Fixed a bug with dodge roll which allowed the player to roll off of The Ardura Caravan Ramp.
+
+- 0.1.0d: Player size is now set to Zero units while dodge rolling instead of One unit.; Some smaller monsters can now be pushed while dodge rolling. This includes monsters such as the Adorned Beetles in Keth.
+
+- 0.1.0: Introduced to the game.

@@ -13,28 +13,26 @@ Alternatively, up to two players can play "couch co-op" using the same player ac
 __TOC__
 
 ## Overview
-The follow party bonuses are visible when using a controller:{{confirm|lacking sources}}
+The follow party bonuses are visible when using a controller:lacking sources
 
-{| class="wikitable"
-|+ Party item drop/monster life scaling
-|-
-! # of players
+| + Party item drop/monster life scaling
+
+| # of players
 in area !! 1 !! 2 !! 3 !! 4 !! 5 !! 6
-|-
-| Currency Items || {{n/a}} || +11% || +22% || +32% || +42% || +51%
-|-
-| Other Items || {{n/a}} || +11% || +22% || +32% || +42% || +51%
-|-
-| Increased Item Rarity || {{n/a}} || +0% || +0% || +0% || +0% || +0%
-|-
-| Normal Monster Life || {{n/a}} || +50% || +100% || +150% || +200% || +250%
-|-
-| Magic Monster Life || {{n/a}} || +60% || +120% || +180% || +240% || +300%
-|-
-| Rare Monster Life || {{n/a}} || +80% || +160% || +240% || +320% || +400%
-|-
-| Unique Monster Life || {{n/a}} || +100% || +200% || +300% || +400% || +500%
-|}
+
+| Currency Items ||  || +11% || +22% || +32% || +42% || +51%
+
+| Other Items ||  || +11% || +22% || +32% || +42% || +51%
+
+| Increased Item Rarity ||  || +0% || +0% || +0% || +0% || +0%
+
+| Normal Monster Life ||  || +50% || +100% || +150% || +200% || +250%
+
+| Magic Monster Life ||  || +60% || +120% || +180% || +240% || +300%
+
+| Rare Monster Life ||  || +80% || +160% || +240% || +320% || +400%
+
+| Unique Monster Life ||  || +100% || +200% || +300% || +400% || +500%
 
 ## Effect on monsters
 Monsters gain more life for each additional player in the party.
@@ -46,7 +44,7 @@ Items dropped from monsters are increased based on the number of players nearby 
 
 * ~100% more currency drops per party member.
 * ~100% more ring/amulet drops per party member.
-* ~28% more item drops in total per party member, with skewed distributions of item classes towards more generically useful item types.{{confirm|Cited from Jonathan during a pre-EA inteview.}}
+* ~28% more item drops in total per party member, with skewed distributions of item classes towards more generically useful item types.Cited from Jonathan during a pre-EA inteview.
 
 Modifiers to item rarity from item modifiers only apply from the player who lands a killing blow. 
 
@@ -64,7 +62,6 @@ Regardless of the allocation choice, Gold is always specific to each party membe
 #### Waystones
 The chance of a waystone dropping is not affected by party size. Waystones are always allocated to the creator of the map.
 
-## Effect on experience
 ## Effect on flasks
 All nearby players will earn charges for flasks and charms when a monster is killed.
 
@@ -92,50 +89,25 @@ However, there are still several factors that may discourage players from engagi
 * Item allocation - especially in public parties, players who lose out on valuable drops due to item allocation may experience some negative emotions.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.5|
-* Party members can now gain Ritual Tribute from completing Ritual encounters. They will have their own limited selection of rewards that they can spend Tribute on to obtain, or offer up their Tribute to the King in the Mists. The rewards offered to Party members cannot be rerolled.
-* In party play, all players within the area will need to hear Aoife's introduction in order for the Ritual encounter to be started.
-}}
-{{Version history table row|0.5.0|
-* Modifiers that applies to Allies in your Presence, such as those on Sceptres and the Grip of Kulemak Unique Ring, no longer stack in a party if multiple party members have Modifiers of the same type. This change does not affect the "Allies in your Presence deal 50% increased Damage" Modifier from the Leer Cast Unique Helmet.
-* Completion of fixed locations on the Atlas is now shared with party members.
-}}
-{{Version history table row|0.4.0|
-* The Vaults of Kamasa Unique Map chests are no longer affected by party bonuses.
-}}
-{{Version history table row|0.3.0c|
-* Improved how the Vessel of Kulemak's cold beams function in party play.
-}}
-{{Version history table row|0.3.0|
-* Party members can no longer fruitlessly attempt to open Expedition portals.
-* The party member revive UI now displays whether you're too far away to revive a dead party member.
-}}
-{{Version history table row|0.2.1|
-* The bonus to the number of uniques that you got while playing in a party was significantly higher than we intended and has been lowered significantly. With the other changes to unique rarity, you will still be getting a significant buff to the number of Rare and Mythic uniques you are finding, but the overall number of uniques in party play will be lower due to finding less Commons and Uncommons. This should fix the significant advantage that party play had over solo play for wealth acquisition.
-}}
-{{Version history table row|0.2.0h|
-* Breach Splinters that drop during an encounter are now automatically collected and dropped at your location when the Breach concludes. If you're in a party it will drop multiple stacks that are randomly allocated. You can see a small notification above your character whenever a Breach Splinter is collected, similar to Gold.
-}}
-{{Version history table row|0.2.0d|
-* (Hotfix 2) During party play in campaign areas, "Respawn at Checkpoint" now automatically respawns all players together into the new Instance of the area.
-* (Hotfix 2) During party play in campaign areas, "Respawn at Checkpoint" is now only allowed if either the game is paused or all other players are dead.
-* (Hotfix 2) Being dead no longer prevents party members from pausing.
-}}
-{{Version history table row|0.2.0|
-* In parties, everyone gets to respawn that number of times.
-* Once you start a Boss fight, the respawning system will change to require the map owner to collectively respawn the entire party. This is so that you must still kill the boss from full life.
-}}
-{{Version history table row|0.1.0e|
-* Magnetic Salvo can now only use your stuck Lightning Arrows as opposed to those created by your Party Members.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-## References
-{{reflist|refs=
-}}
+- 0.5.5: Party members can now gain Ritual Tribute from completing Ritual encounters. They will have their own limited selection of rewards that they can spend Tribute on to obtain, or offer up their Tribute to the King in the Mists. The rewards offered to Party members cannot be rerolled.; In party play, all players within the area will need to hear Aoife's introduction in order for the Ritual encounter to be started.
 
-{{sister|poewiki}}
+- 0.5.0: Modifiers that applies to Allies in your Presence, such as those on Sceptres and the Grip of Kulemak Unique Ring, no longer stack in a party if multiple party members have Modifiers of the same type. This change does not affect the "Allies in your Presence deal 50% increased Damage" Modifier from the Leer Cast Unique Helmet.; Completion of fixed locations on the Atlas is now shared with party members.
+
+- 0.4.0: The Vaults of Kamasa Unique Map chests are no longer affected by party bonuses.
+
+- 0.3.0c: Improved how the Vessel of Kulemak's cold beams function in party play.
+
+- 0.3.0: Party members can no longer fruitlessly attempt to open Expedition portals.; The party member revive UI now displays whether you're too far away to revive a dead party member.
+
+- 0.2.1: The bonus to the number of uniques that you got while playing in a party was significantly higher than we intended and has been lowered significantly. With the other changes to unique rarity, you will still be getting a significant buff to the number of Rare and Mythic uniques you are finding, but the overall number of uniques in party play will be lower due to finding less Commons and Uncommons. This should fix the significant advantage that party play had over solo play for wealth acquisition.
+
+- 0.2.0h: Breach Splinters that drop during an encounter are now automatically collected and dropped at your location when the Breach concludes. If you're in a party it will drop multiple stacks that are randomly allocated. You can see a small notification above your character whenever a Breach Splinter is collected, similar to Gold.
+
+- 0.2.0d: (Hotfix 2) During party play in campaign areas, "Respawn at Checkpoint" now automatically respawns all players together into the new Instance of the area.; (Hotfix 2) During party play in campaign areas, "Respawn at Checkpoint" is now only allowed if either the game is paused or all other players are dead.; (Hotfix 2) Being dead no longer prevents party members from pausing.
+
+- 0.2.0: In parties, everyone gets to respawn that number of times.; Once you start a Boss fight, the respawning system will change to require the map owner to collectively respawn the entire party. This is so that you must still kill the boss from full life.
+
+- 0.1.0e: Magnetic Salvo can now only use your stuck Lightning Arrows as opposed to those created by your Party Members.
+
+- 0.1.0: Introduced to the game.

@@ -8,16 +8,11 @@ Stats: 120% increased Damage with Hits against Enemies that are on Low Life / 5%
 
 Finality} is a notable passive skill that increases the damage against enemies that are on low life and the damage taken while on low life.
  
-## Mechanics
 ## Location
 Finality is located on the bottom-left side of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0h|
-* Fixed a bug where the 'Finality' passive notable skill couldn't be Instilled on Amulets.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0h: Fixed a bug where the 'Finality' passive notable skill couldn't be Instilled on Amulets.
+
+- 0.1.0: Introduced to the game.

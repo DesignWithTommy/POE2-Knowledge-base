@@ -9,8 +9,5 @@ Stats: While you are not on Low Mana, you and Allies in your Presence have Unhol
 Necromantic Conduit is a notable Ascendancy passive skill for the Lich that grants you and allies in your presence Unholy Might while not on Low Mana, but passively drains mana per second.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Introduced to the game.

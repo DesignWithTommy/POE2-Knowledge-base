@@ -9,8 +9,5 @@ Stats: Cursed Enemies killed by you, or by Allies in your Presence, have a 33% c
 Rupture the Soul is a notable Ascendancy passive skill for the Lich that grants a chance for cursed enemies you or an ally in your presence kill to explode and deal chaos damage.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Introduced to the game.

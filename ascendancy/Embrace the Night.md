@@ -17,25 +17,15 @@ Note that this is not conversion, therefore additional spirit will not increase 
 Nightguard does not reduce the amount of Honour lost during a Trial of the Sekhemas, and Honour will be lost before Nightguard.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* The Acolyte of Chayula notable Embrace the Darkness has been removed.
-* Added a new Keystone Passive Skill to the north-east of the Shadow/Monk starting location: Embrace the Night. This grants You have no Spirit, Base Maximum Nightguard is 100, +10 to Maximum Nightguard per level, Damage taken is Reserved from Nightguard before being taken from Life or Energy Shield, and Nightguard Reservation lasts for 5 seconds.
-}}
-{{Version history table row|0.4.0|
-* Embrace the Darkness now gives +10 to maximum Darkness per Level (previously +8).
-}}
-{{Version history table row|0.3.0|
-* The Embrace the Darkness Notable Passive Skill now has Darkness Reservation lasts for 5 seconds (previously 10).
-}}
-{{Version history table row|0.2.0|
-* The Embrace the Darkness Ascendancy Passive Skill now provides +8 to Maximum Darkness per Level (previously +5).
-* Honour lost during the Trial of the Sekhemas is now taken before the Acolyte of Chayula's Darkness.
-}}
-{{Version history table row|0.1.0e|
-* Fixed a bug where the Monk Ascendancy node 'Embrace the Darkness' would desync when losing Life and Energy Shield.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: The Acolyte of Chayula notable Embrace the Darkness has been removed.; Added a new Keystone Passive Skill to the north-east of the Shadow/Monk starting location: Embrace the Night. This grants You have no Spirit, Base Maximum Nightguard is 100, +10 to Maximum Nightguard per level, Damage taken is Reserved from Nightguard before being taken from Life or Energy Shield, and Nightguard Reservation lasts for 5 seconds.
+
+- 0.4.0: Embrace the Darkness now gives +10 to maximum Darkness per Level (previously +8).
+
+- 0.3.0: The Embrace the Darkness Notable Passive Skill now has Darkness Reservation lasts for 5 seconds (previously 10).
+
+- 0.2.0: The Embrace the Darkness Ascendancy Passive Skill now provides +8 to Maximum Darkness per Level (previously +5).; Honour lost during the Trial of the Sekhemas is now taken before the Acolyte of Chayula's Darkness.
+
+- 0.1.0e: Fixed a bug where the Monk Ascendancy node 'Embrace the Darkness' would desync when losing Life and Energy Shield.
+
+- 0.1.0: Introduced to the game.

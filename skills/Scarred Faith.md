@@ -15,8 +15,5 @@ Despite stating enemy Power, this Keystone does work with self damage such as Sc
 Scarred Faith is located near the Druid starting cluster.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

@@ -6,15 +6,8 @@ categories: Atlas keystone passive skills, Breach
 
 Stats: Specialise in skills created by Ailith within Breach Hives / Versatility: 100% increased damage of skills created by Ailith within Breach Hives / Destruction: 50% increased number of skills created by Ailith within Breach Hives
 
-Sole Purpose is a Keystone Breach Atlas passive skill. Once allocated, the player can select one of the following options: {{psl|Sole Purpose: Versatility}}, or {{psl|Sole Purpose: Destruction}}.
+Sole Purpose is a Keystone Breach Atlas passive skill. Once allocated, the player can select one of the following options: Sole Purpose: Versatility, or Sole Purpose: Destruction.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Breach}}
-{{Navbox Endgame}}
+- 0.5.0: Introduced to the game.

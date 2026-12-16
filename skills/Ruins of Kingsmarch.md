@@ -4,11 +4,6 @@ last_edit: 2026-06-13T20:36:48Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Areas, Articles with missing files, Expedition, Map areas, Pages with broken skill links
 
-{{Query area infoboxes
-|where=areas.id = "MapUberBoss_FallenStar"
-|cats=yes
-}}
-
 Ruins of Kingsmarch is an area on the Atlas. It serves as the hub area for Expedition. It is located southeast of the Ziggurat Encampment and its location is revealed after speaking to Farrow at the Ziggurat Encampment.
 
 ## NPCs
@@ -28,10 +23,5 @@ After acquiring The Triskelion Reforged, speak to Makoru to travel to the Verisi
 The area contains a Stash.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Expedition}}
+- 0.5.0: Introduced to the game.

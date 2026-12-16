@@ -15,13 +15,7 @@ This keystone also grants charges to minions.
 Conduit is located on the top right side of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Fixed several bugs allowing stats affecting charge gain to effectively double dip. Chances to gain additional charges now only rolls before effects that change the type of change gained (such as Resonance keystone) - previously could roll twice, once before and once after. Similarly, both the above effects are only checked before effects that cause other things to gain your charges for you (such as Conduit keystone). This means only the original charge generator's stats affect the type and number of charges they give out in this way.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.4.0: Fixed several bugs allowing stats affecting charge gain to effectively double dip. Chances to gain additional charges now only rolls before effects that change the type of change gained (such as Resonance keystone) - previously could roll twice, once before and once after. Similarly, both the above effects are only checked before effects that cause other things to gain your charges for you (such as Conduit keystone). This means only the original charge generator's stats affect the type and number of charges they give out in this way.
+
+- 0.1.0: Introduced to the game.

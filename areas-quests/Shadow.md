@@ -3,25 +3,13 @@ source: https://www.poe2wiki.net/wiki/Shadow
 last_edit: 2026-12-14T16:00:21Z
 categories: Articles with missing files, Character classes, Newly released content
 
-{{New content|1.0.0}}
-{{Infocard
-| header = The Shadow
-| 1= 
-| 2= 
-{{c|default|Gender:}} {{c|normal|M}}
+1.0.0
 
-{{c|default|Strength:}} {{c|normal|7}}
-
-{{c|default|Dexterity:}} {{c|normal|11}}
-
-{{c|default|Intelligence:}} {{c|normal|11}}
-
-}}
 The Shadow is a dexterity/intelligence-oriented class that specializes in Stealth and dagger and trap skills.
 
 __TOC__
 
-The Shadow obtains a Glass Shank, Basket Trap, and {{sl|Shroud}} as his default starting weapon set and skill in The Riverbank.
+The Shadow obtains a Glass Shank, Basket Trap, and Shroud as his default starting weapon set and skill in The Riverbank.
 
 ## Ascendancy classes
 Shadows can specialize into one of these three Ascendancy classes:
@@ -32,8 +20,6 @@ Shadows can specialize into one of these three Ascendancy classes:
 ## Lore
 The Shadow is a descendant of the Perandus family, the opulent and infamous merchant family of the Eternal Empire of old. Once relying on his father's riches, he has become indebted to Prospero, god of riches and the underworld.
 
-## Dialogues
-### Entering locations
 #### Act 1
 * The Riverbank: 
 * Clearfell Encampment: 
@@ -95,7 +81,6 @@ The Shadow is a descendant of the Perandus family, the opulent and infamous merc
 * The Ziggurat Refuge: 
 * The Temple of Chaos: 
 
-### Boss defeated
 #### Act 1
 * The Bloated Miller: 
 * Beira of the Rotten Pack: 
@@ -154,7 +139,6 @@ The Shadow is a descendant of the Perandus family, the opulent and infamous merc
 * Reaching level 90: 
 * Reaching level 100:
 
-### Miscellaneous
 #### Ascending
 * This choice... is mine too make. 
 
@@ -170,21 +154,10 @@ The Shadow is a descendant of the Perandus family, the opulent and infamous merc
 * No need to spook the locals. 
 * Best not give myself away just yet...
 
-#### Using well
-#### Respec passive point
-## Gameplay video
-{{#ev:youtube|FD-lo79LtAM}}
-
 ## Trivia
 * The Shadow was originally called the Assassin, but this was changed shortly before the start of Early Access. Early recorded dialogue and the art book still reflects the old class name.
 * The Shadow is voiced by Elliot Yule, who also voiced Path of Exile 1's Shadow.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Characters}}
-{{sister|poewiki}}
+- 1.0.0: Introduced to the game.

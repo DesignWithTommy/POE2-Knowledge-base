@@ -11,7 +11,7 @@ Characters have a Character level which can be increased by earning experience, 
 
 Character level determines what equipment the character can equip (as well as attributes). It also determines the cost of respeccing passive points and gambling, as well as the item level range of items found at vendors and when gambling.
 
-Character level determines the skill level and number of sockets of granted skills from passives as well as some inherent skills such as Spear Throw. For a list of breakpoints, see {{section link|Gem socket|Skills granted by items and passive skills}}.
+Character level determines the skill level and number of sockets of granted skills from passives as well as some inherent skills such as Spear Throw. For a list of breakpoints, see Skills granted by items and passive skills.
 
 ## Monster level
 Each area has a Monster level which sets the strength of the monsters in that area.  As a rule, every monster in an area has the same level; a notable exception is Lachlann, boss of the Cemetery of the Eternals, who is set 2 levels higher than the area to account for the two additional areas the player must clear before facing him.
@@ -25,7 +25,7 @@ The monster level for Trial areas is set from the level of the token used to cre
 ## Item level
 Most types of item have an Item level which is determined by its source:
 
-* For items dropped by monsters, the item level is equal to the monster's level (which is usually, but not always, the same as the area's monster level). This level is increased by 1 for drops from a {{c|rare|rare}} monster, or 2 for drops from a {{c|unique|unique}} monster.
+* For items dropped by monsters, the item level is equal to the monster's level (which is usually, but not always, the same as the area's monster level). This level is increased by 1 for drops from a rare monster, or 2 for drops from a unique monster.
 
 * For items found in containers such as chests and strongboxes, the item level is equal to the area's monster level, plus any level bonus from strongbox modifiers such as +1 Chest Level.
 
@@ -46,11 +46,7 @@ Some item classes do not have item level. This includes currency, runes and soul
 All skills have levels. Skills that come from skill gems can have its base level increased with uncut gems, and skills that come from modifiers or passive skills will have their skill levels be based on item or character level, respectively. Support gems do not have levels. Skills have a natural level cap of 20, and their levels can be increased with modifiers, passive skills, and corruption outcomes, up to a hard maximum of 40.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.1|
-* Players no longer receive Evasion Rating scaling with level. Player base Evasion Rating is now 7 (previously 27). This will result in all classes having a 5% chance to evade baseline at level 1 with no equipment. 
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game
-}}
-{{Version history table end}}
+
+- 0.3.1: Players no longer receive Evasion Rating scaling with level. Player base Evasion Rating is now 7 (previously 27). This will result in all classes having a 5% chance to evade baseline at level 1 with no equipment.
+
+- 0.1.0: Introduced to the game

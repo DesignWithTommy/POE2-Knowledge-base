@@ -3,34 +3,17 @@ source: https://www.poe2wiki.net/wiki/Refined_Flesh_Catalyst
 last_edit: 2026-12-15T23:37:41Z
 categories: Base items, Currency items
 
-{{Item
-|rarity_id                               = normal
-|name                                    = Refined Flesh Catalyst
-|class_id                                = StackableCurrency
-|size_x                                  = 1
-|size_y                                  = 1
-|drop_level                              = 50
-|tags                                    = jewel_catalyst, life_catalyst, currency, default
-|metadata_id                             = Metadata/Items/Currency/CurrencyJewelQualityLife
-|stack_size                              = 20
-|description                             = Adds quality that enhances Life modifiers on a jewel
+- name: Refined Flesh Catalyst
+- drop_level: 50
+- stack_size: 20
+- description: Adds quality that enhances Life modifiers on a jewel
 Replaces other quality types
-|help_text                               = Right click this item then left click a jewel to apply it.
-|stack_size_currency_tab                 = 5000
-|drop_text                               = Can be obtained from the Genesis Tree using a Lavish Wombgift while Enhanced Creation or Jewel Catalyst Chance is allocated.
-|is_drop_restricted                      = true 
-|release_version                         = 0.5.0
-}}
+- stack_size_currency_tab: 5000
+- drop_text: Can be obtained from the Genesis Tree using a Lavish Wombgift while Enhanced Creation or Jewel Catalyst Chance is allocated.
+- release_version: 0.5.0
+
 Refined Flesh Catalyst is a catalyst.
 
-{{Item acquisition}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Breach|nocat=1}}
-{{Navbox Items}}
+- 0.5.0: Introduced to the game.

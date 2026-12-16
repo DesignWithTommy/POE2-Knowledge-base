@@ -12,8 +12,5 @@ The Pandemonium Armour Set is a discounted microtransaction package consisting o
 * Pandemonium Boots
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Introduced to the game.

@@ -18,7 +18,6 @@ Once a sale is completed, an icon will appear over Ange to indicate the earnings
 Only 24 non-party non-friend players can be in your hideout at once.
 
 ### Merchant's Tab
-{{main|Merchant's Tab}}
 
 Merchant's Tabs are accessed through Ange, rather than the player's stash. Items must be individually priced when placed in a Merchant's Tab. It is not possible to set a bulk price for the entire tab like with a Premium Stash Tab. However, the interface will remember the last used price. Merchant's Tabs are not granted for free; players will need to purchase or convert to at least one Merchant's Tab to be able to list items using the asynchronous trading feature.
 
@@ -32,24 +31,11 @@ Although the seller incurs no additional fee, the buyer will need to pay an addi
 The gold fee is pre-determined as "a multiplier per level of what the shop prices are". More specifically, it appears to be a function of the item's rarity tier, drop level, and other factors; the exact formula is still unknown at the moment.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.4|
-* (Hotfix 1) Fixed an issue where items under lockout period in Merchant Tabs could be lost if someone travelled to your hideout to buy the item but did not complete the purchase. We will investigate restoring the items in the future if possible.
-}}
-{{Version history table row|0.5.1|
-* (Hotfix 9) Players that travel to hideouts to purchase asynchronous trade items can no longer initiate trades directly with other players.
-}}
-{{Version history table row|0.4.0|
-* Stackable items will no longer be merged into existing item stacks when ctrl-clicking items into Merchant's Tabs.
-}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-## References
-{{reflist|refs=
+- 0.5.4: (Hotfix 1) Fixed an issue where items under lockout period in Merchant Tabs could be lost if someone travelled to your hideout to buy the item but did not complete the purchase. We will investigate restoring the items in the future if possible.
 
-}}
+- 0.5.1: (Hotfix 9) Players that travel to hideouts to purchase asynchronous trade items can no longer initiate trades directly with other players.
 
-{{sister|poewiki}}
+- 0.4.0: Stackable items will no longer be merged into existing item stacks when ctrl-clicking items into Merchant's Tabs.
+
+- 0.3.0: Introduced to the game.

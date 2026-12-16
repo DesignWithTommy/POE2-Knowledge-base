@@ -12,8 +12,5 @@ The Fourth Teaching is a notable Ascendancy passive skill for the Disciple of Va
 The recharge delay modifier reduces base energy shield recharge delay by 1 second (usually 4 seconds by default). This applies before other modifiers to start of energy shield recharge.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

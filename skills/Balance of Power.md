@@ -6,15 +6,8 @@ categories: Abyss, Atlas keystone passive skills
 
 Stats: Select an Abyss Faction to always encounter
 
-Balance of Power is a Notable Abyss Atlas passive skill. Once allocated, the player can select one of the following options: {{psl|Lightless Legions}}, {{psl|Blackblooded Dominance}}, or {{psl|From Out of the Pit}}.
+Balance of Power is a Notable Abyss Atlas passive skill. Once allocated, the player can select one of the following options: Lightless Legions, Blackblooded Dominance, or From Out of the Pit.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Abyss}}
-{{Navbox Endgame}}
+- 0.4.0: Introduced to the game.

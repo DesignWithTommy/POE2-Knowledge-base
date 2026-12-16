@@ -35,19 +35,12 @@ Along with the new expansion, the league includes balance changes, microtransact
 
 Below is a list of all challenge leagues in Path of Exile 2 in order of release, starting by the most current (times are in UTC):
 
-{{#cargo_query:
-|tables = events
-|fields = CONCAT(, events.name, )=Challenge League, release_date=Release Date, end_date =End Date, DATEDIFF(end_date,release_date)/7 =Total Weeks, release_version =Release Version
-|where = events.type = "Challenge league" 
-|order by = events.release_date DESC
-}}
-
 ### Event leagues
-{{main|Event}}
+
 Events and event leagues are typically shorter temporary leagues with challenging and/or rewarding modifiers, and often are accompanied with special cosmetic or real-life rewards based on player performance. At the end of the event, characters and their stashed items are migrated to the corresponding parent league or Void league, depending on the rules of the event.
 
 ### Private leagues
-{{main|Private league}}
+
 Private leagues are independent, temporary leagues that can be purchased with microtransaction points. Private leagues are customizable, allowing players to select their name, start time, amount of players, duration, and additional modifiers. When creating a private league, the league owner must choose a league type to base it on. This can be a variation of the current challenge league or a permanent league. By default, every private league has a base cost of 120 Path of Exile store points, a duration of 10 days, and 10 player slots. The maximum number of player slots or the duration of the league can be increased at an additional cost at any time during the league's creation or during its duration. The player that creates the league can either pay for the cost directly or crowdfund it, allowing for other players to contribute Path of Exile store points to fund the league.
 
 ## Game modes
@@ -66,23 +59,9 @@ Abbreviated as "SSF", Solo-Self Found is an optional mode that places restrictio
 A guide going over Solo Self Found and how to target specific drops in SSF is found here: Solo Self Found Guide
 
 ## Version History
-{{Version history table header}}
-{{Version history table row|0.2.0h|
-* Private leagues are available.
-}}
-{{Version history table row|0.1.1|
-* Enabled migrating from Solo-Self Found Leagues to their corresponding parent leagues (Standard or Hardcore). This can be done from the League Migrations button on the Character Selection screen.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-## References
-{{Reflist|refs=
+- 0.2.0h: Private leagues are available.
 
-}}
+- 0.1.1: Enabled migrating from Solo-Self Found Leagues to their corresponding parent leagues (Standard or Hardcore). This can be done from the League Migrations button on the Character Selection screen.
 
-{{Navbox Challenge Leagues}}
-
-{{sister|poewiki}}
+- 0.1.0: Introduced to the game.

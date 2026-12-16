@@ -4,8 +4,7 @@ last_edit: 2026-12-08T19:19:49Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Articles needing updates, Game mechanics, Interface
 
-{{Update|reason=Needs information on how tabs work cross-platform between PlayStation accounts and others}}
-{{redirect|Affinity|the modifier affinity system on certain caster weapons|Wand#Modifier affinity}}
+Wand#Modifier affinity
 The Stash is used to store additional items for the player. Items in the stash are shared between all characters on the same account with the same league. The stash can be accessed in any town or hideout, as well as certain areas.
 
 Each account comes with four basic Stash Tabs. Additional stash tabs, including specialty tabs, can be purchased through the Microtransaction store. Any tabs bought in this way apply to every league, including future leagues, in both Path of Exile and Path of Exile 2, whenever applicable. 
@@ -85,7 +84,6 @@ There are 26 options for buying stash tabs found in the "Stash tabs" section of 
 
 Increasing the tab count with these purchases will apply to every league (even the future ones). The maximum number of tabs the system can handle has been said to be over 64,000.
 
-## Special tabs
 ### Currency Stash Tab
 The Currency Stash Tab has specific spots for many types of currency, each of which can hold up to 5000 of that currency. It also has one item slot which can be used for crafting target items, and 14 spare currency slots which can hold any stackable currency.
 
@@ -105,10 +103,10 @@ The Gem Stash Tab can hold up to 500 gems and can sort them by base level, gem l
 The Flask Stash Tab can hold 500 flasks and charms, which can be sorted by item level, base type, or quality.
 
 ### Map Stash Tab
-The Map Stash Tab has 6 sub-stashes per tier of Waystone, totalling 576 Waystones per tier. Each sub-stash can be individually named and coloured, or used for trade. {{key press|Ctrl|shift|LMB}} will move the waystone to the currently open sub-stash.
+The Map Stash Tab has 6 sub-stashes per tier of Waystone, totalling 576 Waystones per tier. Each sub-stash can be individually named and coloured, or used for trade. LMB will move the waystone to the currently open sub-stash.
 
 ### Augment Stash Tab
-The Augment Stash Tab can hold up to 5000 of each augment. The tabs are separated into regular and endgame runes, Kalguuran runes (from Verisium Remnants), soul cores, idols, and ancient augments. Runes can be upgraded to next tier without the need of a Forgemaster's Bench (completing the quest {{ql|Treasures of Utzaal}} is still required).
+The Augment Stash Tab can hold up to 5000 of each augment. The tabs are separated into regular and endgame runes, Kalguuran runes (from Verisium Remnants), soul cores, idols, and ancient augments. Runes can be upgraded to next tier without the need of a Forgemaster's Bench (completing the quest Treasures of Utzaal is still required).
 
 ### Delirium Stash Tab
 The Delirium Stash Tab holds up to 5000 of each liquid emotions, Simulacrum Splinters, Simulacrum, and page=Raven's Reflection.
@@ -128,67 +126,33 @@ Merchant's Tabs are used for Asynchronous Trade. Items in the Merchant's Tab wil
 Regular Premium Stash Tabs purchased before Version 0.3.0 can be converted into Merchant's Tabs from the Accounts page on the game's website ([https://pathofexile2.com/my-account/manage/merchants-tabs link]). This change is irreversible.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Added the Abyss, Breach, Expedition and Fragments stash tabs to the game.
-}}
-{{Version history table row|0.4.0|
-* Added a stash tab affinity for Abyss items.
-* Changed the name of the Socketables Stash Tab to Augment Stash Tab.
-}}
-{{Version history table row|0.3.1b|
-* Fixed a bug which allowed you to 'upgrade' Runes, Liquid Emotions and Catalysts in the Essence Stash Tab, which could cause items to be deleted in certain cases.
-}}
-{{Version history table row|0.3.1|
-* The Stash and Merchant UI will now remember your previously entered search terms.
-}}
-{{Version history table row|0.3.0c|
-* Improved stash and stash settings navigation when using a controller.
-}}
-{{Version history table row|0.3.0|
-* Updated the Stash UI for controller.
-}}
-{{Version history table row|0.2.1|
-* The Socketable Stash Tab has been updated with spaces for the newly added socketables in this patch.
-}}
-{{Version history table row|0.2.0h|
-* Introduced the Ritual Stash Tab to the Microtransaction Store. These will be set for sale momentarily after the patch is deployed.
-* Introduced the Socketables Stash Tab to the Microtransaction Store. These will be set for sale momentarily after the patch is deployed.
-* The Flask Stash Tab can now store Charms.
-* Updated sorting of Gems in the Gem Stash Tab.
-* Fixed a bug in the Gem Stash Tab where some gems would be incorrectly found in the 'Level 1' category.
-}}
-{{Version history table row|0.2.0f|
-* Added Stash Tab Affinities for the following categories of items:
-** Socketables
-** Fragments (includes Tablets and Trial Keys)
-** Breach
-** Expedition
-** Ritual
-}}
-{{Version history table row|0.2.0|
-* The Reforging Benches in towns have been repositioned to more optimal locations. The Stash and Guild Stashes have also been slightly spaced apart to reduce misclicking.
-* Updated the 3D art of the Stash and Guild Stash.
-}}
-{{Version history table row|0.1.1d|
-* Enabled the Map Stash Tab. In Path of Exile 2 this has 6 sub-stashes for each tier of Waystone. Each sub-stash can hold 96 Waystones, totalling 576 Waystones that can be stored for each tier. You can change the name and colour for each sub-stash, and individually set each of them to public in order to list your items on the Trade website. You can check out a preview of this stash tab here!
-}}
-{{Version history table row|0.1.1|
-* Fixed a bug when stashing a Skill Gem with attached Support Gems would cause the Support Gems to become invisible. These now unpack into the relevant tab.
-* Fixed the alignment of Mirror of Kalandra within the Currency Stash Tab.
-* Fixed a client crash that could occur in couch co-op when interacting with the Unique Stash Tab.
-* Fixed a bug that sometimes prevented navigation in the hideout stash while using a controller.
-* Fixed a bug that caused some types of specialised stash tab to fail to display when accessed by both players at the same time in couch co-op.
-}}
-{{Version history table row|0.1.0e|
-* Fixed a bug when using a Gamepad where you couldn't set an individual price on an item in premium stash tabs.
-}}
-{{Version history table row|0.1.0d|
-* Keybinds for searching Stash on a controller have also been updated.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.5.0: Added the Abyss, Breach, Expedition and Fragments stash tabs to the game.
+
+- 0.4.0: Added a stash tab affinity for Abyss items.; Changed the name of the Socketables Stash Tab to Augment Stash Tab.
+
+- 0.3.1b: Fixed a bug which allowed you to 'upgrade' Runes, Liquid Emotions and Catalysts in the Essence Stash Tab, which could cause items to be deleted in certain cases.
+
+- 0.3.1: The Stash and Merchant UI will now remember your previously entered search terms.
+
+- 0.3.0c: Improved stash and stash settings navigation when using a controller.
+
+- 0.3.0: Updated the Stash UI for controller.
+
+- 0.2.1: The Socketable Stash Tab has been updated with spaces for the newly added socketables in this patch.
+
+- 0.2.0h: Introduced the Ritual Stash Tab to the Microtransaction Store. These will be set for sale momentarily after the patch is deployed.; Introduced the Socketables Stash Tab to the Microtransaction Store. These will be set for sale momentarily after the patch is deployed.; The Flask Stash Tab can now store Charms.; Updated sorting of Gems in the Gem Stash Tab.; Fixed a bug in the Gem Stash Tab where some gems would be incorrectly found in the 'Level 1' category.
+
+- 0.2.0f: Added Stash Tab Affinities for the following categories of items:; ; Socketables; ; Fragments (includes Tablets and Trial Keys); ; Breach; ; Expedition; ; Ritual
+
+- 0.2.0: The Reforging Benches in towns have been repositioned to more optimal locations. The Stash and Guild Stashes have also been slightly spaced apart to reduce misclicking.; Updated the 3D art of the Stash and Guild Stash.
+
+- 0.1.1d: Enabled the Map Stash Tab. In Path of Exile 2 this has 6 sub-stashes for each tier of Waystone. Each sub-stash can hold 96 Waystones, totalling 576 Waystones that can be stored for each tier. You can change the name and colour for each sub-stash, and individually set each of them to public in order to list your items on the Trade website. You can check out a preview of this stash tab here!
+
+- 0.1.1: Fixed a bug when stashing a Skill Gem with attached Support Gems would cause the Support Gems to become invisible. These now unpack into the relevant tab.; Fixed the alignment of Mirror of Kalandra within the Currency Stash Tab.; Fixed a client crash that could occur in couch co-op when interacting with the Unique Stash Tab.; Fixed a bug that sometimes prevented navigation in the hideout stash while using a controller.; Fixed a bug that caused some types of specialised stash tab to fail to display when accessed by both players at the same time in couch co-op.
+
+- 0.1.0e: Fixed a bug when using a Gamepad where you couldn't set an individual price on an item in premium stash tabs.
+
+- 0.1.0d: Keybinds for searching Stash on a controller have also been updated.
+
+- 0.1.0: Introduced to the game.

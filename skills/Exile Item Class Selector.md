@@ -6,14 +6,8 @@ categories: Atlas notable passive skills
 
 Stats: (not in wiki data)
 
-Exile Item Class Selector is a Notable Atlas passive skill. Once allocated, the player can select one of the following options: {{psl|Murderous Bandits}}, {{psl|Wary Travellers}}, or {{psl|Wealthy Targets}}.
+Exile Item Class Selector is a Notable Atlas passive skill. Once allocated, the player can select one of the following options: Murderous Bandits, Wary Travellers, or Wealthy Targets.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.2.0: Introduced to the game.

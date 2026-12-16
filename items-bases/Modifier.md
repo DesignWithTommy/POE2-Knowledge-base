@@ -6,32 +6,30 @@ categories: Item mechanics
 
 Modifiers are properties that can be added and randomized on items in Path of Exile 2, giving them stats, skills, and functionality. These properties provide bonuses or effects and are divided into several types:
 
-{| class="wikitable sortable"
-! Term 
-! Explanation
-|-
-| Prefix || Modifiers that typically enhance primary stats, such as increased damage, life, mana, and movement speed
-|-
-| Suffix || Modifiers that usually focus on secondary stats, like resistances, accuracy
-|-
-| Affix || A term that generally describe either a prefix or suffix
-|-
-| Implicit || An innate modifier that is, by default, present on all versions of an item
-|-
-| Explicit || A modifier generated on an item of non-normal rarity, usually via random item generation or crafting
-|-
-| Enchantment || A modifier added to an item via specific methods that use the enchantment slot. For example, this can be via augments on equipment, or via instilling an amulet with Distilled Emotions
-|-
-| Crafted || A guaranteed modifier granted by an essence, alloy or jewel-instilled emotion. An item can only have one crafted modifier.
-|-
-| Fractured || An explicit modifier that has been permanently locked in place. Fractured mods cannot be rerolled, removed, or have their values changed.
-|-
-| Corruption || A special type of enchantment modifier added to an item as a potential result of it becoming Corrupted.
-|-
-| Desecrated || Special modifiers added using preserved bones that are obscured by default. Can be revealed at the Well of Souls. 
-|}
+| Term 
+| Explanation
 
-{{c|magic|Magic}} items can have up to 2 modifiers (1 prefix and 1 suffix), while most types of {{c|rare|Rare}} items can have up to 6 modifiers (3 prefixes and 3 suffixes). The specific combination of affixes determines the overall power and utility of the item, making modifiers central to itemization and character progression.
+| Prefix || Modifiers that typically enhance primary stats, such as increased damage, life, mana, and movement speed
+
+| Suffix || Modifiers that usually focus on secondary stats, like resistances, accuracy
+
+| Affix || A term that generally describe either a prefix or suffix
+
+| Implicit || An innate modifier that is, by default, present on all versions of an item
+
+| Explicit || A modifier generated on an item of non-normal rarity, usually via random item generation or crafting
+
+| Enchantment || A modifier added to an item via specific methods that use the enchantment slot. For example, this can be via augments on equipment, or via instilling an amulet with Distilled Emotions
+
+| Crafted || A guaranteed modifier granted by an essence, alloy or jewel-instilled emotion. An item can only have one crafted modifier.
+
+| Fractured || An explicit modifier that has been permanently locked in place. Fractured mods cannot be rerolled, removed, or have their values changed.
+
+| Corruption || A special type of enchantment modifier added to an item as a potential result of it becoming Corrupted.
+
+| Desecrated || Special modifiers added using preserved bones that are obscured by default. Can be revealed at the Well of Souls. 
+
+Magic items can have up to 2 modifiers (1 prefix and 1 suffix), while most types of Rare items can have up to 6 modifiers (3 prefixes and 3 suffixes). The specific combination of affixes determines the overall power and utility of the item, making modifiers central to itemization and character progression.
 
 ## Affix tier
 Each explicit modifier has one or more tiers. A tier determines the minimum & maximum values of the mod's stat roll, or for a non-numerical mod, the power of its effect. 
@@ -78,5 +76,3 @@ On armour (equipment):
 On all items:
 * #% reduced Attribute Requirements is always local.
 ** The global version of this modifier will be phrased Equipment and Skill Gems have #% [increased/reduced] Attribute Requirements.
-
-{{sister|poewiki=Modifier}}

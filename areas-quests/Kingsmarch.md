@@ -3,10 +3,6 @@ source: https://www.poe2wiki.net/wiki/Kingsmarch
 last_edit: 2026-12-14T00:42:43Z
 categories: Areas, Town areas
 
-{{Query area infoboxes
-|where=areas.id="G4_Town"
-|cats=yes
-}}
 Kingsmarch is the town for Act 4. It is a port established by Kalguurans on the shore of Wraeclast, during Path of Exile 1, which is 20 years ago from the timeline of Path of Exile 2. The port is mentioned by the Act 3 NPC Oswald in his dialogues.
 
 __TOC__
@@ -34,26 +30,15 @@ __TOC__
 * Ship - Travel to the Karui islands.
 
 ## Quests
-* {{ql|The Search}}
-* {{ql|Dark Mists}}
-* {{ql|Tribal Medicine}}
-* {{ql|Hostile Takeover}}
-* {{ql|Forgotten Bounty}}
-* {{ql|Siege of Oriath}}
-
-## Videos
-{{#ev:youtube|p99w_PEFgqE|||OST: Kingsmarch (Early Access)}}
+* The Search
+* Dark Mists
+* Tribal Medicine
+* Hostile Takeover
+* Forgotten Bounty
+* Siege of Oriath
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.1|
-* Added Jacob, the Town Crier to Kingsmarch, who will update the town on your journey as you progress through Act 4.
-}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox World}}
+- 0.3.1: Added Jacob, the Town Crier to Kingsmarch, who will update the town on your journey as you progress through Act 4.
 
-{{sister|poewiki}}
+- 0.3.0: Introduced to the game.

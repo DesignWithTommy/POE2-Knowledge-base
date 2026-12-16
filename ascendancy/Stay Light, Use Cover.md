@@ -14,8 +14,5 @@ Defend with 200% of Armour: Similar modifiers will not stack with this.
 Stay Light, Use Cover can mitigate more damage against bigger hits, but limits your effectiveness against smaller hits. It can be useful for builds that stack several types of mitigation, rather than solely stacking armour or percentage damage reduction.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Introduced to the game.

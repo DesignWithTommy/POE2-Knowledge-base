@@ -3,15 +3,12 @@ source: https://www.poe2wiki.net/wiki/Oswald
 last_edit: 2026-12-15T18:39:49Z
 categories: Act 3 NPCs
 
-{{NPC
-|portrait = Oswald portrait.png
-|name         = Oswald
-|fullname     = 
-|area1        = Ziggurat Encampment (Act 3)
-|function     = Vendor
-|quest1       = Treasures of Utzaal
-|image        = Oswald NPC screenshot.jpg
-}}
+- portrait: Oswald portrait.png
+- name: Oswald
+- area1: Ziggurat Encampment (Act 3)
+- function: Vendor
+- quest1: Treasures of Utzaal
+- image: Oswald NPC screenshot.jpg
 
 Oswald is an NPC that lives in the Ziggurat Encampment in Act 3. He is a treasure hunter who wrote the Explorer's Guide to Utzaal in 1619 IC, documenting its various monsters.
 
@@ -59,10 +56,5 @@ If you see a statue of a monkey, it means treasure. It may be a vault. May be a 
 She sounded... well, filthy. I don't know how those Treasure Hunters made it in there, but I sure feel for them. We all know risk is part of the job but... what a way to go. Boggles the mind really.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox NPCs}}
+- 0.1.0: Introduced to the game.

@@ -9,8 +9,5 @@ Stats: 30% increased Melee Damage when on Full Life / 16% increased Attack Speed
 Initiative is a notable passive skill.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

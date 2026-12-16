@@ -12,12 +12,5 @@ Soulless Form is a notable Ascendancy passive skill for the Lich and Abyssal Lic
 This passive skill disables the character's default mana regeneration rate of 4%, and instead adds flat mana regen based on 6% of your maximum life. This regeneration is affected by mana regeneration and recovery rate; it is not affected by life regeneration/recovery rate.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-## References
-{{reflist|refs=
-}}
+- 0.2.0: Introduced to the game.

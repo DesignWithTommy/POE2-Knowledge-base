@@ -8,13 +8,6 @@ Stats: 1% increased Quantity of Items dropped by Monsters per Runic Modifier
 
 Calculated Investment: Quantity is an Expedition Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.4|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Expedition}}
-{{Navbox Endgame}}
+- 0.5.4: Introduced to the game.

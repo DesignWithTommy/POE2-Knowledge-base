@@ -3,8 +3,6 @@ source: https://www.poe2wiki.net/wiki/Solo_Self_Found_Guide
 last_edit: 2026-12-15T23:55:00Z
 categories: Guides
 
-{{Guide|subject=Solo self found (SSF) game mode}}
-
 # Overview
 Abbreviated as "SSF", Solo-Self Found is an optional mode that places restrictions on how players can interact. Players in this mode cannot join parties or trade with other players, and cannot access other trading interfaces such as asynchronous trade, which tends to make progression more difficult and requires more extensive game knowledge for progression. At any time, players can opt to migrate their character from a SSF league to the corresponding trade-enabled parent league at any time, but this cannot be reversed once completed. 
 
@@ -17,7 +15,6 @@ SSF philosophy in many games is not just about increasing difficulty, but about 
 
 Note: Join Global 773 for SSF chat community
 
-# How to Farm specific items from each mechanic
 ### Do current league mechanic Conquerors of Wraeclast to get:
 * General currency, gold and equipment from battle treasuries
 * page=Crimson Copper, Crimson Leather and Crimson Silver to upgrade modifier tiers on items up to ilvl 35 (early game campaign ONLY)
@@ -53,7 +50,7 @@ Note: Join Global 773 for SSF chat community
 * Specific Unique items you want
 * Omens like for example Omen of Greater Exaltation, Omen of Dextral Exaltation and Omen of Whittling
 * Getting a specific chase unique by using an Orb of Chance with an Omen of the Ancients or Omen of Chance
-* Ritual only idols from The Queen's Ritual, which can only appear after {{psl|Mysterious Rites}} is allocated
+* Ritual only idols from The Queen's Ritual, which can only appear after Mysterious Rites is allocated
 * From Nothing unique jewel
 * Pinnacle boss: The Bodach
 
@@ -214,20 +211,6 @@ Note: Join Global 773 for SSF chat community
 After you complete your first Precursor Tower, the Fortress will appear.
 
 Do fortress questline to unlock Atlas passive nodes which affect all maps:
-# Path to unlock +1 tablet mod (there is one in the center of the tree, and one at the very top; rush the first one)
-## CTRL+F search and get all early "Tablet" and "Waystone" nodes 
-## Unlock on atlas "Irradiated tablets can now drop" (they don't drop by default anymore)
-## Clear a corrupted tower area to unlock Doryani as a master. He gives you +1 revives, so you can do 6 mod maps, with 3 tablets, and have double the tries 
-# Stay in fortress until you get to red maps (T11+) and you get at least the first +1 tablet mod passive
-# Now either:
-## If you want to do a specific league mechanic, you can venture out and do their questline with semi-decent atlas bonuses until you unlock most of its tree
-## Note: You don't need to path to each league mechanic, you can simply place a map near each league mechanic starting location
-## If your build is feeling strong, finish the Arbiter of divinity questline (it unlocks all atlas points), and rush to the top of the tree for 4 mod tablets
-# Later:
-## Either hunt matriarch/patriarch citadels (red beam in the fog) to do arbiter of divinity once and it instantly unlocks full atlas
-## Or just finish the atlas manually the hard way one map at a time if you don't feel like exploring or bossing
 # Enjoy game
 
 Note: Normal mapping does NOT progress atlas, only maps within the fortress walls that have an "Ancient" modifier on top of them. You can grab the atlas passive that makes "Ancient" modifier maps when you explore a tower to get "Ancient" modifiers outside the fortress.
-
-{{Navbox Endgame}}

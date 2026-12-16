@@ -3,13 +3,11 @@ source: https://www.poe2wiki.net/wiki/Conquerors_of_Wraeclast
 last_edit: 2026-12-15T13:01:43Z
 categories: Conquerors of Wraeclast, Newly released content, Pages with broken skill links, Stubs
 
-{{stub}}
-{{new  content|1.0.0}}
+1.0.0
 Conquerors of Wraeclast is the primary league mechanic of Conquerors of Wraeclast league.
 
 __TOC__
 
-## Mechanics
 ### Conqueror missions
 During the campaign, players can complete encounters at various points of interest to be obtain Supplies and be able to recruit a variety of troops for Gold. Troops can be deployed in Conqueror missions to defend villages or attack enemy fortresses, with the player's character leading the charge.
 
@@ -25,13 +23,11 @@ Severa can be challenged as a pinnacle boss.
 ### Factions
 Upon reaching the endgame, players must choose to join one of three factions before continuing progression into the Atlas, each with its own style of fortress and troops to recruit. This choice can be changed after completing the league's endgame storyline. These fortresses can be upgraded to improve the power of your troops.
 
-{| class="wikitable sortable"
-|+ Wraeclast Factions
-|-
-! Faction !! Karui !! Ezomyte !! Maraketh
-|-
+| + Wraeclast Factions
+
+| Faction !! Karui !! Ezomyte !! Maraketh
+
 | Castle || Island Stronghold || River Keep || Desert Rampart
-|}
 
 After completing the endgame Conquerors of Wraeclast storyline, an asynchronous pseudo-PVP mode is enabled, and players of different factions can compete to conquer over 100 castles across the Atlas. The ownership of these castles is shared across all players in a league. Each castle conquered grants all players of that faction increased item rarity per claimed castle and access to special maps with rewarding modifiers. Additionally, the Atlas can use these castles as starting points for exploration, skipping the need for the maps to be connected to the starting area. 
 
@@ -49,10 +45,5 @@ They can also be given tablets, which will add rewards from the tablet's respect
 * Castrian, Vindicator of Dawn
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Conquerors of Wraeclast}}
+- 1.0.0: Introduced to the game.

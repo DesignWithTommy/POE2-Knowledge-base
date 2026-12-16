@@ -9,8 +9,5 @@ Stats: Grants Skill: Hollow Focus
 Hollow Focus Technique is a notable Ascendancy passive skill for the Martial Artist that grants the skill Hollow Focus. The skill periodically summons a spectral bell at a random nearby location. When the bell struck by the user with an attack, it breaks and releases a shockwave that deals damage to nearby enemies and Heavy Stunning enemies Primed for Stun. The bells are also always Primed for Stun and ready to be culled and hits against the bell will always be a critical hit.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.5.0: Introduced to the game.

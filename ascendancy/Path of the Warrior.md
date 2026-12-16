@@ -11,8 +11,5 @@ Path of the Warrior is an Ascendancy passive skill for the Pathfinder that grant
 This passive requires Path Seeker to be allocated first. It is mutually exclusive with Path of the Sorceress.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

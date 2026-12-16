@@ -9,8 +9,5 @@ Stats: Grants Skill: Apocalypse
 Bringer of the Apocalypse is a notable Ascendancy passive skill for the Shaman that grants the skill Apocalypse. The skill can be used after building enough Glory by dealing elemental damage with hits, calling down many hailstorms, meteors, and lightning bolts over a large area around the user for a duration.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

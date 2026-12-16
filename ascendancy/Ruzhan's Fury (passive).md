@@ -11,8 +11,5 @@ Ruzhan's Fury  is a notable Ascendancy passive skill for the Disciple of Varasht
 Barya of Ruzhan and its connected passive skills do not have preceding small passives, therefore only requiring a single passive each to allocate.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

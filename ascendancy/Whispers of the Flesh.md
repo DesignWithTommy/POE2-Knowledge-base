@@ -9,14 +9,9 @@ Stats: Targets Cursed by you have at least 15% of Life Reserved / Targets Cursed
 Whispers of the Flesh is a notable Ascendancy passive skill for the Blood Mage that causes your curses to reserve a portion of the affected enemy's life and prevents them from regenerating life.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Whispers of the Flesh now also grants Targets Cursed by you have 100% reduced Life Regeneration Rate.
-}}
-{{Version history table row|0.3.0|
-* The Open Sores Notable Passive Skill has been renamed to Whispers of the Flesh, and no longer grants Your Curses have Infinite Duration. Instead, it now grants Enemies affected by your Curses have at least 15% of Life Reserved.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Whispers of the Flesh now also grants Targets Cursed by you have 100% reduced Life Regeneration Rate.
+
+- 0.3.0: The Open Sores Notable Passive Skill has been renamed to Whispers of the Flesh, and no longer grants Your Curses have Infinite Duration. Instead, it now grants Enemies affected by your Curses have at least 15% of Life Reserved.
+
+- 0.1.0: Introduced to the game.

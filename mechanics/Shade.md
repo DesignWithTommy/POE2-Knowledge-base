@@ -3,7 +3,7 @@ source: https://www.poe2wiki.net/wiki/Shade
 last_edit: 2026-12-15T17:41:43Z
 categories: Game mechanics, Newly released content
 
-{{New content|1.0.0}}
+1.0.0
 Shades are shadowy copies of their creator. They are generally used for dagger skills and skills related to Stealth.
 
 ## Description

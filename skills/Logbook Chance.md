@@ -8,13 +8,6 @@ Stats: 10% increased Quantity of Expedition Logbooks dropped by Runic Monsters i
 
 Logbook Chance is a Expedition Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Expedition}}
-{{Navbox Endgame}}
+- 0.3.0: Introduced to the game.

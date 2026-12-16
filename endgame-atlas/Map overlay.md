@@ -23,44 +23,35 @@ In endgame maps, Rare and boss monsters are shown on the overlay once the area h
 Pressing the map key will toggle the map on or off, which also toggles the Corner map, a smaller version of the overlay in the top right corner.
 
 The options menu has the following options in the Interface tab:
-{| class="wikitable"
-|+ Map
-|-
-! Header text !! Header text !! Header text
-|-
-| Show Corner Map || {{tick}} || Show the Corner map in the top right corner when the map overlay is toggled off.
-|-
-| Auto-Center Map|| {{tick}} || 
-|-
+
+| + Map
+
+| Header text !! Header text !! Header text
+
+| Show Corner Map ||  || Show the Corner map in the top right corner when the map overlay is toggled off.
+
+| Auto-Center Map||  || 
+
 | Landscape Transparency || Slider|| Adjusts the visibility of shaded terrain.
-|-
+
 | Map Transparency || Slider|| Adjusts the visibility of the walkable border of the area.
-|-
+
 | Map Zoom || Slider || 
-|-
-| Show Ally Names || {{tick}}  || This toggles names of Party members being visible on the Map overlay. It doesn't show names of other allies such as minions.
-|-
-| Show Point of Interest Names || {{tick}} || This toggles names above marked locations on both the Map overlay and Corner map. It also affects the names of NPCs and Waypoints.
-|-
-| Hide Map Overlay Mods || {{tick}} || This toggles whether modifiers for the current map are listed in the top right corner. They are only visible when the Map overlay is toggled on.
-|}
+
+| Show Ally Names ||   || This toggles names of Party members being visible on the Map overlay. It doesn't show names of other allies such as minions.
+
+| Show Point of Interest Names ||  || This toggles names above marked locations on both the Map overlay and Corner map. It also affects the names of NPCs and Waypoints.
+
+| Hide Map Overlay Mods ||  || This toggles whether modifiers for the current map are listed in the top right corner. They are only visible when the Map overlay is toggled on.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Added an objective icon for activating all checkpoints. When a player activates all checkpoints and completes the map, all map content minimap icons will be revealed.
-}}
-{{Version history table row|0.2.0e|
-* During endgame a common issue is missing a Rare Monster in the corner of the map that you didn't happen to explore. In order to mitigate this issue, we have changed rares to show up on the minimap at all times.
-}}
-{{Version history table row|0.1.1c|
-* Added Minimap Icons for Strongboxes.
-* Minimap Icons for League mechanics now remain visible regardless of how far away you travel from them, making it easier to return to them later.
-}}
-{{Version history table row|0.1.0c|
-* Rare Monsters in Map areas are now revealed on the minimap when there are 200 Monsters remaining (previously 50).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Added an objective icon for activating all checkpoints. When a player activates all checkpoints and completes the map, all map content minimap icons will be revealed.
+
+- 0.2.0e: During endgame a common issue is missing a Rare Monster in the corner of the map that you didn't happen to explore. In order to mitigate this issue, we have changed rares to show up on the minimap at all times.
+
+- 0.1.1c: Added Minimap Icons for Strongboxes.; Minimap Icons for League mechanics now remain visible regardless of how far away you travel from them, making it easier to return to them later.
+
+- 0.1.0c: Rare Monsters in Map areas are now revealed on the minimap when there are 200 Monsters remaining (previously 50).
+
+- 0.1.0: Introduced to the game.

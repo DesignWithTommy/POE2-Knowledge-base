@@ -4,7 +4,7 @@ last_edit: 2025-10-10T15:10:35Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Buffs
 
-{{keyword infobox|PerfectionBuff}}
+PerfectionBuff
 
 Perfection is a stackable buff that grants more damage.
 
@@ -12,8 +12,5 @@ Perfection is a stackable buff that grants more damage.
 * Perfection
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Introduced to the game.

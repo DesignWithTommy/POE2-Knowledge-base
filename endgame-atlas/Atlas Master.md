@@ -12,40 +12,24 @@ Each specialisation contains 12 passive skills, divided into four groups of thre
 Each time you complete a mission in the Master's quest, it will unlock a passive point for their specialisation and a row of skills in them. You can select more than one passive from the same row. Once their quest is fully completed, you will be able to select up to 4 out of 12 passives.
 
 ## Overview
-{| class="wikitable" style="text-align: center;"
-! Master !! Specialisation !! Unlock !! Mission
-|-
+
+| Master !! Specialisation !! Unlock !! Mission
+
 | Doryani
 | Doryani's Science
 | Clear a Corrupted Nexus
 | Find & cleanse Corrupted Nexuses
-|-
+
 | Hilda
 | Hilda's Hunting
 | Visit Hilda's Campsite (located southwest)
 | Hunt down a Great Beast boss
-|-
+
 | Jado
 | Jado's Spycraft
 | Complete an Anomaly map
 | Complete all Anomaly maps
-|}
-
-### Doryani Keystone Skills
-{{:Doryani's Science}}
-
-### Hilda Keystone Skills
-{{:Hilda's Hunting}}
-
-### Jado Keystone Skills
-{{:Jado's Spycraft}}
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-## References
-{{reflist}}
+- 0.5.0: Introduced to the game.

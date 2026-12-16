@@ -6,7 +6,6 @@ categories: Lore
 
 Oswald's Death Journal is an environmental lore object found in Ziggurat Encampment. It lists causes of death of previous adventurers to visit the encampment. Each time the Journal is clicked, a random adventurer will be chosen.
 
-## Entries
 ### Clemence Trenowyth
 Clemence Trenowyth.
 
@@ -103,8 +102,5 @@ Days survived: Eighty-Two
 Ants...
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

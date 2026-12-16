@@ -19,18 +19,6 @@ Fake hits or "Damage as though" are used in ailment calculations of certain skil
 
 ## Related Skills
 Skills with relevant fake hits
-{{Skill table
-|where = items.class_id IN ("Active Skill Gem", "Meta Skill Gem")
-  AND (items.stat_text LIKE "%as though%" OR skill_gems.gem_description LIKE "%as though%")
-  AND items.name NOT IN ('Rolling Magma', 'Bone Cage', 'Frost Bomb')
-  OR items.name = "Gas Arrow" OR items.name = "Poisonburst Arrow"
-}}
 
 ## Related support gems
 Support gems that use Fake hits
-{{Skill table
-|where = items.class_id IN ("Support Skill Gem")
-  AND (items.stat_text LIKE "%as though%" OR skill_gems.gem_description LIKE "%as though%")
-  AND NOT items.name = "Rageforged II" AND NOT items.name = "Retaliate II" AND NOT items.name = "Crystalline Shards" 
-  OR items.name = "Creeping Chill"
-}}

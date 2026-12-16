@@ -5,7 +5,7 @@ status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Expedition, Loot containers
 
 ## Excavated Chests
-Excavated Chests are a key feature of the Expedition mechanic, uncovered by detonating explosives during an Expedition encounter. These chests contain various rewards, including Expedition Artifacts, Exotic Coinage and other valuable items. The chests can be {{c|normal|normal}}, {{c|magic|magic}} or {{c|rare|rare}}.
+Excavated Chests are a key feature of the Expedition mechanic, uncovered by detonating explosives during an Expedition encounter. These chests contain various rewards, including Expedition Artifacts, Exotic Coinage and other valuable items. The chests can be normal, magic or rare.
 
 ### Mechanics
 * Chests are buried and must be unearthed by strategically placing explosives on the Expedition map.
@@ -22,13 +22,7 @@ Excavated Chests are a key feature of the Expedition mechanic, uncovered by deto
 * Prioritise chests in areas with fewer modifiers to reduce the risk of dangerous monster buffs.
 
 ## Version History
-{{Version history table header}}
-{{Version history table row|0.2.0h|
-* Added an outline to the labels on Expedition Chests, Precursor Tablets, and Expedition Logbook.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Expedition}}
+- 0.2.0h: Added an outline to the labels on Expedition Chests, Precursor Tablets, and Expedition Logbook.
+
+- 0.1.0: Introduced to the game.

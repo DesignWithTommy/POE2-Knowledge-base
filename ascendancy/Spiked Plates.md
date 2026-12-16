@@ -11,9 +11,5 @@ Spiked Plates is a notable Ascendancy passive skill for the Smith of Kitava that
 This passive requires the Smith's Masterwork passive to allocate.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Each Notable connected to the Smith's Masterwork Notable now grants +200 to Armour in addition to its other bonuses.
-* Added Spiked Plates in place of Lead Lining, which causes your Body Armour to grant 100% increased Thorns Damage.
-}}
-{{Version history table end}}
+
+- 0.4.0: Each Notable connected to the Smith's Masterwork Notable now grants +200 to Armour in addition to its other bonuses.; Added Spiked Plates in place of Lead Lining, which causes your Body Armour to grant 100% increased Thorns Damage.

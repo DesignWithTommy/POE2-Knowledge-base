@@ -4,29 +4,12 @@ last_edit: 2025-10-11T18:30:46Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 4 monsters, Monsters, Normal monsters
 
-{{MonsterBox
-| name = Skulltop Kin
-| rarity = Normal
-| image = 
-| imagealt =
-| level = 
-| location = Isle of Kin
-| resistance = 
-| weakness = 
-| damage = 
-| skill =
-| modifier =
-| aura = 
-| quest =
-}}
+- name: Skulltop Kin
+- rarity: Normal
+- location: Isle of Kin
+
 Skulltop Kin is a monster located in Isle of Kin in Act 4. 
 
-## Skills
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Monsters}}
+- 0.3.0: Introduced to the game.

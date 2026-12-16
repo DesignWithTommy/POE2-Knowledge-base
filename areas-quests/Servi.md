@@ -3,15 +3,11 @@ source: https://www.poe2wiki.net/wiki/Servi
 last_edit: 2026-12-15T19:05:30Z
 categories: Act 3 NPCs
 
-{{NPC
-|portrait = Servi portrait.png
-|name         = Servi
-|fullname     = 
-|area1        = Ziggurat Encampment (Act 3)
-|function     = Vendor
-|quest1       = 
-|image        = Servi NPC screenshot.jpg
-}}
+- portrait: Servi portrait.png
+- name: Servi
+- area1: Ziggurat Encampment (Act 3)
+- function: Vendor
+- image: Servi NPC screenshot.jpg
 
 Servi is an NPC that lives in the Ziggurat Encampment in Act 3.
 
@@ -64,10 +60,5 @@ Ah, so you after blood crystals – the thing Alva call Soul Cores. I knew you w
 My tribe has spoke of it for generations. We seen strange creatures there – made of stone, unnatural, with unblinkin' eyes. That place? It is forsaken. I would warn you not to go there. But if it's Soul Cores you seek, then take the risk you must.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox NPCs}}
+- 0.1.0: Introduced to the game.

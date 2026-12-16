@@ -14,8 +14,5 @@ The jewel must be non-unique and must be basic (e.g. not a Time-lost jewel or a 
 100% increased Effect of Socketed Jewels: This stat only applies to the jewel socketed in the jewel socket provided by this passive skill. It does not affect other socketed jewels.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Introduced to the game.

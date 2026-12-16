@@ -7,8 +7,5 @@ categories: Ascendancy minor passive skills
 Curse Effect is a minor Ascendancy passive skill for the Blood Mage that grants 6% increased Effect of your Curses.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

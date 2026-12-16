@@ -4,10 +4,10 @@ last_edit: 2026-10-15T23:28:57Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Item classes, Item mechanics, Unique items
 
-{{for|the rarity tier|Rarity#Unique}}
-A unique item is an item with a {{c|unique|unique}} rarity, with a distinct and specific name, different artwork from the base item, and a predetermined list of modifiers. They can be identified by a distinct orange-brown banner on the item's tooltip, 
+Rarity#Unique
+A unique item is an item with a unique rarity, with a distinct and specific name, different artwork from the base item, and a predetermined list of modifiers. They can be identified by a distinct orange-brown banner on the item's tooltip, 
 
-Currently there are {{drop enabled unique item count}} released unique items in Path of Exile 2, including modifier variants.
+Currently there are  released unique items in Path of Exile 2, including modifier variants.
 
 This list does not include unique maps and strongboxes.
 
@@ -21,11 +21,8 @@ Unique items generally provide one or more exclusive modifiers not available in 
 Most currency items that reforge, add, or remove modifiers do not work on unique items.
 
 ## Unique item types
-{|
-|-
-| 
-| Armour
-{{flatlist|
+
+| | Armour
 * Body armours
 * Boots
 * Gloves
@@ -33,11 +30,8 @@ Most currency items that reforge, add, or remove modifiers do not work on unique
 * Shields
 * Bucklers
 * Foci
-}}
-|-
-| 
-| Weapons
-{{flatlist|
+
+| | Weapons
 * Axes
 * Bows 
 * Crossbows
@@ -51,40 +45,27 @@ Most currency items that reforge, add, or remove modifiers do not work on unique
 * Swords
 * Talismans
 * Traps
-* Wands 
-}}
-|-
-| 
-| Off-hands
-{{flatlist|
+* Wands
+
+| | Off-hands
 * Shields
 * Bucklers
 * Foci
 * Quivers
-}}
-|-
-| 
-| Jewellery
-{{flatlist|
+
+| | Jewellery
 * Amulets
 * Belts
 * Rings
-}}
-|-
-| 
-| Trinkets
-{{flatlist|
+
+| | Trinkets
 * Life Flasks
 * Mana Flasks
 * Charms
-}}
-|-
-| 
-| Jewels
-|-
-| 
-| Tablets
-|}
+
+| | Jewels
+
+| | Tablets
 
 ## Obtaining unique items
 The following is a non-exhaustive list of ways that unique items can be obtained.
@@ -105,37 +86,20 @@ Like all items, when modifiers are updated between versions but existing items a
 Rerolling the item's modifier values with a Divine Orb may change a modifier's values to match the current version of the unique item, though this is not always consistent. This method will not add new modifiers or remove old modifiers.
 
 ## Unique items designed by users
-{{See also|Category:Unique items created by users}}
 
 Prior to the release of Early Access for Path of Exile 2, several content creators/streamers received a "real-life" Valdo's Puzzle Box. Completing the puzzle revealed a key that could be redeemed on the official website for an opportunity to design either a unique item (10% chance) or a divination card (90% chance), assigned randomly. This reward can be redeemed some time after the release of Early Access, which involves a process of the user working with developers at Grinding Gear Games to design an item.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Added over 10 new Unique items.
-}}
-{{Version history table row|0.2.1|
-* Added 9 new Unique Items. Most of these are aimed at providing endgame chase uniques for a variety of builds.
-* Increased the overall power of several existing endgame Unique Items.
-}}
-{{Version history table row|0.2.0|
-* Added over 100 new Unique Items.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.3.0: Added over 10 new Unique items.
+
+- 0.2.1: Added 9 new Unique Items. Most of these are aimed at providing endgame chase uniques for a variety of builds.; Increased the overall power of several existing endgame Unique Items.
+
+- 0.2.0: Added over 100 new Unique Items.
+
+- 0.1.0: Introduced to the game.
 
 ## See also
 * Timeline of unique items
 * List of unique items with legacy variants
 * List of unique items with custom effects
-
-## References
-{{Reflist|refs=
-}}
-
-{{Navbox Unique Items}}
-{{Navbox Items}}
-
-{{sister|poewiki}}

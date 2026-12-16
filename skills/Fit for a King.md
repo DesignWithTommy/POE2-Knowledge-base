@@ -8,12 +8,6 @@ Stats: 15% increased Rarity of Items dropped by Map Bosses
 
 Fit for a King is a Notable Boss Atlas passive tree.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.1.0: Introduced to the game.

@@ -12,11 +12,7 @@ Fateful Vision is a notable Ascendancy passive skill for the Oracle that grants 
 See Align Fate
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Align Fate (granted by the Oracle's Fateful Vision Notable Passive): Now has "Modifiers to Cooldown Recovery Rate also apply to visage appearance frequency".
-}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.5.0: Align Fate (granted by the Oracle's Fateful Vision Notable Passive): Now has "Modifiers to Cooldown Recovery Rate also apply to visage appearance frequency".
+
+- 0.4.0: Introduced to the game.

@@ -8,27 +8,20 @@ Crisis Fragments are a series of three pinnacle keys required to access the Arbi
 Crisis Fragments drop from their associated citadel boss: Count Geonor, Jamanra, the Abomination, and Doryani, Royal Thaumaturge. Increases to waystone drop chance (specifically #% increased Waystone Drop Chance stat only) affect the number of fragments that drop.
 
 ## List of Crisis Fragments
-{| class="wikitable"
-! Citadel boss !! Crisis Fragment !! Faction Map
-|-
+
+| Citadel boss !! Crisis Fragment !! Faction Map
+
 | Count Geonor || Ancient Crisis Fragment || The Iron Citadel
-|-
+
 | Jamanra, the Abomination || Faded Crisis Fragment || The Copper Citadel
-|-
+
 | Doryani, Royal Thaumaturge || Weathered Crisis Fragment || The Stone Citadel
-|}
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.1|
-* Crisis Fragments, Breachstones, Simulacrums, and An Audience with the King now have a more appropriate gold value to vendors.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.1: Crisis Fragments, Breachstones, Simulacrums, and An Audience with the King now have a more appropriate gold value to vendors.
+
+- 0.1.0: Introduced to the game.
 
 ## See also
 * Calamity Fragment
-
-{{Navbox Items}}

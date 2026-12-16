@@ -4,240 +4,165 @@ last_edit: 2026-12-09T13:25:49Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Base items, Cold skill gems, Intelligence skill gems, Item tables without results, Pages with broken item links, Projectile skill gems, Spell skill gems
 
-{{Item
-|rarity_id                               = normal
-|name                                    = Eye of Winter
-|class_id                                = Active Skill Gem
-|size_x                                  = 1
-|size_y                                  = 1
-|tags                                    = gem, default
-|metadata_id                             = Metadata/Items/Gems/SkillGemEyeOfWinter
-|help_text                               = Skills can be managed in the Skills Panel.
-|intelligence_percent                    = 100
-|gem_tags                                = Spell, Projectile, Cold
-|gem_tier                                = 13
-|skill_id                                = EyeOfWinterPlayer
-|gem_description                         = Fire a single Eye Projectile which does not Hit enemies. The Eye constantly releases damaging shard Projectiles in a spiral as it flies. If the Eye passes over an Elemental Ground Surface or Orb, it will take on that surface's effect causing shards to deal more damage of the corresponding Type.
-|active_skill_name                       = Eye of Winter
-|cast_time                               = 1.4
-|static_cost_types                       = Mana
-|quality_type1_weight                    = 1
-|quality_type1_stat_text                 = (1.5-30)% increased Projectile Speed
-|quality_type1_stat1_id                  = base_projectile_speed_+%
-|quality_type1_stat1_value               = 1500
-|static_stored_uses                      = 1
-|static_cooldown                         = 10
-|static_critical_strike_chance           = 12
-|static_damage_multiplier                = 100
-|static_attack_speed_multiplier          = 100
-|static_stat1_id                         = base_is_projectile
-|static_stat1_value                      = 1
-|static_stat2_id                         = can_perform_skill_while_moving
-|static_stat2_value                      = 1
-|static_stat3_id                         = movement_speed_+%_final_while_performing_action
-|static_stat3_value                      = -70
-|static_stat4_id                         = movement_speed_acceleration_+%_per_second_while_performing_action
-|static_stat4_value                      = 160
-|static_stat5_id                         = movement_speed_while_performing_action_locked_duration_%
-|static_stat5_value                      = 50
-|static_stat6_id                         = precise_cursor_targeting_uses_contact_point_height_offset
-|static_stat6_value                      = 1
-|static_stat7_id                         = projectile_firing_forward_distance_override
-|static_stat7_value                      = 100
-|static_stat8_id                         = single_primary_projectile
-|static_stat8_value                      = 1
-|static_stat9_id                         = base_number_of_projectiles
-|static_stat9_value                      = 30
-|static_stat10_id                        = eye_of_winter_damage_%_to_gain_as_element_per_ground_effect_type
-|static_stat10_value                     = 100
-|static_stat11_id                        = eye_of_winter_first_hit_damage_+%_final
-|static_stat11_value                     = 900
-|stat_text                               = Deals (1-40) to (2-59) Cold Damage
+- name: Eye of Winter
+- intelligence_percent: 100
+- gem_tags: Spell, Projectile, Cold
+- gem_tier: 13
+- gem_description: Fire a single Eye Projectile which does not Hit enemies. The Eye constantly releases damaging shard Projectiles in a spiral as it flies. If the Eye passes over an Elemental Ground Surface or Orb, it will take on that surface's effect causing shards to deal more damage of the corresponding Type.
+- active_skill_name: Eye of Winter
+- cast_time: 1.4
+- static_cost_types: Mana
+- quality_type1_stat_text: (1.5-30)% increased Projectile Speed
+- static_stored_uses: 1
+- static_cooldown: 10
+- static_critical_strike_chance: 12
+- static_damage_multiplier: 100
+- static_attack_speed_multiplier: 100
+- stat_text: Deals (1-40) to (2-59) Cold Damage
 Fires 30 Shard Projectiles per second
 Gains 100% of damage as damage of the corresponding Type when passing over an Elemental Ground Effect or Orb
 Each use of this Skill deals 900% more damage with its first Hit against each enemy
-|level1                                  = 1
-|level1_level_requirement                = 0
-|level1_intelligence_requirement         = 0
-|level1_cost_amounts                     = 19
-|level1_stat_text                        = Deals 1 to 2 Cold Damage
-|level1_stat1_id                         = spell_minimum_base_cold_damage
-|level1_stat1_value                      = 1
-|level1_stat2_id                         = spell_maximum_base_cold_damage
-|level1_stat2_value                      = 2
-|level2                                  = 2
-|level2_level_requirement                = 3
-|level2_intelligence_requirement         = 9
-|level2_cost_amounts                     = 22
-|level2_stat_text                        = Deals 2 to 3 Cold Damage
-|level2_stat1_id                         = spell_minimum_base_cold_damage
-|level2_stat1_value                      = 2
-|level2_stat2_id                         = spell_maximum_base_cold_damage
-|level2_stat2_value                      = 3
-|level3                                  = 3
-|level3_level_requirement                = 6
-|level3_intelligence_requirement         = 14
-|level3_cost_amounts                     = 26
-|level3_stat_text                        = Deals 3 to 4 Cold Damage
-|level3_stat1_id                         = spell_minimum_base_cold_damage
-|level3_stat1_value                      = 3
-|level3_stat2_id                         = spell_maximum_base_cold_damage
-|level3_stat2_value                      = 4
-|level4                                  = 4
-|level4_level_requirement                = 10
-|level4_intelligence_requirement         = 21
-|level4_cost_amounts                     = 30
-|level4_stat_text                        = Deals 3 to 5 Cold Damage
-|level4_stat1_id                         = spell_minimum_base_cold_damage
-|level4_stat1_value                      = 3
-|level4_stat2_id                         = spell_maximum_base_cold_damage
-|level4_stat2_value                      = 5
-|level5                                  = 5
-|level5_level_requirement                = 14
-|level5_intelligence_requirement         = 28
-|level5_cost_amounts                     = 35
-|level5_stat_text                        = Deals 4 to 6 Cold Damage
-|level5_stat1_id                         = spell_minimum_base_cold_damage
-|level5_stat1_value                      = 4
-|level5_stat2_id                         = spell_maximum_base_cold_damage
-|level5_stat2_value                      = 6
-|level6                                  = 6
-|level6_level_requirement                = 18
-|level6_intelligence_requirement         = 35
-|level6_cost_amounts                     = 40
-|level6_stat_text                        = Deals 5 to 8 Cold Damage
-|level6_stat1_id                         = spell_minimum_base_cold_damage
-|level6_stat1_value                      = 5
-|level6_stat2_id                         = spell_maximum_base_cold_damage
-|level6_stat2_value                      = 8
-|level7                                  = 7
-|level7_level_requirement                = 22
-|level7_intelligence_requirement         = 41
-|level7_cost_amounts                     = 46
-|level7_stat_text                        = Deals 6 to 9 Cold Damage
-|level7_stat1_id                         = spell_minimum_base_cold_damage
-|level7_stat1_value                      = 6
-|level7_stat2_id                         = spell_maximum_base_cold_damage
-|level7_stat2_value                      = 9
-|level8                                  = 8
-|level8_level_requirement                = 26
-|level8_intelligence_requirement         = 48
-|level8_cost_amounts                     = 52
-|level8_stat_text                        = Deals 8 to 11 Cold Damage
-|level8_stat1_id                         = spell_minimum_base_cold_damage
-|level8_stat1_value                      = 8
-|level8_stat2_id                         = spell_maximum_base_cold_damage
-|level8_stat2_value                      = 11
-|level9                                  = 9
-|level9_level_requirement                = 31
-|level9_intelligence_requirement         = 57
-|level9_cost_amounts                     = 59
-|level9_stat_text                        = Deals 9 to 13 Cold Damage
-|level9_stat1_id                         = spell_minimum_base_cold_damage
-|level9_stat1_value                      = 9
-|level9_stat2_id                         = spell_maximum_base_cold_damage
-|level9_stat2_value                      = 13
-|level10                                 = 10
-|level10_level_requirement               = 36
-|level10_intelligence_requirement        = 65
-|level10_cost_amounts                    = 66
-|level10_stat_text                       = Deals 10 to 16 Cold Damage
-|level10_stat1_id                        = spell_minimum_base_cold_damage
-|level10_stat1_value                     = 10
-|level10_stat2_id                        = spell_maximum_base_cold_damage
-|level10_stat2_value                     = 16
-|level11                                 = 11
-|level11_level_requirement               = 41
-|level11_intelligence_requirement        = 74
-|level11_cost_amounts                    = 75
-|level11_stat_text                       = Deals 12 to 18 Cold Damage
-|level11_stat1_id                        = spell_minimum_base_cold_damage
-|level11_stat1_value                     = 12
-|level11_stat2_id                        = spell_maximum_base_cold_damage
-|level11_stat2_value                     = 18
-|level12                                 = 12
-|level12_level_requirement               = 46
-|level12_intelligence_requirement        = 82
-|level12_cost_amounts                    = 84
-|level12_stat_text                       = Deals 14 to 21 Cold Damage
-|level12_stat1_id                        = spell_minimum_base_cold_damage
-|level12_stat1_value                     = 14
-|level12_stat2_id                        = spell_maximum_base_cold_damage
-|level12_stat2_value                     = 21
-|level13                                 = 13
-|level13_level_requirement               = 52
-|level13_intelligence_requirement        = 92
-|level13_cost_amounts                    = 94
-|level13_stat_text                       = Deals 16 to 24 Cold Damage
-|level13_stat1_id                        = spell_minimum_base_cold_damage
-|level13_stat1_value                     = 16
-|level13_stat2_id                        = spell_maximum_base_cold_damage
-|level13_stat2_value                     = 24
-|level14                                 = 14
-|level14_level_requirement               = 58
-|level14_intelligence_requirement        = 103
-|level14_cost_amounts                    = 105
-|level14_stat_text                       = Deals 18 to 28 Cold Damage
-|level14_stat1_id                        = spell_minimum_base_cold_damage
-|level14_stat1_value                     = 18
-|level14_stat2_id                        = spell_maximum_base_cold_damage
-|level14_stat2_value                     = 28
-|level15                                 = 15
-|level15_level_requirement               = 64
-|level15_intelligence_requirement        = 113
-|level15_cost_amounts                    = 117
-|level15_stat_text                       = Deals 21 to 31 Cold Damage
-|level15_stat1_id                        = spell_minimum_base_cold_damage
-|level15_stat1_value                     = 21
-|level15_stat2_id                        = spell_maximum_base_cold_damage
-|level15_stat2_value                     = 31
-|level16                                 = 16
-|level16_level_requirement               = 66
-|level16_intelligence_requirement        = 116
-|level16_cost_amounts                    = 130
-|level16_stat_text                       = Deals 24 to 36 Cold Damage
-|level16_stat1_id                        = spell_minimum_base_cold_damage
-|level16_stat1_value                     = 24
-|level16_stat2_id                        = spell_maximum_base_cold_damage
-|level16_stat2_value                     = 36
-|level17                                 = 17
-|level17_level_requirement               = 72
-|level17_intelligence_requirement        = 126
-|level17_cost_amounts                    = 144
-|level17_stat_text                       = Deals 27 to 41 Cold Damage
-|level17_stat1_id                        = spell_minimum_base_cold_damage
-|level17_stat1_value                     = 27
-|level17_stat2_id                        = spell_maximum_base_cold_damage
-|level17_stat2_value                     = 41
-|level18                                 = 18
-|level18_level_requirement               = 78
-|level18_intelligence_requirement        = 137
-|level18_cost_amounts                    = 159
-|level18_stat_text                       = Deals 31 to 46 Cold Damage
-|level18_stat1_id                        = spell_minimum_base_cold_damage
-|level18_stat1_value                     = 31
-|level18_stat2_id                        = spell_maximum_base_cold_damage
-|level18_stat2_value                     = 46
-|level19                                 = 19
-|level19_level_requirement               = 84
-|level19_intelligence_requirement        = 147
-|level19_cost_amounts                    = 176
-|level19_stat_text                       = Deals 35 to 52 Cold Damage
-|level19_stat1_id                        = spell_minimum_base_cold_damage
-|level19_stat1_value                     = 35
-|level19_stat2_id                        = spell_maximum_base_cold_damage
-|level19_stat2_value                     = 52
-|level20                                 = 20
-|level20_level_requirement               = 90
-|level20_intelligence_requirement        = 157
-|level20_cost_amounts                    = 195
-|level20_stat_text                       = Deals 40 to 59 Cold Damage
-|level20_stat1_id                        = spell_minimum_base_cold_damage
-|level20_stat1_value                     = 40
-|level20_stat2_id                        = spell_maximum_base_cold_damage
-|level20_stat2_value                     = 59
-|release_version                         = 0.1.0
-}}
+- level1: 1
+- level1_level_requirement: 0
+- level1_intelligence_requirement: 0
+- level1_cost_amounts: 19
+- level1_stat_text: Deals 1 to 2 Cold Damage
+- level1_stat1_value: 1
+- level1_stat2_value: 2
+- level2: 2
+- level2_level_requirement: 3
+- level2_intelligence_requirement: 9
+- level2_cost_amounts: 22
+- level2_stat_text: Deals 2 to 3 Cold Damage
+- level2_stat1_value: 2
+- level2_stat2_value: 3
+- level3: 3
+- level3_level_requirement: 6
+- level3_intelligence_requirement: 14
+- level3_cost_amounts: 26
+- level3_stat_text: Deals 3 to 4 Cold Damage
+- level3_stat1_value: 3
+- level3_stat2_value: 4
+- level4: 4
+- level4_level_requirement: 10
+- level4_intelligence_requirement: 21
+- level4_cost_amounts: 30
+- level4_stat_text: Deals 3 to 5 Cold Damage
+- level4_stat1_value: 3
+- level4_stat2_value: 5
+- level5: 5
+- level5_level_requirement: 14
+- level5_intelligence_requirement: 28
+- level5_cost_amounts: 35
+- level5_stat_text: Deals 4 to 6 Cold Damage
+- level5_stat1_value: 4
+- level5_stat2_value: 6
+- level6: 6
+- level6_level_requirement: 18
+- level6_intelligence_requirement: 35
+- level6_cost_amounts: 40
+- level6_stat_text: Deals 5 to 8 Cold Damage
+- level6_stat1_value: 5
+- level6_stat2_value: 8
+- level7: 7
+- level7_level_requirement: 22
+- level7_intelligence_requirement: 41
+- level7_cost_amounts: 46
+- level7_stat_text: Deals 6 to 9 Cold Damage
+- level7_stat1_value: 6
+- level7_stat2_value: 9
+- level8: 8
+- level8_level_requirement: 26
+- level8_intelligence_requirement: 48
+- level8_cost_amounts: 52
+- level8_stat_text: Deals 8 to 11 Cold Damage
+- level8_stat1_value: 8
+- level8_stat2_value: 11
+- level9: 9
+- level9_level_requirement: 31
+- level9_intelligence_requirement: 57
+- level9_cost_amounts: 59
+- level9_stat_text: Deals 9 to 13 Cold Damage
+- level9_stat1_value: 9
+- level9_stat2_value: 13
+- level10: 10
+- level10_level_requirement: 36
+- level10_intelligence_requirement: 65
+- level10_cost_amounts: 66
+- level10_stat_text: Deals 10 to 16 Cold Damage
+- level10_stat1_value: 10
+- level10_stat2_value: 16
+- level11: 11
+- level11_level_requirement: 41
+- level11_intelligence_requirement: 74
+- level11_cost_amounts: 75
+- level11_stat_text: Deals 12 to 18 Cold Damage
+- level11_stat1_value: 12
+- level11_stat2_value: 18
+- level12: 12
+- level12_level_requirement: 46
+- level12_intelligence_requirement: 82
+- level12_cost_amounts: 84
+- level12_stat_text: Deals 14 to 21 Cold Damage
+- level12_stat1_value: 14
+- level12_stat2_value: 21
+- level13: 13
+- level13_level_requirement: 52
+- level13_intelligence_requirement: 92
+- level13_cost_amounts: 94
+- level13_stat_text: Deals 16 to 24 Cold Damage
+- level13_stat1_value: 16
+- level13_stat2_value: 24
+- level14: 14
+- level14_level_requirement: 58
+- level14_intelligence_requirement: 103
+- level14_cost_amounts: 105
+- level14_stat_text: Deals 18 to 28 Cold Damage
+- level14_stat1_value: 18
+- level14_stat2_value: 28
+- level15: 15
+- level15_level_requirement: 64
+- level15_intelligence_requirement: 113
+- level15_cost_amounts: 117
+- level15_stat_text: Deals 21 to 31 Cold Damage
+- level15_stat1_value: 21
+- level15_stat2_value: 31
+- level16: 16
+- level16_level_requirement: 66
+- level16_intelligence_requirement: 116
+- level16_cost_amounts: 130
+- level16_stat_text: Deals 24 to 36 Cold Damage
+- level16_stat1_value: 24
+- level16_stat2_value: 36
+- level17: 17
+- level17_level_requirement: 72
+- level17_intelligence_requirement: 126
+- level17_cost_amounts: 144
+- level17_stat_text: Deals 27 to 41 Cold Damage
+- level17_stat1_value: 27
+- level17_stat2_value: 41
+- level18: 18
+- level18_level_requirement: 78
+- level18_intelligence_requirement: 137
+- level18_cost_amounts: 159
+- level18_stat_text: Deals 31 to 46 Cold Damage
+- level18_stat1_value: 31
+- level18_stat2_value: 46
+- level19: 19
+- level19_level_requirement: 84
+- level19_intelligence_requirement: 147
+- level19_cost_amounts: 176
+- level19_stat_text: Deals 35 to 52 Cold Damage
+- level19_stat1_value: 35
+- level19_stat2_value: 52
+- level20: 20
+- level20_level_requirement: 90
+- level20_intelligence_requirement: 157
+- level20_cost_amounts: 195
+- level20_stat_text: Deals 40 to 59 Cold Damage
+- level20_stat1_value: 40
+- level20_stat2_value: 59
+- release_version: 0.1.0
 
 Eye of Winter is a cold spell skill.
 
@@ -282,7 +207,6 @@ The damage dealt by each projectile shard is calculated as follows:
 
 A calculation example can be found below.
 
-## Skill functions and interactions
 ### Basic interactions
 * Multiple shards can hit the same target.
 
@@ -529,70 +453,20 @@ The following example calculates the damage of a single projectile shard under t
 		\left(\times 10\text{ if first hit against this target}\right)
 	}
 
-## Gem level progression
-{{Skill progression
-|c1_abbr              = Cold
-Damage
-  |c1_header          = Deals x to y Cold Damage
-  |c1_pattern_extract = Deals (%d+) to (%d+) Cold Damage
-  |c1_pattern_value   = %d&nbsp;to&nbsp;%d
-}}
-
-## Recommended support gems
-{{Recommended support gems
-|t1_1 = Efficiency I
-|t1_2 = Projectile Acceleration I
-|t2_1 = Considered Casting
-|t2_2 = Embitter
-|t2_3 = Second Wind I
-|t3_1 = Cooldown Recovery I
-|t3_2 = Deliberation
-|t3_3 = Elemental Focus
-|t4_1 = Cooldown Recovery II
-|t4_2 = Ricochet II
-|t4_3 = Second Wind II
-|t5_1 = Cold Mastery
-|t5_2 = Projectile Acceleration III
-|t5_3 = Second Wind III
-}}
-
-{{Item acquisition}}
-
-{{Alternate skill effect list}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Now deals 9-13 Cold Damage at Gem level 13 (previously 16-24), scaling up to 22-32 Cold damage at Gem level 20 (previously 40-59).
-* Now fires 20 Shard Projectiles per second (previously 30), Gains 50% of damage as extra Damage of the corresponding type when passing over an Elemental Ground Effect or Orb (previously 100%), and has a Cast Time of 2 seconds (previously 1.4 seconds).
-* Each use of this Skill deals 400% more damage with its first Hit against each enemy (previously 900%).
-}}
-{{Version history table row|0.5.0|
-* Eye of Winter now describes the number of shard projectiles it fires per second while in flight, and this number can now be modified by adding additional projectiles.
-}}
-{{Version history table row|0.4.0|
-* Eye of Winter: Eye Projectile now travels a much longer distance. Eye Projectile now has 25% less base projectile speed. Cooldown is now 10 seconds (previously 15).
-}}
-{{Version history table row|0.3.0|
-* The base damage scaling of all player spell and secondary damage skills has been tweaked to scale better in the late game. Generally speaking, spells that do not have damage number changes called out below will have near-identical base damage at low levels, roughly 5% more damage at gem level 20, and roughly 20% more damage at gem level 30.
-* Eye of Winter: When passing through an allied Flame Wall, the Eye itself and now all the shards it subsequently released will receive the Flame Wall's added Fire Damage. Shard Projectiles now travel 25% further. Eye Projectiles no longer releases a burst of shards at the end of its flight. The frequency the Eye Projectiles fires projectiles has been increased by roughly 35%. Each use of the Skill now deals 900% more Damage with its first Hit against each enemy. Now has a cast time of 1.4 seconds (previously 1.1), a Mana cost of 94-195 at Gem levels 13-20 (previously 54-128), and a 15 second Cooldown. Now Gains 100% of damage as damage of the corresponding Type when passing over an Elemental Ground Effect or Orb (previously 75%), and now deals 16-40 to 24-59 Cold Damage at Gem levels 13-20 (previously 7-17 to 10-25).
-* Removed "Barrageable" gem tag. {{undocumented}}
-}}
-{{Version history table row|0.2.1|
-* Added "Barrageable" gem tag. {{undocumented}}
-}}
-{{Version history table row|0.2.0e|
-* Eye of Winter now gains bonus elemental damage when passing through other elemental orbs like Solar Orb, Orb of Storms or Frost Bomb.
-}}
-{{Version history table row|0.2.0|
-* Many Skills have had their base damage and/or damage growth per level rebalanced. Most of these changes are not specifically mentioned below as the changes are too widespread.
-* Eye of Winter now gains 75% of damage as damage of the corresponding Type when passing over an Elemental Ground Effect (previously 50%). The Skill also no longer incorrectly states the Projectile applies the passed over-ground effect to nearby Enemies.
-* Fixed a bug where Eye of Winter passing over multiple ailment ground effects only got the extra damage bonus from the most recent one, rather than all of them.
-* No longer applies Critical Weakness.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Skills}}
+- 1.0.0: Now deals 9-13 Cold Damage at Gem level 13 (previously 16-24), scaling up to 22-32 Cold damage at Gem level 20 (previously 40-59).; Now fires 20 Shard Projectiles per second (previously 30), Gains 50% of damage as extra Damage of the corresponding type when passing over an Elemental Ground Effect or Orb (previously 100%), and has a Cast Time of 2 seconds (previously 1.4 seconds).; Each use of this Skill deals 400% more damage with its first Hit against each enemy (previously 900%).
+
+- 0.5.0: Eye of Winter now describes the number of shard projectiles it fires per second while in flight, and this number can now be modified by adding additional projectiles.
+
+- 0.4.0: Eye of Winter: Eye Projectile now travels a much longer distance. Eye Projectile now has 25% less base projectile speed. Cooldown is now 10 seconds (previously 15).
+
+- 0.3.0: The base damage scaling of all player spell and secondary damage skills has been tweaked to scale better in the late game. Generally speaking, spells that do not have damage number changes called out below will have near-identical base damage at low levels, roughly 5% more damage at gem level 20, and roughly 20% more damage at gem level 30.; Eye of Winter: When passing through an allied Flame Wall, the Eye itself and now all the shards it subsequently released will receive the Flame Wall's added Fire Damage. Shard Projectiles now travel 25% further. Eye Projectiles no longer releases a burst of shards at the end of its flight. The frequency the Eye Projectiles fires projectiles has been increased by roughly 35%. Each use of the Skill now deals 900% more Damage with its first Hit against each enemy. Now has a cast time of 1.4 seconds (previously 1.1), a Mana cost of 94-195 at Gem levels 13-20 (previously 54-128), and a 15 second Cooldown. Now Gains 100% of damage as damage of the corresponding Type when passing over an Elemental Ground Effect or Orb (previously 75%), and now deals 16-40 to 24-59 Cold Damage at Gem levels 13-20 (previously 7-17 to 10-25).; Removed "Barrageable" gem tag.
+
+- 0.2.1: Added "Barrageable" gem tag.
+
+- 0.2.0e: Eye of Winter now gains bonus elemental damage when passing through other elemental orbs like Solar Orb, Orb of Storms or Frost Bomb.
+
+- 0.2.0: Many Skills have had their base damage and/or damage growth per level rebalanced. Most of these changes are not specifically mentioned below as the changes are too widespread.; Eye of Winter now gains 75% of damage as damage of the corresponding Type when passing over an Elemental Ground Effect (previously 50%). The Skill also no longer incorrectly states the Projectile applies the passed over-ground effect to nearby Enemies.; Fixed a bug where Eye of Winter passing over multiple ailment ground effects only got the extra damage bonus from the most recent one, rather than all of them.; No longer applies Critical Weakness.
+
+- 0.1.0: Introduced to the game.

@@ -16,11 +16,7 @@ All three skills also change visually, changing the color of the spirits to oran
 This passive will not appear on the skill tree until all three passives have been allocated. This skill is free to allocate.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.2|
-* The Spirit Walker's Bear Spirit companion now has a base presence radius of 8 metres (previously 4 metres).
-}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.5.2: The Spirit Walker's Bear Spirit companion now has a base presence radius of 8 metres (previously 4 metres).
+
+- 0.5.0: Introduced to the game.

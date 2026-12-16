@@ -4,11 +4,6 @@ last_edit: 2026-12-08T14:32:05Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 6 areas, Areas, Historical game content, Interlude 2 areas
 
-{{Historical content}}
-{{Query area infoboxes
-|where=areas.id="P2_6"
-|cats=yes
-}}
 Qimah is an area in Interlude 2. 
 
 This area has a waypoint and is connected to The Galai Gates and Qimah Reservoir. It is not possible to re-enter the Galai Gates through Qimah. The entrance to Qimah Reservoir is inaccessible until the player locate Jado in Sel Khari Sanctuary. 
@@ -56,20 +51,10 @@ This area is a dark, open desert area, once a confluence of seven rivers before 
 * Sun Clan Scavenger
 * Winged Fiend
 
-{{Area item drops|area_id=P2_6}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* The Interludes have been removed. Content from the interludes has been moved elsewhere in the game.
-* As a result of the Interludes being removed, existing characters that had a bonus from the Seven Pillar landmark in Qimah no longer have this as it would have been impossible to change, which could have left some characters with downsides that they would never be able to remove (from Alima's Disgrace).
-}}
-{{Version history table row|0.3.0c|
-* Improved the visibility of The Seven Pillars world map icon for Qimah.
-}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox World}}
+- 1.0.0: The Interludes have been removed. Content from the interludes has been moved elsewhere in the game.; As a result of the Interludes being removed, existing characters that had a bonus from the Seven Pillar landmark in Qimah no longer have this as it would have been impossible to change, which could have left some characters with downsides that they would never be able to remove (from Alima's Disgrace).
+
+- 0.3.0c: Improved the visibility of The Seven Pillars world map icon for Qimah.
+
+- 0.3.0: Introduced to the game.

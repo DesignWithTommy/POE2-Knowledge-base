@@ -26,13 +26,7 @@ When salvaging an item, you receive the following:
 Salvaging does not return any socketed augments on the item.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.1|
-* Attempting to Salvage an item now highlights which items in your inventory can be salvaged and displays item sockets.
-* Flasks with Quality are now able to be salvaged.
-* Fixed a bug that prevented player 2 from using the Salvage Bench in couch co-op.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.1: Attempting to Salvage an item now highlights which items in your inventory can be salvaged and displays item sockets.; Flasks with Quality are now able to be salvaged.; Fixed a bug that prevented player 2 from using the Salvage Bench in couch co-op.
+
+- 0.1.0: Introduced to the game.

@@ -4,36 +4,16 @@ last_edit: 2025-12-10T04:48:41Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 2 monsters, Monsters, Normal monsters
 
-{{MonsterBox
-| name = Faridun Impaler
-| rarity = Normal
-| image = 
-| imagealt =
-| level = 
-| location = The Spires of Deshar
-| resistance = 
-| weakness = 
-| damage = 
-| skill =
-| modifier =
-| aura = 
-| quest =
-}}
+- name: Faridun Impaler
+- rarity: Normal
+- location: The Spires of Deshar
+
 Faridun Impaler is a monster located in The Spires of Deshar in Act 2. 
 
-## Skills
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Improved Monster AI, Lowered Spectre Cost.
-}}
-{{Version history table row|0.2.0e|
-* Many human monsters including the Cultists in Freythorn, the Faridun and the Tribal Humans in Act Three have behaviour where they can interrupt their melee attacks if the player moves too far out of range during the attack, especially for attacks that have multiple hits like a swipe left into swipe right. These interrupt events have been primarily removed especially on things that were attacking very fast as it caused the monsters to be relentlessly able to pursue and attack you giving you no time to engage or use skills between their attacks.
-* The Faridun have all been modified to remove the interrupt events on their attacks as described above.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Monsters}}
+- 0.4.0: Improved Monster AI, Lowered Spectre Cost.
+
+- 0.2.0e: Many human monsters including the Cultists in Freythorn, the Faridun and the Tribal Humans in Act Three have behaviour where they can interrupt their melee attacks if the player moves too far out of range during the attack, especially for attacks that have multiple hits like a swipe left into swipe right. These interrupt events have been primarily removed especially on things that were attacking very fast as it caused the monsters to be relentlessly able to pursue and attack you giving you no time to engage or use skills between their attacks.; The Faridun have all been modified to remove the interrupt events on their attacks as described above.
+
+- 0.1.0: Introduced to the game.

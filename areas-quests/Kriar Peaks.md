@@ -4,11 +4,6 @@ last_edit: 2026-12-08T13:49:30Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 6 areas, Areas, Historical game content, Interlude 3 areas
 
-{{Historical content}}
-{{Query area infoboxes
-|where=areas.id="P3_5"
-|cats=yes
-}}
 Kriar Peaks is an area in Interlude 3. 
 
 This area has a waypoint and is connected to Glacial Tarn and Etched Ravine.
@@ -34,16 +29,8 @@ This area is composed of two interconnected, long passages along the mountaintop
 * Vaal Skeletal Squire
 * Vaal Skeletal Warrior
 
-{{Area item drops|area_id=P3_5}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* The Interludes have been removed. Content from the interludes has been moved elsewhere in the game.
-}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox World}}
+- 1.0.0: The Interludes have been removed. Content from the interludes has been moved elsewhere in the game.
+
+- 0.3.0: Introduced to the game.

@@ -6,14 +6,4 @@ categories: Disambiguation pages, Vault keys
 
 Zarokh's Reliquary Key may refer to:
 
-{{Drop enabled base item table
-|where = items.class_id="VaultKey"
-  AND items.name LIKE "%Zarokh's Reliquary Key%"
-|large=1
-|stat=1
-|orderby = items.metadata_id
-}}
-
 Zarokh's Reliquary Key: Blessed Bonds is currently drop disabled and cannot be obtained outside of permanent leagues.
-
-{{disambiguation}}

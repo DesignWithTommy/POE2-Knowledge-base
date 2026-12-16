@@ -8,17 +8,8 @@ Stats: Farrow now sells Liquid Verisium in exchange for Verisium
 
 Feeling Lucky? is a Notable Expedition Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.4|
-* Renamed from Frail Treasures.
-* Farrow now sells Liquid Verisium in exchange for Verisium
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Expedition}}
-{{Navbox Endgame}}
+- 0.5.4: Renamed from Frail Treasures.; Farrow now sells Liquid Verisium in exchange for Verisium
+
+- 0.1.0: Introduced to the game.

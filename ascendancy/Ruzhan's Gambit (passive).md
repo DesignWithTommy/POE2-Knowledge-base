@@ -11,11 +11,7 @@ Ruzhan's Gambit is a notable Ascendancy passive skill for the Disciple of Varash
 Barya of Ruzhan and its connected passive skills do not have preceding small passives, therefore only requiring a single passive each to allocate.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* The Ruzhan's Trap Ascendancy Passive Skill and the Skill it grants have been renamed to "Ruzhan's Gambit".
-}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: The Ruzhan's Trap Ascendancy Passive Skill and the Skill it grants have been renamed to "Ruzhan's Gambit".
+
+- 0.4.0: Introduced to the game.

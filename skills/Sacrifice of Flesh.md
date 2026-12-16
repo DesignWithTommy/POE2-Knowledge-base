@@ -8,7 +8,6 @@ Stats: When taking damage from Hits, 20% of Life Loss is prevented, then 150% of
 
 Sacrifice of Flesh is a keystone passive skill exclusively granted by Undying Hate. It prevents a portion of life loss from taking damage from hits, then causes you to take 1.5x the prevented damage as life loss over 4 seconds.
 
-## Mechanics
 ### Effect on maximum hit pool
 * Sacrifice of Flesh reduces the maximum damage you can take from a single hit without dying. With this keystone, a hit needs to deal 125% of your maximum life to oneshot you.
 * Sacrifice of Flesh does not mitigate damage over time, life loss from non-hits, or sacrificed life.
@@ -25,11 +24,8 @@ Sacrifice of Flesh is a keystone passive skill exclusively granted by Undying Ha
 This keystone will conquer any keystones within the radius of a Undying Hate jewel with modifier Glorifying the defilement of 79-30977 souls in tribute to Amanamu.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.3.0: Introduced to the game.
 
 ## See also
 * poewiki:Petrified Blood

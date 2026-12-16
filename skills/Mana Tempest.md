@@ -4,280 +4,188 @@ last_edit: 2026-08-24T09:40:17Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Base items, Buff skill gems, Intelligence skill gems, Item tables without results, Lightning skill gems, Spell skill gems, Storm skill gems
 
-{{Item
-|rarity_id                               = normal
-|name                                    = Mana Tempest
-|class_id                                = Active Skill Gem
-|size_x                                  = 1
-|size_y                                  = 1
-|tags                                    = gem, default
-|metadata_id                             = Metadata/Items/Gems/SkillGemManaTempest
-|help_text                               = Skills can be managed in the Skills Panel.
-|intelligence_percent                    = 100
-|gem_tags                                = Spell, Buff, Lightning, Storm
-|gem_tier                                = 7
-|skill_id                                = ManaTempestPlayer
-|gem_description                         = Create a storm of arcane energies that Empowers your Mana-costing Spells while you remain inside it. Maintaining the storm constantly drains your Mana, and spending more causes it to drain faster. The storm will dissipate when you exit it or run out of Mana. This skill can not be triggered.
-|active_skill_name                       = Mana Tempest
-|cast_time                               = 0.6
-|static_cost_types                       = ManaPercentPerMinute
-|quality_type1_weight                    = 1
-|quality_type1_stat_text                 = Effects of Mana Tempest linger for (0.1-2) seconds after leaving the Tempest
-|quality_type1_stat1_id                  = mana_tempest_effects_linger_X_ms
-|quality_type1_stat1_value               = 100000
-|static_cost_amounts                     = 60
-|static_stored_uses                      = 1
-|static_cooldown                         = 1
-|static_damage_multiplier                = 100
-|static_attack_speed_multiplier          = 100
-|static_stat1_id                         = active_skill_base_area_of_effect_radius
-|static_stat1_value                      = 26
-|static_stat2_id                         = base_deal_no_damage
-|static_stat2_value                      = 1
-|static_stat3_id                         = can_perform_skill_while_moving
-|static_stat3_value                      = 1
-|static_stat4_id                         = do_not_apply_area_modifiers
-|static_stat4_value                      = 1
-|static_stat5_id                         = movement_speed_+%_final_while_performing_action
-|static_stat5_value                      = -70
-|static_stat6_id                         = movement_speed_acceleration_+%_per_second_while_performing_action
-|static_stat6_value                      = 160
-|static_stat7_id                         = movement_speed_while_performing_action_locked_duration_%
-|static_stat7_value                      = 50
-|static_stat8_id                         = display_this_skill_cooldown_does_not_recover_during_buff
-|static_stat8_value                      = 1
-|static_stat9_id                         = mana_tempest_effects_linger_X_ms
-|static_stat9_value                      = 2000
-|static_stat10_id                        = mana_tempest_mana_cost_%_to_add_to_cost_per_second
-|static_stat10_value                     = 30
-|stat_text                               = Cooldown does not recover during Buff effect
+- name: Mana Tempest
+- intelligence_percent: 100
+- gem_tags: Spell, Buff, Lightning, Storm
+- gem_tier: 7
+- gem_description: Create a storm of arcane energies that Empowers your Mana-costing Spells while you remain inside it. Maintaining the storm constantly drains your Mana, and spending more causes it to drain faster. The storm will dissipate when you exit it or run out of Mana. This skill can not be triggered.
+- active_skill_name: Mana Tempest
+- cast_time: 0.6
+- static_cost_types: ManaPercentPerMinute
+- quality_type1_stat_text: Effects of Mana Tempest linger for (0.1-2) seconds after leaving the Tempest
+- static_cost_amounts: 60
+- static_stored_uses: 1
+- static_cooldown: 1
+- static_damage_multiplier: 100
+- static_attack_speed_multiplier: 100
+- stat_text: Cooldown does not recover during Buff effect
 Effects of Mana Tempest linger for 2.0 seconds after leaving the Tempest
 Empowered Spells Split to (1-3) additional targets
 30% of Mana and Life spent while in the storm is
 added to this Skill's Mana Cost per Second
 Empowered Spells Gain (40-78)% of damage as Lightning Damage
-|level1                                  = 1
-|level1_level_requirement                = 0
-|level1_intelligence_requirement         = 0
-|level1_stat_text                        = Empowered Spells Split to 1 additional target
+- level1: 1
+- level1_level_requirement: 0
+- level1_intelligence_requirement: 0
+- level1_stat_text: Empowered Spells Split to 1 additional target
 Empowered Spells Gain 40% of damage as Lightning Damage
-|level1_stat1_id                         = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level1_stat1_value                      = 1
-|level1_stat2_id                         = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level1_stat2_value                      = 40
-|level1_stat3_id                         = quality_display_mana_tempest_is_gem
-|level1_stat3_value                      = 1
-|level2                                  = 2
-|level2_level_requirement                = 3
-|level2_intelligence_requirement         = 9
-|level2_stat_text                        = Empowered Spells Split to 1 additional target
+- level1_stat1_value: 1
+- level1_stat2_value: 40
+- level1_stat3_value: 1
+- level2: 2
+- level2_level_requirement: 3
+- level2_intelligence_requirement: 9
+- level2_stat_text: Empowered Spells Split to 1 additional target
 Empowered Spells Gain 42% of damage as Lightning Damage
-|level2_stat1_id                         = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level2_stat1_value                      = 1
-|level2_stat2_id                         = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level2_stat2_value                      = 42
-|level2_stat3_id                         = quality_display_mana_tempest_is_gem
-|level2_stat3_value                      = 1
-|level3                                  = 3
-|level3_level_requirement                = 6
-|level3_intelligence_requirement         = 14
-|level3_stat_text                        = Empowered Spells Split to 1 additional target
+- level2_stat1_value: 1
+- level2_stat2_value: 42
+- level2_stat3_value: 1
+- level3: 3
+- level3_level_requirement: 6
+- level3_intelligence_requirement: 14
+- level3_stat_text: Empowered Spells Split to 1 additional target
 Empowered Spells Gain 44% of damage as Lightning Damage
-|level3_stat1_id                         = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level3_stat1_value                      = 1
-|level3_stat2_id                         = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level3_stat2_value                      = 44
-|level3_stat3_id                         = quality_display_mana_tempest_is_gem
-|level3_stat3_value                      = 1
-|level4                                  = 4
-|level4_level_requirement                = 10
-|level4_intelligence_requirement         = 21
-|level4_stat_text                        = Empowered Spells Split to 1 additional target
+- level3_stat1_value: 1
+- level3_stat2_value: 44
+- level3_stat3_value: 1
+- level4: 4
+- level4_level_requirement: 10
+- level4_intelligence_requirement: 21
+- level4_stat_text: Empowered Spells Split to 1 additional target
 Empowered Spells Gain 46% of damage as Lightning Damage
-|level4_stat1_id                         = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level4_stat1_value                      = 1
-|level4_stat2_id                         = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level4_stat2_value                      = 46
-|level4_stat3_id                         = quality_display_mana_tempest_is_gem
-|level4_stat3_value                      = 1
-|level5                                  = 5
-|level5_level_requirement                = 14
-|level5_intelligence_requirement         = 28
-|level5_stat_text                        = Empowered Spells Split to 1 additional target
+- level4_stat1_value: 1
+- level4_stat2_value: 46
+- level4_stat3_value: 1
+- level5: 5
+- level5_level_requirement: 14
+- level5_intelligence_requirement: 28
+- level5_stat_text: Empowered Spells Split to 1 additional target
 Empowered Spells Gain 48% of damage as Lightning Damage
-|level5_stat1_id                         = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level5_stat1_value                      = 1
-|level5_stat2_id                         = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level5_stat2_value                      = 48
-|level5_stat3_id                         = quality_display_mana_tempest_is_gem
-|level5_stat3_value                      = 1
-|level6                                  = 6
-|level6_level_requirement                = 18
-|level6_intelligence_requirement         = 35
-|level6_stat_text                        = Empowered Spells Split to 1 additional target
+- level5_stat1_value: 1
+- level5_stat2_value: 48
+- level5_stat3_value: 1
+- level6: 6
+- level6_level_requirement: 18
+- level6_intelligence_requirement: 35
+- level6_stat_text: Empowered Spells Split to 1 additional target
 Empowered Spells Gain 50% of damage as Lightning Damage
-|level6_stat1_id                         = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level6_stat1_value                      = 1
-|level6_stat2_id                         = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level6_stat2_value                      = 50
-|level6_stat3_id                         = quality_display_mana_tempest_is_gem
-|level6_stat3_value                      = 1
-|level7                                  = 7
-|level7_level_requirement                = 22
-|level7_intelligence_requirement         = 41
-|level7_stat_text                        = Empowered Spells Split to 1 additional target
+- level6_stat1_value: 1
+- level6_stat2_value: 50
+- level6_stat3_value: 1
+- level7: 7
+- level7_level_requirement: 22
+- level7_intelligence_requirement: 41
+- level7_stat_text: Empowered Spells Split to 1 additional target
 Empowered Spells Gain 52% of damage as Lightning Damage
-|level7_stat1_id                         = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level7_stat1_value                      = 1
-|level7_stat2_id                         = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level7_stat2_value                      = 52
-|level7_stat3_id                         = quality_display_mana_tempest_is_gem
-|level7_stat3_value                      = 1
-|level8                                  = 8
-|level8_level_requirement                = 26
-|level8_intelligence_requirement         = 48
-|level8_stat_text                        = Empowered Spells Split to 1 additional target
+- level7_stat1_value: 1
+- level7_stat2_value: 52
+- level7_stat3_value: 1
+- level8: 8
+- level8_level_requirement: 26
+- level8_intelligence_requirement: 48
+- level8_stat_text: Empowered Spells Split to 1 additional target
 Empowered Spells Gain 54% of damage as Lightning Damage
-|level8_stat1_id                         = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level8_stat1_value                      = 1
-|level8_stat2_id                         = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level8_stat2_value                      = 54
-|level8_stat3_id                         = quality_display_mana_tempest_is_gem
-|level8_stat3_value                      = 1
-|level9                                  = 9
-|level9_level_requirement                = 31
-|level9_intelligence_requirement         = 57
-|level9_stat_text                        = Empowered Spells Split to 1 additional target
+- level8_stat1_value: 1
+- level8_stat2_value: 54
+- level8_stat3_value: 1
+- level9: 9
+- level9_level_requirement: 31
+- level9_intelligence_requirement: 57
+- level9_stat_text: Empowered Spells Split to 1 additional target
 Empowered Spells Gain 56% of damage as Lightning Damage
-|level9_stat1_id                         = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level9_stat1_value                      = 1
-|level9_stat2_id                         = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level9_stat2_value                      = 56
-|level9_stat3_id                         = quality_display_mana_tempest_is_gem
-|level9_stat3_value                      = 1
-|level10                                 = 10
-|level10_level_requirement               = 36
-|level10_intelligence_requirement        = 65
-|level10_stat_text                       = Empowered Spells Split to 2 additional targets
+- level9_stat1_value: 1
+- level9_stat2_value: 56
+- level9_stat3_value: 1
+- level10: 10
+- level10_level_requirement: 36
+- level10_intelligence_requirement: 65
+- level10_stat_text: Empowered Spells Split to 2 additional targets
 Empowered Spells Gain 58% of damage as Lightning Damage
-|level10_stat1_id                        = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level10_stat1_value                     = 2
-|level10_stat2_id                        = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level10_stat2_value                     = 58
-|level10_stat3_id                        = quality_display_mana_tempest_is_gem
-|level10_stat3_value                     = 1
-|level11                                 = 11
-|level11_level_requirement               = 41
-|level11_intelligence_requirement        = 74
-|level11_stat_text                       = Empowered Spells Split to 2 additional targets
+- level10_stat1_value: 2
+- level10_stat2_value: 58
+- level10_stat3_value: 1
+- level11: 11
+- level11_level_requirement: 41
+- level11_intelligence_requirement: 74
+- level11_stat_text: Empowered Spells Split to 2 additional targets
 Empowered Spells Gain 60% of damage as Lightning Damage
-|level11_stat1_id                        = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level11_stat1_value                     = 2
-|level11_stat2_id                        = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level11_stat2_value                     = 60
-|level11_stat3_id                        = quality_display_mana_tempest_is_gem
-|level11_stat3_value                     = 1
-|level12                                 = 12
-|level12_level_requirement               = 46
-|level12_intelligence_requirement        = 82
-|level12_stat_text                       = Empowered Spells Split to 2 additional targets
+- level11_stat1_value: 2
+- level11_stat2_value: 60
+- level11_stat3_value: 1
+- level12: 12
+- level12_level_requirement: 46
+- level12_intelligence_requirement: 82
+- level12_stat_text: Empowered Spells Split to 2 additional targets
 Empowered Spells Gain 62% of damage as Lightning Damage
-|level12_stat1_id                        = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level12_stat1_value                     = 2
-|level12_stat2_id                        = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level12_stat2_value                     = 62
-|level12_stat3_id                        = quality_display_mana_tempest_is_gem
-|level12_stat3_value                     = 1
-|level13                                 = 13
-|level13_level_requirement               = 52
-|level13_intelligence_requirement        = 92
-|level13_stat_text                       = Empowered Spells Split to 2 additional targets
+- level12_stat1_value: 2
+- level12_stat2_value: 62
+- level12_stat3_value: 1
+- level13: 13
+- level13_level_requirement: 52
+- level13_intelligence_requirement: 92
+- level13_stat_text: Empowered Spells Split to 2 additional targets
 Empowered Spells Gain 64% of damage as Lightning Damage
-|level13_stat1_id                        = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level13_stat1_value                     = 2
-|level13_stat2_id                        = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level13_stat2_value                     = 64
-|level13_stat3_id                        = quality_display_mana_tempest_is_gem
-|level13_stat3_value                     = 1
-|level14                                 = 14
-|level14_level_requirement               = 58
-|level14_intelligence_requirement        = 103
-|level14_stat_text                       = Empowered Spells Split to 2 additional targets
+- level13_stat1_value: 2
+- level13_stat2_value: 64
+- level13_stat3_value: 1
+- level14: 14
+- level14_level_requirement: 58
+- level14_intelligence_requirement: 103
+- level14_stat_text: Empowered Spells Split to 2 additional targets
 Empowered Spells Gain 66% of damage as Lightning Damage
-|level14_stat1_id                        = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level14_stat1_value                     = 2
-|level14_stat2_id                        = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level14_stat2_value                     = 66
-|level14_stat3_id                        = quality_display_mana_tempest_is_gem
-|level14_stat3_value                     = 1
-|level15                                 = 15
-|level15_level_requirement               = 64
-|level15_intelligence_requirement        = 113
-|level15_stat_text                       = Empowered Spells Split to 2 additional targets
+- level14_stat1_value: 2
+- level14_stat2_value: 66
+- level14_stat3_value: 1
+- level15: 15
+- level15_level_requirement: 64
+- level15_intelligence_requirement: 113
+- level15_stat_text: Empowered Spells Split to 2 additional targets
 Empowered Spells Gain 68% of damage as Lightning Damage
-|level15_stat1_id                        = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level15_stat1_value                     = 2
-|level15_stat2_id                        = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level15_stat2_value                     = 68
-|level15_stat3_id                        = quality_display_mana_tempest_is_gem
-|level15_stat3_value                     = 1
-|level16                                 = 16
-|level16_level_requirement               = 66
-|level16_intelligence_requirement        = 116
-|level16_stat_text                       = Empowered Spells Split to 2 additional targets
+- level15_stat1_value: 2
+- level15_stat2_value: 68
+- level15_stat3_value: 1
+- level16: 16
+- level16_level_requirement: 66
+- level16_intelligence_requirement: 116
+- level16_stat_text: Empowered Spells Split to 2 additional targets
 Empowered Spells Gain 70% of damage as Lightning Damage
-|level16_stat1_id                        = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level16_stat1_value                     = 2
-|level16_stat2_id                        = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level16_stat2_value                     = 70
-|level16_stat3_id                        = quality_display_mana_tempest_is_gem
-|level16_stat3_value                     = 1
-|level17                                 = 17
-|level17_level_requirement               = 72
-|level17_intelligence_requirement        = 126
-|level17_stat_text                       = Empowered Spells Split to 2 additional targets
+- level16_stat1_value: 2
+- level16_stat2_value: 70
+- level16_stat3_value: 1
+- level17: 17
+- level17_level_requirement: 72
+- level17_intelligence_requirement: 126
+- level17_stat_text: Empowered Spells Split to 2 additional targets
 Empowered Spells Gain 72% of damage as Lightning Damage
-|level17_stat1_id                        = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level17_stat1_value                     = 2
-|level17_stat2_id                        = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level17_stat2_value                     = 72
-|level17_stat3_id                        = quality_display_mana_tempest_is_gem
-|level17_stat3_value                     = 1
-|level18                                 = 18
-|level18_level_requirement               = 78
-|level18_intelligence_requirement        = 137
-|level18_stat_text                       = Empowered Spells Split to 2 additional targets
+- level17_stat1_value: 2
+- level17_stat2_value: 72
+- level17_stat3_value: 1
+- level18: 18
+- level18_level_requirement: 78
+- level18_intelligence_requirement: 137
+- level18_stat_text: Empowered Spells Split to 2 additional targets
 Empowered Spells Gain 74% of damage as Lightning Damage
-|level18_stat1_id                        = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level18_stat1_value                     = 2
-|level18_stat2_id                        = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level18_stat2_value                     = 74
-|level18_stat3_id                        = quality_display_mana_tempest_is_gem
-|level18_stat3_value                     = 1
-|level19                                 = 19
-|level19_level_requirement               = 84
-|level19_intelligence_requirement        = 147
-|level19_stat_text                       = Empowered Spells Split to 2 additional targets
+- level18_stat1_value: 2
+- level18_stat2_value: 74
+- level18_stat3_value: 1
+- level19: 19
+- level19_level_requirement: 84
+- level19_intelligence_requirement: 147
+- level19_stat_text: Empowered Spells Split to 2 additional targets
 Empowered Spells Gain 76% of damage as Lightning Damage
-|level19_stat1_id                        = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level19_stat1_value                     = 2
-|level19_stat2_id                        = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level19_stat2_value                     = 76
-|level19_stat3_id                        = quality_display_mana_tempest_is_gem
-|level19_stat3_value                     = 1
-|level20                                 = 20
-|level20_level_requirement               = 90
-|level20_intelligence_requirement        = 157
-|level20_stat_text                       = Empowered Spells Split to 3 additional targets
+- level19_stat1_value: 2
+- level19_stat2_value: 76
+- level19_stat3_value: 1
+- level20: 20
+- level20_level_requirement: 90
+- level20_intelligence_requirement: 157
+- level20_stat_text: Empowered Spells Split to 3 additional targets
 Empowered Spells Gain 78% of damage as Lightning Damage
-|level20_stat1_id                        = mana_tempest_empowered_spells_split_to_X_additional_targets
-|level20_stat1_value                     = 3
-|level20_stat2_id                        = non_skill_base_all_damage_%_to_gain_as_lightning_with_spells_from_buff
-|level20_stat2_value                     = 78
-|level20_stat3_id                        = quality_display_mana_tempest_is_gem
-|level20_stat3_value                     = 1
-|release_version                         = 0.1.0
-}}
+- level20_stat1_value: 3
+- level20_stat2_value: 78
+- level20_stat3_value: 1
+- release_version: 0.1.0
+
 Mana Tempest is a Lightning Spell Skill. When cast, it creates an arcane storm around the user. While inside the storm, the storm constantly drains the user's mana to empower their spells with extra lightning damage and makes them split to hit additional enemies. This skill can not be triggered.
 
 ## Skill functions and interactions
@@ -285,40 +193,14 @@ Mana Tempest can apply to spells without mana costs, such as inherent weapon ski
 
 Costs which have been paid with some other resources besides Life or Mana, such as Divinity with Immaculate Adherence, will not increase the mana drain over time.
 
-## Gem level progression
-{{Skill progression}}
-
-## Recommended support gems
-{{Recommended support gems
-|t2_1 = Second Wind I
-|t3_1 = Cooldown Recovery I
-|t4_1 = Cooldown Recovery II
-|t4_2 = Second Wind II
-|t5_1 = Lightning Mastery
-|t5_2 = Second Wind III
-}}
-
-{{Item acquisition}}
-
-{{Alternate skill effect list}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Mana Tempest: Now has Effects of Mana Tempest linger for 2 seconds after leaving the Tempest.
-}}
-{{Version history table row|0.3.0|
-* Mana Tempest: Now has a minimum Gem level of 7 (previously 9).
-}}
-{{Version history table row|0.2.0e|
-* Mana Tempest can now be used with all spells, and has been changed to cause empowered spells to split to additional targets instead of chaining or forking.
-}}
-{{Version history table row|0.2.0|
-* Mana Tempest's quality now grants additional damage gained as lightning, instead of causing its effects to linger after you exited the Tempest (which did not actually function).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Skills}}
+- 0.4.0: Mana Tempest: Now has Effects of Mana Tempest linger for 2 seconds after leaving the Tempest.
+
+- 0.3.0: Mana Tempest: Now has a minimum Gem level of 7 (previously 9).
+
+- 0.2.0e: Mana Tempest can now be used with all spells, and has been changed to cause empowered spells to split to additional targets instead of chaining or forking.
+
+- 0.2.0: Mana Tempest's quality now grants additional damage gained as lightning, instead of causing its effects to linger after you exited the Tempest (which did not actually function).
+
+- 0.1.0: Introduced to the game.

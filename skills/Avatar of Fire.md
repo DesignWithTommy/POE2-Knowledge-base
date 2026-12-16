@@ -15,10 +15,5 @@ Avatar of Fire has no effects on self-damage.
 Avatar of Fire is located on the left side of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.1.0: Introduced to the game.

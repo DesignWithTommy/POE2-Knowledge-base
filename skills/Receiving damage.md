@@ -4,7 +4,6 @@ last_edit: 2026-09-08T05:15:34Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Articles needing updates, Damage, Pages with broken item links, Pages with broken skill links
 
-{{update|reason=This page was adapted from the sister page on poewiki. Mechanics may need to be re-tested to confirm the proper order of operations.}}
 Receiving damage involves several steps to determine whether the damage hits, how much damage is dealt by the attacker, how much of that damage is prevented by the defender's mitigation, and what resources (e.g. life, energy shield) are ultimately lost as a result. 
 
 ## Order of operations
@@ -89,30 +88,27 @@ Modifying damage taken:
 
 After damage mitigation has calculated base damage taken, modifiers to damage taken are applied. Flat modifiers are applied first, then the sum of all increases/reductions, and lastly all more or less multipliers independently:
 
-{| class="wikitable"
-|-
   ! Order 
   ! Modifier 
   ! Examples
-|-
+
   | 1 
   | ±# X Damage taken from Y
   | Ashrend 
  Astramentis 
  Fairgraves' Curse
-|-
+
   | 2 
   | #% increased/reduced X Damage taken
-  | {{stl|Shock}} 
+  | Shock 
  Withered 
  Intimidate
-|-
+
   | 3
   | #% more/less X Damage taken
   | Toughness 
  The Dancing Mirage 
  Keeper of the Arc
-|}
 
 Deflection
 
@@ -166,15 +162,5 @@ Damage over time generally follows the same principles; however, damage over tim
 While damaging ailments are applied by hits, their damage is calculated as a percentage of the hit's damage before mitigations. This percentage is modified by ailment magnitude; no other damage multipliers will apply to prevent "double-dipping". Mitigation applies to damage over time after this independently of hit damage. This prevents debuffs like ignite from scaling twice with stats like #% increased Fire damage, but also prevents it from being mitigated twice by Fire Resistance.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-## References
-{{reflist|refs=
-
-}}
-
-{{sister|poewiki}}
+- 0.1.0: Introduced to the game.

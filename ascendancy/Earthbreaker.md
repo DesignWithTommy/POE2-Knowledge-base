@@ -11,14 +11,9 @@ Earthbreaker is a notable Ascendancy passive skill for the Titan that gives your
 It does not apply to Slam skills used by your Totems.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* The Earthbreaker Ascendancy Passive Skill now grants 35% Surpassing chance for Slam Skills you use yourself to cause an additional Aftershock (previously 25%).
-}}
-{{Version history table row|0.2.0|
-* The Earthbreaker Ascendancy Notable Passive now provides a 25% chance for Slam Skills you use yourself to cause Aftershocks (previously 20%).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: The Earthbreaker Ascendancy Passive Skill now grants 35% Surpassing chance for Slam Skills you use yourself to cause an additional Aftershock (previously 25%).
+
+- 0.2.0: The Earthbreaker Ascendancy Notable Passive now provides a 25% chance for Slam Skills you use yourself to cause Aftershocks (previously 20%).
+
+- 0.1.0: Introduced to the game.

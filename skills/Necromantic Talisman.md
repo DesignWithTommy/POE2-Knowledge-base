@@ -27,8 +27,5 @@ Necromantic Talisman is located on the top side of the passive skill tree.
 This keystone uses a portion of the flavour text from Necromantic Aegis from Path of Exile.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

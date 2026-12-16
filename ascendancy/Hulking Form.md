@@ -16,8 +16,5 @@ It stacks additively with a similar modifier found on time-lost jewels.
 It does not affect small ascendancy passive skills.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

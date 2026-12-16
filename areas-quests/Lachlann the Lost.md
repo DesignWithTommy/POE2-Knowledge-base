@@ -4,18 +4,15 @@ last_edit: 2026-10-15T23:27:24Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 1 NPCs
 
-{{NPC
-|portrait     = Lachlann portrait.png
-|name         = Lachlann
-|fullname     = Lost Soul
-|area1        = Cemetery of the Eternals (Act 1)
-|quest1       = Sorrow Among Stones
-|image        = Lachlann NPC screenshot.jpg
-}}
+- portrait: Lachlann portrait.png
+- name: Lachlann
+- fullname: Lost Soul
+- area1: Cemetery of the Eternals (Act 1)
+- quest1: Sorrow Among Stones
+- image: Lachlann NPC screenshot.jpg
 
 Lachlann is an NPC encountered in Cemetery of the Eternals in Act 1.
 
-## Dialogues
 ### Introduction
 That bastard tyrant, Praetor Draven! He's taken my family hostage! They're being held somewhere beyond these gates. I never thought he would stoop this low!
 
@@ -59,11 +56,7 @@ Find Draven... Find the other key...
 ## Version history
 In game demos prior to the Early Access release, Lachlann the Lost was named "Lachlann, Ezomyte Rebel".
 
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+- 0.1.0: Introduced to the game.
+
 ## See also
 * Lachlann of Endless Lament
-{{Navbox NPCs}}

@@ -12,11 +12,7 @@ Lead me through Grace... is a notable Ascendancy passive skill for the Invoker t
 As of Version 0.1.0, Lead me through Grace's behaviour is currently bugged when interacting with any modifier that grants spirit but in a wording other than +# to Spirit. In these cases, the items grant spirit when they should not. Examples include Morior Invictus, Grand Spectrum Emerald, and Against the Darkness.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* The Lead me through Grace... Ascendancy Passive Skill now provides 1 Spirit for every 8 Energy Shield on equipped Body Armour (previously 6), and 1 Spirit for every 20 Evasion Rating on equipped Body Armour (previously 15).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: The Lead me through Grace... Ascendancy Passive Skill now provides 1 Spirit for every 8 Energy Shield on equipped Body Armour (previously 6), and 1 Spirit for every 20 Evasion Rating on equipped Body Armour (previously 15).
+
+- 0.1.0: Introduced to the game.

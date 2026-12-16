@@ -4,222 +4,137 @@ last_edit: 2026-12-09T13:06:01Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: AoE skill gems, Attack skill gems, Base items, Dexterity skill gems, Duration skill gems, Item tables without results, Lightning skill gems, Pages with broken item links, Projectile skill gems, Repeatable skill gems
 
-{{Item
-|rarity_id                               = normal
-|name                                    = Electrocuting Arrow
-|class_id                                = Active Skill Gem
-|size_x                                  = 1
-|size_y                                  = 1
-|tags                                    = gem, default
-|metadata_id                             = Metadata/Items/Gem/SkillGemElectrocutingArrow
-|help_text                               = Skills can be managed in the Skills Panel.
-|dexterity_percent                       = 100
-|gem_tags                                = Attack, AoE, Projectile, Lightning, Duration, Repeatable
-|gem_tier                                = 5
-|skill_id                                = ElectrocutingArrowPlayer
-|gem_description                         = Fire an electrifying arrow that explodes in an Area on Hit. Hitting an enemy will attach an Electrocuting Rod to them, causing all incoming Lightning damage to build up Electrocution. This rod is removed when the enemy is next Electrocuted.
-|active_skill_name                       = Electrocuting Arrow
-|item_class_id_restriction               = Bow
-|equipment_requirement                   = Bow
-|cast_time                               = 1.0
-|static_cost_types                       = Mana
-|quality_type1_weight                    = 1
-|quality_type1_stat_text                 = Hits against targets with attached Rods gain (0.5-10)% of Damage as extra Lightning Damage
-|quality_type1_breakpoints               = 2.0
-|quality_type1_stat1_id                  = electrocuting_arrow_%_damage_gained_as_extra_lightning_on_debuffed_target
-|quality_type1_stat1_value               = 500
-|static_attack_speed_multiplier          = 110
-|static_stat1_id                         = active_skill_base_area_of_effect_radius
-|static_stat1_value                      = 20
-|static_stat2_id                         = base_is_projectile
-|static_stat2_value                      = 1
-|static_stat3_id                         = can_perform_skill_while_moving
-|static_stat3_value                      = 1
-|static_stat4_id                         = check_for_targets_between_initiator_and_projectile_source
-|static_stat4_value                      = 1
-|static_stat5_id                         = has_modular_projectiles_enabled
-|static_stat5_value                      = 1
-|static_stat6_id                         = movement_speed_+%_final_while_performing_action
-|static_stat6_value                      = -70
-|static_stat7_id                         = movement_speed_acceleration_+%_per_second_while_performing_action
-|static_stat7_value                      = 160
-|static_stat8_id                         = movement_speed_while_performing_action_locked_duration_%
-|static_stat8_value                      = 50
-|static_stat9_id                         = precise_cursor_targeting_uses_contact_point_height_offset
-|static_stat9_value                      = 1
-|static_stat10_id                        = projectile_uses_contact_direction
-|static_stat10_value                     = 1
-|static_stat11_id                        = projectile_uses_contact_position
-|static_stat11_value                     = 1
-|static_stat12_id                        = should_use_additive_aiming_animation
-|static_stat12_value                     = 1
-|static_stat13_id                        = cannot_pierce
-|static_stat13_value                     = 1
-|static_stat14_id                        = active_skill_base_physical_damage_%_to_convert_to_lightning
-|static_stat14_value                     = 80
-|static_stat15_id                        = skill_can_fire_arrows
-|static_stat15_value                     = 1
-|static_stat16_id                        = base_projectiles_cannot_chain
-|static_stat16_value                     = 1
-|static_stat17_id                        = base_skill_effect_duration
-|static_stat17_value                     = 25000
-|static_stat18_id                        = quality_display_base_skill_effect_duration_is_gem
-|static_stat18_value                     = 1
-|stat_text                               = Cannot Pierce
+- name: Electrocuting Arrow
+- dexterity_percent: 100
+- gem_tags: Attack, AoE, Projectile, Lightning, Duration, Repeatable
+- gem_tier: 5
+- gem_description: Fire an electrifying arrow that explodes in an Area on Hit. Hitting an enemy will attach an Electrocuting Rod to them, causing all incoming Lightning damage to build up Electrocution. This rod is removed when the enemy is next Electrocuted.
+- active_skill_name: Electrocuting Arrow
+- item_class_id_restriction: Bow
+- equipment_requirement: Bow
+- cast_time: 1.0
+- static_cost_types: Mana
+- quality_type1_stat_text: Hits against targets with attached Rods gain (0.5-10)% of Damage as extra Lightning Damage
+- quality_type1_breakpoints: 2.0
+- static_attack_speed_multiplier: 110
+- stat_text: Cannot Pierce
 Converts 80% of Physical damage to Lightning damage
 Cannot Chain
 Arrow duration is 25 seconds
-|level1                                  = 1
-|level1_level_requirement                = 0
-|level1_dexterity_requirement            = 0
-|level1_cost_amounts                     = 6
-|level1_damage_multiplier                = 80
-|level2                                  = 2
-|level2_level_requirement                = 3
-|level2_dexterity_requirement            = 9
-|level2_cost_amounts                     = 7
-|level2_damage_multiplier                = 88
-|level3                                  = 3
-|level3_level_requirement                = 6
-|level3_dexterity_requirement            = 14
-|level3_cost_amounts                     = 9
-|level3_damage_multiplier                = 97
-|level4                                  = 4
-|level4_level_requirement                = 10
-|level4_dexterity_requirement            = 21
-|level4_cost_amounts                     = 10
-|level4_damage_multiplier                = 106
-|level5                                  = 5
-|level5_level_requirement                = 14
-|level5_dexterity_requirement            = 28
-|level5_cost_amounts                     = 11
-|level5_damage_multiplier                = 114
-|level6                                  = 6
-|level6_level_requirement                = 18
-|level6_dexterity_requirement            = 35
-|level6_cost_amounts                     = 12
-|level6_damage_multiplier                = 122
-|level7                                  = 7
-|level7_level_requirement                = 22
-|level7_dexterity_requirement            = 41
-|level7_cost_amounts                     = 14
-|level7_damage_multiplier                = 131
-|level8                                  = 8
-|level8_level_requirement                = 26
-|level8_dexterity_requirement            = 48
-|level8_cost_amounts                     = 16
-|level8_damage_multiplier                = 139
-|level9                                  = 9
-|level9_level_requirement                = 31
-|level9_dexterity_requirement            = 57
-|level9_cost_amounts                     = 17
-|level9_damage_multiplier                = 146
-|level10                                 = 10
-|level10_level_requirement               = 36
-|level10_dexterity_requirement           = 65
-|level10_cost_amounts                    = 19
-|level10_damage_multiplier               = 153
-|level11                                 = 11
-|level11_level_requirement               = 41
-|level11_dexterity_requirement           = 74
-|level11_cost_amounts                    = 21
-|level11_damage_multiplier               = 161
-|level12                                 = 12
-|level12_level_requirement               = 46
-|level12_dexterity_requirement           = 82
-|level12_cost_amounts                    = 23
-|level12_damage_multiplier               = 169
-|level13                                 = 13
-|level13_level_requirement               = 52
-|level13_dexterity_requirement           = 92
-|level13_cost_amounts                    = 25
-|level13_damage_multiplier               = 177
-|level14                                 = 14
-|level14_level_requirement               = 58
-|level14_dexterity_requirement           = 103
-|level14_cost_amounts                    = 28
-|level14_damage_multiplier               = 186
-|level15                                 = 15
-|level15_level_requirement               = 64
-|level15_dexterity_requirement           = 113
-|level15_cost_amounts                    = 30
-|level15_damage_multiplier               = 196
-|level16                                 = 16
-|level16_level_requirement               = 66
-|level16_dexterity_requirement           = 116
-|level16_cost_amounts                    = 33
-|level16_damage_multiplier               = 205
-|level17                                 = 17
-|level17_level_requirement               = 72
-|level17_dexterity_requirement           = 126
-|level17_cost_amounts                    = 36
-|level17_damage_multiplier               = 216
-|level18                                 = 18
-|level18_level_requirement               = 78
-|level18_dexterity_requirement           = 137
-|level18_cost_amounts                    = 39
-|level18_damage_multiplier               = 226
-|level19                                 = 19
-|level19_level_requirement               = 84
-|level19_dexterity_requirement           = 147
-|level19_cost_amounts                    = 42
-|level19_damage_multiplier               = 238
-|level20                                 = 20
-|level20_level_requirement               = 90
-|level20_dexterity_requirement           = 157
-|level20_cost_amounts                    = 46
-|level20_damage_multiplier               = 250
-|release_version                         = 0.1.0
-}}
+- level1: 1
+- level1_level_requirement: 0
+- level1_dexterity_requirement: 0
+- level1_cost_amounts: 6
+- level1_damage_multiplier: 80
+- level2: 2
+- level2_level_requirement: 3
+- level2_dexterity_requirement: 9
+- level2_cost_amounts: 7
+- level2_damage_multiplier: 88
+- level3: 3
+- level3_level_requirement: 6
+- level3_dexterity_requirement: 14
+- level3_cost_amounts: 9
+- level3_damage_multiplier: 97
+- level4: 4
+- level4_level_requirement: 10
+- level4_dexterity_requirement: 21
+- level4_cost_amounts: 10
+- level4_damage_multiplier: 106
+- level5: 5
+- level5_level_requirement: 14
+- level5_dexterity_requirement: 28
+- level5_cost_amounts: 11
+- level5_damage_multiplier: 114
+- level6: 6
+- level6_level_requirement: 18
+- level6_dexterity_requirement: 35
+- level6_cost_amounts: 12
+- level6_damage_multiplier: 122
+- level7: 7
+- level7_level_requirement: 22
+- level7_dexterity_requirement: 41
+- level7_cost_amounts: 14
+- level7_damage_multiplier: 131
+- level8: 8
+- level8_level_requirement: 26
+- level8_dexterity_requirement: 48
+- level8_cost_amounts: 16
+- level8_damage_multiplier: 139
+- level9: 9
+- level9_level_requirement: 31
+- level9_dexterity_requirement: 57
+- level9_cost_amounts: 17
+- level9_damage_multiplier: 146
+- level10: 10
+- level10_level_requirement: 36
+- level10_dexterity_requirement: 65
+- level10_cost_amounts: 19
+- level10_damage_multiplier: 153
+- level11: 11
+- level11_level_requirement: 41
+- level11_dexterity_requirement: 74
+- level11_cost_amounts: 21
+- level11_damage_multiplier: 161
+- level12: 12
+- level12_level_requirement: 46
+- level12_dexterity_requirement: 82
+- level12_cost_amounts: 23
+- level12_damage_multiplier: 169
+- level13: 13
+- level13_level_requirement: 52
+- level13_dexterity_requirement: 92
+- level13_cost_amounts: 25
+- level13_damage_multiplier: 177
+- level14: 14
+- level14_level_requirement: 58
+- level14_dexterity_requirement: 103
+- level14_cost_amounts: 28
+- level14_damage_multiplier: 186
+- level15: 15
+- level15_level_requirement: 64
+- level15_dexterity_requirement: 113
+- level15_cost_amounts: 30
+- level15_damage_multiplier: 196
+- level16: 16
+- level16_level_requirement: 66
+- level16_dexterity_requirement: 116
+- level16_cost_amounts: 33
+- level16_damage_multiplier: 205
+- level17: 17
+- level17_level_requirement: 72
+- level17_dexterity_requirement: 126
+- level17_cost_amounts: 36
+- level17_damage_multiplier: 216
+- level18: 18
+- level18_level_requirement: 78
+- level18_dexterity_requirement: 137
+- level18_cost_amounts: 39
+- level18_damage_multiplier: 226
+- level19: 19
+- level19_level_requirement: 84
+- level19_dexterity_requirement: 147
+- level19_cost_amounts: 42
+- level19_damage_multiplier: 238
+- level20: 20
+- level20_level_requirement: 90
+- level20_dexterity_requirement: 157
+- level20_cost_amounts: 46
+- level20_damage_multiplier: 250
+- release_version: 0.1.0
+
 Electrocuting Arrow is a bow lightning attack skill. The user fires an arrow that deal damage and attaches a lightning rod to enemies hit by it, which causes all lightning damage they receive to build up Electrocute.
 
-## Skill functions and interactions
-## Gem level progression
-{{Skill progression}}
-
-## Recommended support gems
-{{Recommended support gems
-|t1_1 = Multishot I
-|t1_2 = Prolonged Duration I
-|t1_3 = Rapid Attacks I
-|t2_1 = Lifetap
-|t2_2 = Maim
-|t2_3 = Multishot II
-|t3_1 = Prolonged Duration II
-|t3_2 = Salvo
-|t4_1 = Hit and Run
-|t4_2 = Living Lightning II
-|t4_3 = Rapid Attacks II
-|t5_1 = Blind II
-|t5_2 = Rapid Attacks III
-}}
-
-{{Item acquisition}}
-
-{{Alternate skill effect list}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Now has "Hits against Targets with Attached Rods gain 20% of Damage as Extra Lightning Damage" by default.
-}}
-{{Version history table row|0.4.0|
-* Electrocuting Arrow: Now has an Attack Speed of 110% of base (previously 80%). Now deals 114-250% of Attack Damage (previously 128-281%) at Gem levels 5-20. Projectile now converts 80% of Physical damage to Lightning damage (previously 50%).
-}}
-{{Version history table row|0.3.0|
-* Electrocuting Arrow: No longer a movement Skill. Now shoots an arrow forward that explodes, applying its Electrocuting Rod to all enemies Hit. Now deals 128-281% Attack Damage at Gem levels 5-20 (previously 302-572%). Attack Speed is now 80% of base, and the Mana Cost has been reduced by approximately 40% at all Gem levels. Quality now causes Hits against targets with attached Rods to gain 0-10% of Damage as Extra Lightning Damage (previously Arrow duration is +0-6 seconds).
-* Added "AoE" and "Barrageable" gem tag. {{undocumented}}
-}}
-{{Version history table row|0.2.0|
-* Many Skills have had their base damage and/or damage growth per level rebalanced. Most of these changes are not specifically mentioned below as the changes are too widespread.
-* The mana cost for all Attacks, Marks and Warcries has been reduced, most notably at higher Gem levels.
-}}
-{{Version history table row|0.1.0e|
-* Electrocuting Arrow Base Duration to 25 seconds (from 12), Doubling Quality Bonus also.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Skills}}
+- 1.0.0: Now has "Hits against Targets with Attached Rods gain 20% of Damage as Extra Lightning Damage" by default.
+
+- 0.4.0: Electrocuting Arrow: Now has an Attack Speed of 110% of base (previously 80%). Now deals 114-250% of Attack Damage (previously 128-281%) at Gem levels 5-20. Projectile now converts 80% of Physical damage to Lightning damage (previously 50%).
+
+- 0.3.0: Electrocuting Arrow: No longer a movement Skill. Now shoots an arrow forward that explodes, applying its Electrocuting Rod to all enemies Hit. Now deals 128-281% Attack Damage at Gem levels 5-20 (previously 302-572%). Attack Speed is now 80% of base, and the Mana Cost has been reduced by approximately 40% at all Gem levels. Quality now causes Hits against targets with attached Rods to gain 0-10% of Damage as Extra Lightning Damage (previously Arrow duration is +0-6 seconds).; Added "AoE" and "Barrageable" gem tag.
+
+- 0.2.0: Many Skills have had their base damage and/or damage growth per level rebalanced. Most of these changes are not specifically mentioned below as the changes are too widespread.; The mana cost for all Attacks, Marks and Warcries has been reduced, most notably at higher Gem levels.
+
+- 0.1.0e: Electrocuting Arrow Base Duration to 25 seconds (from 12), Doubling Quality Bonus also.
+
+- 0.1.0: Introduced to the game.

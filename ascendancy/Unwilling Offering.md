@@ -9,8 +9,5 @@ Stats: Your Offerings can target Enemies in Culling range / Your Offerings affec
 Unwilling Offering is a notable Ascendancy passive skill for the Abyssal Lich that modifies Offering skills. Offering skills can be used on enemies within Culling life threshold instead of your minions, and Offering skills buff the user instead of their minions. Offering skills also gain increased buff effect based on the power of the culled enemy.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.3.0: Introduced to the game.

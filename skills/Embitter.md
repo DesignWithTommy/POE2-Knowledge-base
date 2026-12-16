@@ -4,30 +4,18 @@ last_edit: 2026-12-09T14:32:03Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Base items, Cold support gems, Intelligence support gems
 
-{{Item
-|rarity_id                               = normal
-|name                                    = Embitter
-|class_id                                = Support Skill Gem
-|size_x                                  = 1
-|size_y                                  = 1
-|tags                                    = support_gem, gem, default
-|metadata_id                             = Metadata/Items/Gem/SupportGemEmbitter
-|help_text                               = Place into a Skill's Support Gem socket in the Skills Panel to apply its effects to that Skill. You cannot have multiple Support Gems of the same Category socketed within one Skill.
-|intelligence_percent                    = 100
-|gem_tags                                = Support, Cold
-|gem_tier                                = 2
-|skill_id                                = SupportEmbitterPlayer
-|support_gem_category                    = Embitter
-|gem_description                         = Supports Skills which can Damage Enemies with Hits, causing all sources of Damage Gained to instead be treated as Damage Gained as extra Cold for Supported Skills.
-|static_cost_multiplier                  = 120
-|static_damage_multiplier                = 100
-|static_attack_speed_multiplier          = 100
-|static_stat1_id                         = all_damage_gained_as_cold_instead
-|static_stat1_value                      = 1
-|stat_text                               = If Supported Skills would gain extra Damage of any Type other than Cold, they gain extra Cold Damage instead
-|level1                                  = 1
-|release_version                         = 0.2.0
-}}
+- name: Embitter
+- intelligence_percent: 100
+- gem_tags: Support, Cold
+- gem_tier: 2
+- support_gem_category: Embitter
+- gem_description: Supports Skills which can Damage Enemies with Hits, causing all sources of Damage Gained to instead be treated as Damage Gained as extra Cold for Supported Skills.
+- static_cost_multiplier: 120
+- static_damage_multiplier: 100
+- static_attack_speed_multiplier: 100
+- stat_text: If Supported Skills would gain extra Damage of any Type other than Cold, they gain extra Cold Damage instead
+- level1: 1
+- release_version: 0.2.0
 
 Embitter is a support gem.
 
@@ -46,16 +34,8 @@ In practice, this means:
 
 * Embitter affects Global damage gain, such as Gain #% of damage as Extra Lightning Damage from items, buffs, support gems, or passive skills
 
-{{Item acquisition}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Now has a Cost Multiplier of 100% (previously 120%).
-}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Skills}}
+- 1.0.0: Now has a Cost Multiplier of 100% (previously 120%).
+
+- 0.2.0: Introduced to the game.

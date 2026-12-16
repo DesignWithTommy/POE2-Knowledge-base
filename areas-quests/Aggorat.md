@@ -4,10 +4,6 @@ last_edit: 2026-05-31T02:23:02Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 3 areas, Areas
 
-{{Query area infoboxes
-|where=areas.id="G3_16"
-|cats=yes
-}}
 Aggorat is an area in Act 3. This area has a waypoint and is connected to Utzaal and The Black Chambers.
 
 __TOC__
@@ -17,7 +13,7 @@ Aggorat is a large area consisting of large pathways and temple walls. The first
 
 When entering or respawning in this area, the Vaal cultists will chant the following:
 
-{{quote|{{c|quest|Atziri, Atziri, ek te mucane Vaal!
+Atziri, Atziri, ek te mucane Vaal!
 
 Teoyuxtlane ascensionada! Teoyuxtlane Yutsal!
 
@@ -31,7 +27,7 @@ A´te Íbil tlayeb kutsen! A´te ik'el tlayeb kifba!
 
 Atziri, Atziri, ascenada akal!
 
-Aiokmo til xu'te! Aiokmo tul jare elba!}}}}
+Aiokmo til xu'te! Aiokmo tul jare elba!
 
 ### Points of interest
 * [Notable landmark] Blood Sacrifice: Place the Sacrificial Heart down on the Sacrifical Altar, then stab it with the Sacrificial Dagger to gain 2 passive skill points and 2 weapon set passive skill points.
@@ -55,20 +51,12 @@ Aiokmo til xu'te! Aiokmo tul jare elba!}}}}
 * Vaal Formshifter 
 * Vaal Axeman
 
-{{Area item drops|area_id=G3_16}}
-
 Sacrificial Heart can drop randomly in this area from Vaal Goliaths.
 
 Idols that can be sold to Oswald can be found randomly around the area as interactable objects: Exquisite Idol (3000), Elegant Idol (4000), Exceptional Idol (6000).
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0f|
-* The composition of Monster packs in Jiquani's Sanctum, Aggorat, and Utzaal have been adjusted to reduce the amount of ranged skills being hurled at players in these areas. The same adjustment has been made for the versions of affected packs that can appear in Map areas.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox World}}
+- 0.2.0f: The composition of Monster packs in Jiquani's Sanctum, Aggorat, and Utzaal have been adjusted to reduce the amount of ranged skills being hurled at players in these areas. The same adjustment has been made for the versions of affected packs that can appear in Map areas.
+
+- 0.1.0: Introduced to the game.

@@ -12,8 +12,5 @@ Branching Bolts is a notable passive skill.
 Branching Bolts and its preceding passives grant #% chance for Lightning Skills to Chain an additional time. When combined with a skill supported by Chain I, the stat Supported Skills Chain 100% more times causes these passives to grant a chance to chain 2 additional times instead.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

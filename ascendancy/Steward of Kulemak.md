@@ -9,8 +9,5 @@ Stats: Grants Skill: Abyssal Apparition / Damaging Spells consume a Power Charge
 Steward of Kulemak is a notable Ascendancy passive skill for the Abyssal Lich that grants the skill Abyssal Apparition. If you cast a compatible spell while you have a power charge, it is consumed to summon an Abyssal Apparition that casts a copy of the same spell.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.3.0: Introduced to the game.

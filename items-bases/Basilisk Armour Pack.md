@@ -12,10 +12,5 @@ Basilisk Armour Pack is a set of microtransaction. It is part of the POE 1s 2020
 
 Note that Basilisk Helmet is not part of this set, and considered as an alternate .
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Ported to POE 2 from POE 1.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.3.0: Ported to POE 2 from POE 1.

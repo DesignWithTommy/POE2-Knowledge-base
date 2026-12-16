@@ -12,8 +12,5 @@ Varashta's Intuition is a notable Ascendancy passive skill for the Disciple of V
 This effect does not stack past 100% with similar effects such as Mind Over Matter.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

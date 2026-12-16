@@ -8,18 +8,11 @@ Stats: Take 50% less Damage over Time if you've started taking Damage over Time 
 
 Heartstopper is a keystone passive skill that lessens damage over time you take if you have just started taking damage over time, but causes you to take more DoT if you haven't. 
 
-## Mechanics
 ## Location
 Heartstopper is located on the right side of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|rel=before|
-* Now have "Take 50% less Damage over Time if you've started taking Damage over Time in the past second" (previously 75%)
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.3.0: Now have "Take 50% less Damage over Time if you've started taking Damage over Time in the past second" (previously 75%)
+
+- 0.1.0: Introduced to the game.

@@ -8,15 +8,8 @@ Stats: The Tomb of the Fallen Knight can be found in Expeditions
 
 Face the Past is a Notable Expedition Atlas passive skill.
 
-As of version 0.5.5c, Tomb of the Fallen Knight does not spawn outside of Runes of Aldur league.{{bug}}
+As of version 0.5.5c, Tomb of the Fallen Knight does not spawn outside of Runes of Aldur league.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.4|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Expedition}}
-{{Navbox Endgame}}
+- 0.5.4: Introduced to the game.

@@ -9,11 +9,7 @@ Stats: Gain additional Stun Threshold equal to 15% of maximum Energy Shield / Ga
 Eldritch Will is a notable passive skill.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0e|
-* Most Passive Skill Tree clusters that granted additional Stun Threshold based on your maximum Energy Shield now also grant additional Ailment threshold based on your maximum Energy Shield.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0e: Most Passive Skill Tree clusters that granted additional Stun Threshold based on your maximum Energy Shield now also grant additional Ailment threshold based on your maximum Energy Shield.
+
+- 0.1.0: Introduced to the game.

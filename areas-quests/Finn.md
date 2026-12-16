@@ -4,21 +4,17 @@ last_edit: 2025-02-12T03:29:16Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 1 NPCs
 
-{{NPC
-|portrait = Finn portrait.png
-|name         = Finn
-|fullname     = 
-|area1        = Clearfell Encampment (Act 1)
-|function     = Vendor
-|quest1       = Ominous Altars
-|image        = Finn NPC screenshot.jpg
-}}
+- portrait: Finn portrait.png
+- name: Finn
+- area1: Clearfell Encampment (Act 1)
+- function: Vendor
+- quest1: Ominous Altars
+- image: Finn NPC screenshot.jpg
 
 Finn is an NPC that lives in the Clearfell Encampment in Act 1. He can be summoned for advice when encountering rituals in Hunting Grounds and Freythorn.
 
 As a vendor, he sells items with random rarity. The rarity will be revealed only after the transaction is completed.
 
-## Dialogues
 ### Introduction (Monk)
 Have we met? Ah, no we haven't. Hard to tell monks apart. You lot let me stay in your enclave one winter. I was ah... unfairly asked to leave, under suspicion of thievery. Wasn't me, thought. I'm well known as an honourable man around 'ere. Ask anybody!
 
@@ -74,10 +70,5 @@ See, now I got to thinking. If Count Geonor and his men are mad enough to burn t
 Will you pay them a visit? I used to be mildly fond of a fair few of them.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox NPCs}}
+- 0.1.0: Introduced to the game.

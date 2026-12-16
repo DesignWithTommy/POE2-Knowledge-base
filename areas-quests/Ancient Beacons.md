@@ -4,23 +4,19 @@ last_edit: 2025-12-16T02:14:34Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 1 quests, Fate of the Vaal, Quests
 
-{{Quest
-|name = Ancient Beacons
-|required = no
-|start = Find an Ancient Beacon
-|objective = Energise Ancient Beacons
-|boss = 
-|boss_image = 
-|completion = Open a Temple
-|act = 1
-}}
-{{about|the quest|the encounter|Atziri's Temple}}
+- name: Ancient Beacons
+- required: no
+- start: Find an Ancient Beacon
+- objective: Energise Ancient Beacons
+- completion: Open a Temple
+- act: 1
+
+Atziri's Temple
 
 Ancient Beacons is a quest in the Act 1 area Clearfell or later areas that serves as an introduction to Atziri's Temple. It was exclusive to Fate of the Vaal league.
 
-Despite it being an optional quest, it has the same color in the UI as non-optional quests, such as {{ql|Secrets in the Dark}}. 
+Despite it being an optional quest, it has the same color in the UI as non-optional quests, such as Secrets in the Dark. 
 
-## Rewards
 ## Walkthrough
 To trigger this quest, find an Ancient Beacon in an area.
 
@@ -72,11 +68,5 @@ Place Rooms using the Temple Console to build a Temple.
 Quest Complete - You have cleansed Ancient Beacons, built and opened your first Temple.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Quests}}
-{{Navbox Fate of the Vaal}}
+- 0.4.0: Introduced to the game.

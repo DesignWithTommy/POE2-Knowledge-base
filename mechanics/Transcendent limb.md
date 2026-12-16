@@ -9,34 +9,11 @@ Each limb can grant one of six different modifiers, differing between arms and l
 
 The Infiltrator notable The Perfect Crime grants a special Maligaro's Perfection transcendent limb as one of its choices.
 
-## List of prosthetic arm modifiers
-{{Modifier table
-|q_where = mods.domain = 37 AND mods.generation_type = 3
-  AND mods.Id != "IncursionLimb" AND mods.Id LIKE "%arm%"
-|stat_text=1
-}}
-
-## List of prosthetic leg modifiers
-{{Modifier table
-|q_where = mods.domain = 37 AND mods.generation_type = 3
-  AND mods.Id != "IncursionLimb" AND mods.Id LIKE "%leg%"
-|stat_text=1
-}}
-
 ## Trivia
-Though not implemented as actual items, it was temporarily possible during version 0.4.0f to obtain itemized versions of transcendent limbs that can be traded to other players.{{bug}} They are non-functional otherwise.
-
-{{#ev:youtube|ijinqt2wJXg|400}}
+Though not implemented as actual items, it was temporarily possible during version 0.4.0f to obtain itemized versions of transcendent limbs that can be traded to other players. They are non-functional otherwise.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.2|
-* Mortuary Map, which is only available through the Unexpected Missions Jado Atlas Master option now allows you to replace a Limb (the same as in Atziri's Temple) at the end of the Map Boss Fight.
-* Fixed a bug where the Transcension Device could present you a limb that you already have.
-}}
-{{Version history table row|0.4.0|
-* Introduced to the game in Fate of the Vaal league.
-}}
-{{Version history table end}}
 
-{{Navbox Fate of the Vaal}}
+- 0.5.2: Mortuary Map, which is only available through the Unexpected Missions Jado Atlas Master option now allows you to replace a Limb (the same as in Atziri's Temple) at the end of the Map Boss Fight.; Fixed a bug where the Transcension Device could present you a limb that you already have.
+
+- 0.4.0: Introduced to the game in Fate of the Vaal league.

@@ -8,13 +8,9 @@ Stats: You can equip a non-Unique Sceptre while wielding a Talisman / 50% less S
 
 Lord of the Wilds is a keystone passive skill that allows the user to equip a non-unique sceptre on the off-hand with a talisman. As a downside, the user has less spirit and less reservation efficiency with non-minion skills.
 
-## Mechanics
 ## Location
 Lord of the Wilds is located on the outer top northwest side of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

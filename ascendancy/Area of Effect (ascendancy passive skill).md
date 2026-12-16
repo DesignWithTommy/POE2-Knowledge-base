@@ -7,8 +7,5 @@ categories: Ascendancy minor passive skills
 Area of Effect is a minor Ascendancy passive skill for the Witchhunter that grants 10% increased Area of Effect.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

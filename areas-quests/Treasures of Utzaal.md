@@ -4,14 +4,12 @@ last_edit: 2026-12-08T19:22:13Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 3 quests, Quests
 
-{{Quest
-|name = Treasures of Utzaal
-|required = No
-|start = Summon Oswald in front of the Molten Vault
-|objective = Defeat the boss of the Molten Vault
-|completion = Bring The Hammer of Kamasa to Oswald in the Ziggurat Encampment
-|act = 3
-}}
+- name: Treasures of Utzaal
+- required: No
+- start: Summon Oswald in front of the Molten Vault
+- objective: Defeat the boss of the Molten Vault
+- completion: Bring The Hammer of Kamasa to Oswald in the Ziggurat Encampment
+- act: 3
 
 Treasures of Utzaal is a quest in Act 3 that is started by either speaking to Oswald at the Ziggurat Encampment after draining the lake, or discovering the entrance to the Molten Vault.
 
@@ -28,7 +26,7 @@ This quest is optional for progression toward Act 4. Completing it unlocks the F
 ## Walkthrough
 Speak to Oswald after draining the lake and speaking to Alva.
 
-Oswald: {{quote|So, the city of Utzaal has been laid bare to the world after all these centuries. I know you're after some particular device, but I can't help but remind you that we are here for a purpose of our own. Treasure hunters hunt treasure, yeah? I'll not be the first to set foot in those deadly sunken ruins, but if you're braving them, you might as well keep an eye out for anything that looks... valuable. In particular, look for buildings with Monkey statues on 'em. If you spy something like that, give me a shout. I'll be waiting with... great anticipation.}}
+Oswald: So, the city of Utzaal has been laid bare to the world after all these centuries. I know you're after some particular device, but I can't help but remind you that we are here for a purpose of our own. Treasure hunters hunt treasure, yeah? I'll not be the first to set foot in those deadly sunken ruins, but if you're braving them, you might as well keep an eye out for anything that looks... valuable. In particular, look for buildings with Monkey statues on 'em. If you spy something like that, give me a shout. I'll be waiting with... great anticipation.
 
 ### Search for The Molten Vault
 Oswald has told you to keep a look out for buildings with Monkey statues on them. Search for The Molten Vault.
@@ -45,7 +43,7 @@ Speak to Oswald about the monkey statues.
 
 * Speak to Oswald
 
-Oswald: {{quote|Now you've done it. Why are you making me risk my hide by coming out here? Wait—look! You lucky madman! The Monkey God! The monkey represented Kamasa, the Vaal god of Wealth. Even I'm tempted to... no, no, I'll just die horribly. It's you that's got to go in there. Give a look around. If you find what I think you'll find, and if you clear out any dangers, we're all going to leave this place rich.}}
+Oswald: Now you've done it. Why are you making me risk my hide by coming out here? Wait—look! You lucky madman! The Monkey God! The monkey represented Kamasa, the Vaal god of Wealth. Even I'm tempted to... no, no, I'll just die horribly. It's you that's got to go in there. Give a look around. If you find what I think you'll find, and if you clear out any dangers, we're all going to leave this place rich.
 
 ### Enter The Molten Vault
 Oswald wants you to enter The Molten Vault and clear it out, looking for riches while you do so.
@@ -63,7 +61,7 @@ You have encountered the forgemaster, Mektul. Defeat him.
 * Defeat Mektul, the Forgemaster
 
 ### Pick up The Hammer of Kamasa
-Goldcrush{{sic}} has dropped a Hammer. This could be of interest to Oswald. Pick it up and bring it back to Oswald in Ziggurat Encampment.
+Goldcrush has dropped a Hammer. This could be of interest to Oswald. Pick it up and bring it back to Oswald in Ziggurat Encampment.
 
 * Pick up The Hammer of Kamasa
 
@@ -72,16 +70,11 @@ The Hammer of Kamasa could be of interest to Oswald. Bring it back to him in Zig
 
 * Bring The Hammer of Kamasa to Oswald in Ziggurat Encampment
 
-Oswald: {{quote|Came back alive, did you? I'll organise the men. We'll start carting the gold out of there. No sign of ol' Kamasa, eh? Then he won't miss it. Keep anything you were able to lift out of there yourself. Let's call it a finders fee. I'm feeling generous today, considering we actually found treasure, and all came out alive.}}
+Oswald: Came back alive, did you? I'll organise the men. We'll start carting the gold out of there. No sign of ol' Kamasa, eh? Then he won't miss it. Keep anything you were able to lift out of there yourself. Let's call it a finders fee. I'm feeling generous today, considering we actually found treasure, and all came out alive.
 
 ### Quest Complete
 Quest Complete - You have delivered The Hammer of Kamasa to Oswald and have been rewarded with an Uncut Skill Gem, Gold and access to the Forgemaster's Bench.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Quests}}
+- 0.1.0: Introduced to the game.

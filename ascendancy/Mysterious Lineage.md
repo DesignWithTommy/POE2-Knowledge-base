@@ -9,8 +9,5 @@ Stats: 15% more Maximum Life
 Mysterious Lineage is a notable Ascendancy passive skill for the Titan that grants more maximum life.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

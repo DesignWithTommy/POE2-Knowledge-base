@@ -8,13 +8,6 @@ Stats: Breaches have 15% increased Pack Size
 
 Shape the Chains: Grow Quantity is a Breach Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Breach}}
-{{Navbox Endgame}}
+- 0.5.0: Introduced to the game.

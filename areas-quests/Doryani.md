@@ -3,25 +3,22 @@ source: https://www.poe2wiki.net/wiki/Doryani
 last_edit: 2026-12-15T18:45:31Z
 categories: Act 3 NPCs, Articles with missing files
 
-{{about|the NPC|the unique boss|Doryani, Royal Thaumaturge}}
-{{NPC
-|portrait      = Doryani portrait.png
-|name          = Doryani
-|fullname      = 
-|function1     = (Act 6) Vendor
-|function2     = (Endgame) Quest provider, respecialisation, sells Waystones, identifies items, gem reshaping
-|area1         = The Black Chambers
-|area2         = Ziggurat Encampment
-|area3         = Kingsmarch
-|area4         = Square of the Saviour
-|area5         = Doryani's Dream
-|area6         = All That Remains
-|area7         = The Ziggurat Refuge
-|area8         = Atziri's Temple
-|quest1        = Legacy of the Vaal
-|quest2        = Legacy of the Precursors
-|image         = Doryani NPC screenshot.jpg
-}}
+Doryani, Royal Thaumaturge
+- portrait: Doryani portrait.png
+- name: Doryani
+- function1: (Act 6) Vendor
+- function2: (Endgame) Quest provider, respecialisation, sells Waystones, identifies items, gem reshaping
+- area1: The Black Chambers
+- area2: Ziggurat Encampment
+- area3: Kingsmarch
+- area4: Square of the Saviour
+- area5: Doryani's Dream
+- area6: All That Remains
+- area7: The Ziggurat Refuge
+- area8: Atziri's Temple
+- quest1: Legacy of the Vaal
+- quest2: Legacy of the Precursors
+- image: Doryani NPC screenshot.jpg
 
 Doryani is an NPC. Once he's defeated in Act 3, he joins the player's side and accompanies you in Act 4 and Atziri's Temple. In Act 6, he will also appear in town after clearing Doryani's Dream and functions as the caster weapon/accessory/flask vendor.
 
@@ -33,9 +30,6 @@ In the endgame, Doryani fulfills multiple functions. He takes over The Hooded On
 Doryani also sells waystones. His shop can have up to 10 waystones in stock, either tier 1 or one tier below your highest-completed tier (up to a maximum of tier 14 after completing a tier 15 or higher map). His shop restocks when your character gains a level.
 
 Once you complete a Corrupted Nexus for the first time, he becomes an Atlas Master and grants access to his Atlas Specialisation, Doryani's Science. His missions involve finding and cleansing more corrupted nexus located throughout the Atlas.
-
-## Master Keystone Skills
-{{:Doryani's Science}}
 
 ## Dialogue
 Doryani is voiced by [https://www.imdb.com/name/nm12037303/ Zach Hoffman].
@@ -59,7 +53,6 @@ Study of the Beast was my life's work, and the work of many Vaal scientists befo
 
 The Beast showed us it can be done. Our experiments with life... with death... with machinery, and augmentation... they were all inspired by it. We can surpass the impossible, if only we are willing to sacrifice enough.
 
-### Endgame
 #### Devastation
 Wraeclast has been severely wounded. We are somewhat lucky this Beast was... at least young. If it had been fully grown, there would be nothing left at all.
 
@@ -168,22 +161,11 @@ Doryani reveals that the Doryani, Royal Thaumaturge fought in the Stone Citadel 
 File:Doryani_trailer.png|Doryani as he appears in the official trailer
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced Master Keystone Skills
-}}
-{{Version history table row|0.3.0|
-* The Hooded One can no longer be placed in your Hideout. You are still able to identify items from him in towns. Doryani will continue to serve as the source of identifying items in your Hideout once you've completed the campaign.
-}}
-{{Version history table row|0.2.0|
-* Doryani now has up to 10 Waystones available to purchase, either at Tier 1, or one Tier below your highest-completed Tier.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox NPCs}}
-{{Navbox Endgame}}
+- 0.5.0: Introduced Master Keystone Skills
 
-{{sister|poewiki}}
+- 0.3.0: The Hooded One can no longer be placed in your Hideout. You are still able to identify items from him in towns. Doryani will continue to serve as the source of identifying items in your Hideout once you've completed the campaign.
+
+- 0.2.0: Doryani now has up to 10 Waystones available to purchase, either at Tier 1, or one Tier below your highest-completed Tier.
+
+- 0.1.0: Introduced to the game.

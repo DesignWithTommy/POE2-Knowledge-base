@@ -17,24 +17,8 @@ Eldritch Battery is located on the top side of the passive skill tree.
 ## Related unique items
 These unique items have the Eldritch Battery modifier, which grants the effect of this keystone. This effect does not double up by also having the keystone allocated.
 
-{{Drop enabled unique item table
-|tables=item_stats
-|join=items._pageID=item_stats._pageID
-|where=items.stat_text LIKE "%Eldritch Battery%" OR items.stat_text LIKE "%Random%Keystone%"
-|large=1
-|base_item=1
-|level=1
-|stat=1
-}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* The Eldritch Battery Keystone Passive Skill now has the additional property of "Doubles Mana Cost".
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.2.0: The Eldritch Battery Keystone Passive Skill now has the additional property of "Doubles Mana Cost".
+
+- 0.1.0: Introduced to the game.

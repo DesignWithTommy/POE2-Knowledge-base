@@ -8,16 +8,8 @@ Stats: 50% increased Fracturing Mirrors manifested within Delirium Fog
 
 The mirrors... the mirrors! is a Notable Delirium Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* The Get out of my head! and The mirrors... the mirrors! Delirium Atlas Notables have swapped places.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Delirium}}
-{{Navbox Endgame}}
+- 0.4.0: The Get out of my head! and The mirrors... the mirrors! Delirium Atlas Notables have swapped places.
+
+- 0.1.0: Introduced to the game.

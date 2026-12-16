@@ -8,13 +8,6 @@ Stats: The Genesis Tree has 2 extra passive points for each Womb
 
 Diverse Control is a Notable Breach Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Breach}}
-{{Navbox Endgame}}
+- 0.5.0: Introduced to the game.

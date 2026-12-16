@@ -19,22 +19,14 @@ Off-hands are further categorized into three item classes:
 Sceptres are considered weapons but can also be equipped in the off-hand slot with any other one-handed weapon except another sceptre.
 
 Off-hands cannot normally be used with two-handed weapons, though there are some effects that remove this restriction:
-* {{psl|Giant's Blood}} and The Bringer of Rain allow two-handed swords, axe, or maces to be wielded with one hand, allowing for an off hand item to be equipped with them.
-* {{psl|Lord of the Wilds}} allows non-unique sceptres to be equipped in the off hand with a talisman.
-* The Disciple of Varashta passive {{psl|Instruments of Power}} allows foci to be equipped in the off hand with a staff.
+* Giant's Blood and The Bringer of Rain allow two-handed swords, axe, or maces to be wielded with one hand, allowing for an off hand item to be equipped with them.
+* Lord of the Wilds allows non-unique sceptres to be equipped in the off hand with a talisman.
+* The Disciple of Varashta passive Instruments of Power allows foci to be equipped in the off hand with a staff.
 
 Shields, bucklers, and foci are also considered armour.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Fixed a bug where removing the main-hand item from your second weapon set would not put the off-hand item in your main-hand when it should.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Armours}}
-{{Navbox Off-hands}}
-{{sister|poewiki=Off-hand equipment}}
+- 0.3.0: Fixed a bug where removing the main-hand item from your second weapon set would not put the off-hand item in your main-hand when it should.
+
+- 0.1.0: Introduced to the game.

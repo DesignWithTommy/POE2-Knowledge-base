@@ -6,18 +6,10 @@ categories: Atlas keystone passive skills, Breach
 
 Stats: Revealing Breach Strongholds will add Modifiers to revealed Maps / Major Breach: Revealing Breach Strongholds will consume an additional Breachstone if able to add Modifiers to revealed Maps / Minor Breach: Add a Modifier to one revealed Map
 
-Tear Open the Rift is a Keystone Breach Atlas passive skill. Once allocated, the player can select one of the following options: {{psl|Tear Open the Rift: Major Breach}}, or {{psl|Tear Open the Rift: Minor Breach}}.
+Tear Open the Rift is a Keystone Breach Atlas passive skill. Once allocated, the player can select one of the following options: Tear Open the Rift: Major Breach, or Tear Open the Rift: Minor Breach.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Renamed from Rising Pyre. It is now an atlas keystone rather than a notable.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Breach}}
-{{Navbox Endgame}}
+- 0.5.0: Renamed from Rising Pyre. It is now an atlas keystone rather than a notable.
+
+- 0.1.0: Introduced to the game.

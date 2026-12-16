@@ -3,22 +3,18 @@ source: https://www.poe2wiki.net/wiki/Facebreaker
 last_edit: 2026-12-13T12:11:10Z
 categories: Derived items, Unique gloves
 
-{{Item
-|rarity_id                               = unique
-|name                                    = Facebreaker
-|class_id                                = Gloves
-|base_item                               = Stocky Mitts
-|explicit1                               = Has 8 to 12 Physical damage, +3 to +4 per Boss's Face Broken
-|explicit2                               = (30-50)% increased Stun Buildup
-|explicit3                               = 1% more Unarmed Damage per 5 Strength
-|explicit4                               = +0.3 metres to Melee Strike Range while Unarmed
-|explicit5                               = +1 to Armour per Strength
-|explicit6                               = Can Attack as though using a One Handed Mace while both of your hand slots are empty / Unarmed Attacks that would use an Equipped One Hand Mace's damage use this Item's damage
-|flavour_text                            = "You think us savages?" Mused the Red Wolf, as
+- name: Facebreaker
+- base_item: Stocky Mitts
+- explicit1: Has 8 to 12 Physical damage, +3 to +4 per Boss's Face Broken
+- explicit2: (30-50)% increased Stun Buildup
+- explicit3: 1% more Unarmed Damage per 5 Strength
+- explicit4: +0.3 metres to Melee Strike Range while Unarmed
+- explicit5: +1 to Armour per Strength
+- explicit6: Can Attack as though using a One Handed Mace while both of your hand slots are empty / Unarmed Attacks that would use an Equipped One Hand Mace's damage use this Item's damage
+- flavour_text: "You think us savages?" Mused the Red Wolf, as
 he pulled teeth from the Eternal's skull. "I will
 show your kind the way of tooth and claw."
-|release_version                         = 0.5.0
-}}
+- release_version: 0.5.0
 
 Facebreaker is a unique Stocky Mitts.
 
@@ -44,17 +40,6 @@ A notable characteristic of Facebreaker is its exceptional scaling with added fl
 
 In contrast, the same amount of added flat damage has a comparatively minor impact on weapons that already possess a high base damage value, such as endgame two-handed maces.
 
-{{Item acquisition}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-## References
-{{reflist}}
-
-{{Navbox Unique Items}}
-{{sister|poewiki}}
+- 0.5.0: Introduced to the game.

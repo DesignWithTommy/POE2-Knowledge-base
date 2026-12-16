@@ -3,16 +3,16 @@ source: https://www.poe2wiki.net/wiki/Critical_hit
 last_edit: 2026-12-11T13:27:10Z
 categories: Combat mechanics, Pages with broken skill links
 
-{{Distinguish|Critical Strike}}
+Critical Strike
 
-{{Keyword infobox|Critical}}
+Critical
 
 A critical hit, or simply crit, is a property of hits that gains a damage multiplier based on its critical damage bonus. Additionally, critical hits can often enable or trigger other effects from items or passive skills.
 
 ## Mechanics
-{{Keyword infobox|RerollCrit}}
-{{Keyword infobox|ForksCrit}}
-{{Keyword infobox|InevitableCriticalHits}}
+RerollCrit
+ForksCrit
+InevitableCriticalHits
 ### Critical hit check
 When a skill is used or triggered, it performs a critical hit check by rolling a number. This roll ranges from 0 to 99.99, determining a threshold the skill's critical hit chance must exceed to deal a critical hit successfully. 
 
@@ -38,127 +38,27 @@ While hits from the same skill will usually have the same critical hit chance, r
 Effects which prevent critical strikes (e.g. Resolute Technique) take priority over effects that causes you to always deal critical strikes.
 
 ### Critical damage bonus
-{{Keyword infobox|CriticalDamageBonus}}
+CriticalDamageBonus
 Critical hits deal extra damage compared to a non-critical hit, the magnitude of which is determined by a stat called critical damage bonus, equivalent to "critical strike multiplier" or "crit multi" from Path of Exile 1. Critical damage bonus is a unique multiplier independent of all other damage multipliers. The default critical damage bonus for players and minions is +100%, or 200% of base damage. Monsters have 40% less bonus critical damage.
 
 Critical damage bonus is calculated by first adding any sources of +#% to Critical Damage Bonus (e.g. on weapons or from Sniper's Mark) to the base critical damage bonus of +100%, then applying any other modifiers such as increases or reductions or more/less multipliers. Note that the modifier found on weapons and from Soul Core of Ticaba are local modifiers and only apply to that hits with that weapon.
 
-## Related skills
-{{Skill table
-|where = items.class_id IN ("Active Skill Gem", "Meta Skill Gem") AND NOT (skill_gems.gem_tags HOLDS "Buff" AND skill_gems.gem_tags HOLDS "Persistent")
-  AND items.stat_text LIKE "%critical%" AND items.stat_text NOT LIKE "%critical%hit%chance:%"
-}}
-
-### Persistent skills
-{{Skill table
-|where = items.class_id IN ("Active Skill Gem", "Meta Skill Gem") AND (skill_gems.gem_tags HOLDS "Buff" AND skill_gems.gem_tags HOLDS "Persistent")
-  AND items.stat_text LIKE "%critical%" AND items.stat_text NOT LIKE "%critical%hit%chance:%"
-}}
-
-## Related support gems
-{{Skill table
-|where = items.class_id IN ("Support Skill Gem")
-  AND items.stat_text LIKE "%critical%" AND items.stat_text NOT LIKE "%critical%hit%chance:%"
-}}
-
-## Related unique items
 ### Local critical hit chance
 Items that have increases to their local critical hit chance.
-
-{{Drop enabled unique item table
-|tables = item_stats
-|join = item_stats._pageID=items._pageID
-|where = 
-    item_stats.id = "local_critical_strike_chance"
-|level=1
-|class=1
-|crit=1
-}}
 
 ### Global critical hit chance
 Items that have global critical hit chance or other interactions with global critical hit chance.
 
-{{Drop enabled unique item table
-|tables = item_stats
-|join = item_stats._pageID=items._pageID
-|where = 
-    item_stats.id LIKE "%critical_strike_chance_+%%"
-    AND item_stats.id NOT LIKE "%local%"
-|level=1
-|stat_column1_header=Generic
-Crit. Chance
-|stat_column1_format=%s%%
-|stat_column1_stat_format=add
-|stat_column1_stat1_id=critical_strike_chance_+% 
-|stat_column2_header=Attack
-Crit. Chance
-|stat_column2_format=%s%%
-|stat_column2_stat_format=add
-|stat_column2_stat1_id=attack_critical_strike_chance_+%
-|stat_column3_header=Spell
-Crit. Chance
-|stat_column3_format=%s%%
-|stat_column3_stat_format=add
-|stat_column3_stat1_id=spell_critical_strike_chance_+%
-}}
-
 ### Critical damage bonus
 Items that have global critical hit damage bonus or other interactions with global critical damage.
 
-{{Drop enabled unique item table
-|tables = item_stats
-|join = item_stats._pageID=items._pageID
-|where = 
-    item_stats.id LIKE "%critical_strike_multiplier%"
-    AND item_stats.id NOT LIKE "%self_critical_strike_multiplier%"
-|level=1
-|stat_column1_header=+ crit bonus
-|stat_column1_format=+%s%%
-|stat_column1_stat_format=add
-|stat_column1_stat1_id=local_critical_strike_multiplier_+
-|stat_column2_header=% crit bonus
-|stat_column2_format=%s%%
-|stat_column2_stat_format=add
-|stat_column2_stat1_id=base_critical_strike_multiplier_+
-|stat_column3_header=% spell
-crit bonus
-|stat_column3_format=%s%%
-|stat_column3_stat_format=add
-|stat_column3_stat1_id=base_spell_critical_strike_multiplier_+
-}}
-
 ### Other
 Items with miscellaneous interactions with critical hits.
-{{Drop enabled unique item table
-|tables = item_stats
-|join = item_stats._pageID=items._pageID
-|where = 
-    (items.stat_text LIKE "%critical%hit%"
-    AND items.stat_text NOT LIKE "%critical%hit%chance%"
-    AND item_stats.id NOT LIKE "%critical_strike_chance%"
-    AND item_stats.id NOT LIKE "%self_critical_strike_multiplier%" 
-    AND item_stats.id NOT LIKE "%critical_strike_multiplier%"
-    AND item_stats.id NOT LIKE "%base%critical_strike_multiplier%")
-  OR items.name = "Cadiro's Gambit"
-|level=1
-|stat=1
-|large=1
-|no_html=1
-|limit=5000
-}}
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Removed almost all sources of increased Critical Hit chance from the Passive Skill Tree, as part of the suite of changes intended to bring crit scaling into line with other damage scaling options and prevent 100% crit chance from being easily reachable. The existing passive nodes have generally been replaced with conditional damage from Critically Hitting or Critical Damage Bonus.
-}}
-{{Version history table row|0.1.0e|
-* Critical Strikes from Monsters now deal 40% less bonus Damage.
-* (Hotfix 1) Fixed unintentionally lowering the base minion critical damage bonus from +50% to +30% in patch 0.1.0e. We have buffed base minion critical damage bonus to be +100% (higher than pre 0.1.0e values) to match the base player critical damage bonus. This will display incorrectly in the character panel until a later patch.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki=Critical strike}}
+- 1.0.0: Removed almost all sources of increased Critical Hit chance from the Passive Skill Tree, as part of the suite of changes intended to bring crit scaling into line with other damage scaling options and prevent 100% crit chance from being easily reachable. The existing passive nodes have generally been replaced with conditional damage from Critically Hitting or Critical Damage Bonus.
+
+- 0.1.0e: Critical Strikes from Monsters now deal 40% less bonus Damage.; (Hotfix 1) Fixed unintentionally lowering the base minion critical damage bonus from +50% to +30% in patch 0.1.0e. We have buffed base minion critical damage bonus to be +100% (higher than pre 0.1.0e values) to match the base player critical damage bonus. This will display incorrectly in the character panel until a later patch.
+
+- 0.1.0: Introduced to the game.

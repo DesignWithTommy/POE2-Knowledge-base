@@ -27,24 +27,8 @@ Iron Reflexes is located on the bottom side of the passive skill tree.
 ## Related unique items
 These unique items have the Iron Reflexes modifier, which grants the effect of this keystone. This effect does not double up by also having the keystone allocated.
 
-{{Drop enabled unique item table
-|tables=item_stats
-|join=items._pageID=item_stats._pageID
-|where=items.stat_text LIKE "%Iron Reflexes%" OR items.stat_text LIKE "%Random%Keystone%"
-|large=1
-|base_item=1
-|level=1
-|stat=1
-}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0f|
-* Fixed a bug where players were gaining 1% of their Evasion Rating as Armour at all times. This also fixes a bug where the Iron Reflexes Keystone Passive Skill and General's Bindings Notable Passive Skill were not providing the correct amount of Armour.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.2.0f: Fixed a bug where players were gaining 1% of their Evasion Rating as Armour at all times. This also fixes a bug where the Iron Reflexes Keystone Passive Skill and General's Bindings Notable Passive Skill were not providing the correct amount of Armour.
+
+- 0.1.0: Introduced to the game.

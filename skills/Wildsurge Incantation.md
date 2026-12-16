@@ -8,15 +8,9 @@ Stats: Storm and Plant Spells: / • deal 50% more damage / • cost 50% less / 
 
 Wildsurge Incantation is a keystone passive skill that grants Storm and Plant skills more damage and less skill cost, but greatly lessens their duration.
 
-## Mechanics
 ## Location
 Wildsurge Incantation is located on the middle layer of the passive tree between the Druid and Witch section.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.4.0: Introduced to the game.

@@ -8,16 +8,8 @@ Stats: Essences near Breaches or in areas with Hives have 20% chance to gain an 
 
 Essence Transference is a Notable Breach Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Renamed from Sustained Siege.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Breach}}
-{{Navbox Endgame}}
+- 0.5.0: Renamed from Sustained Siege.
+
+- 0.1.0: Introduced to the game.

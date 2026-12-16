@@ -11,8 +11,5 @@ Path of the Renegade is a notable passive skill.
 It is located in the Mercenary/Duelist area of the passive skill tree, connected between the Redblade Discipline, Brinerot Ferocity, and Mutewind Agility notables. This passive is hidden until all three notables and passive clusters have been allocated directly. If any of these passives are allocated but disconnected from the rest of the passive skill tree, such as through instilling or Essence of Delirium,  it will not reveal the Path of the Renegade notable.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.5.0: Introduced to the game.

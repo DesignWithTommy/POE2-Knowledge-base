@@ -10,21 +10,9 @@ There are currently no items with this category.
 
 __TOC__
 
-## List of misc map items
-{{Query base item
-|where = items.class_id="MiscMapItem"
-|orderBy = items.class_id ASC
-|large=1
-}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.
 
 ## See also
 * Reliquary key
-
-{{Navbox Items}}

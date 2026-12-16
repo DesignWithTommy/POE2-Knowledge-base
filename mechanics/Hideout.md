@@ -13,13 +13,12 @@ __TOC__
 ## Mechanics
 Monsters cannot appear in claimed hideouts. Unlike in towns, it is possible to use your skills. It is possible to visit other player's hideouts to play in a party or to trade.
 
-Shoreline Hideout can be unlocked by completing the quest {{ql|Hostile Takeover}} in Act 4.
+Shoreline Hideout can be unlocked by completing the quest Hostile Takeover in Act 4.
 
 Map hideouts can be unlocked by completing the corresponding map on the Atlas. Microtransaction hideouts can be accessed earlier, but require a purchase from the microtransaction store. Once any hideout is unlocked, it can be accessed by any of your characters in that league after first reaching Clearfell Encampment in Act 1.
 
-{{code|/hideout}} can be entered as a chat message to automatically teleport to your hideout while in any town area.
+/hideout can be entered as a chat message to automatically teleport to your hideout while in any town area.
 
-## List of hideouts
 ### Story hideouts
 These Hideout Areas are unlocked by completing an objective in the Path of Exile 2 campaign:
 * Shoreline Hideout
@@ -74,34 +73,17 @@ These Hideout Areas are exclusive to Early Access Supporter Packs, which will be
 * Beacon of Salvation Hideout - Tier 7 Liberator Wraeclast Supporter
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.1|
-* (Hotfix 9) Players that travel to hideouts to purchase asynchronous trade items can no longer initiate trades directly with other players.
-}}
-{{Version history table row|0.3.0|
-* The Hooded One can no longer be placed in your Hideout. You are still able to identify items from him in towns. Doryani will continue to serve as the source of identifying items in your Hideout once you've completed the campaign.
-}}
-{{Version history table row|0.2.0|
-* The vendors in The Ziggurat Refuge and those in your Hideout now correctly have level 65 items available, rather than one having level 60 items and the other level 70.
-}}
-{{Version history table row|0.1.0e|
-* Alva now has an option to gamble for items when placed in your Hideout.
-* Fixed a bug where the influence range of Lost Towers could fail to display when interacting with the map device in your Hideout.
-}}
-{{Version history table row|0.1.0e|
-* Added a button to travel to your Guild Hideout when interacting with the Waypoint.
-* Fixed a bug where destroying items in hideouts wasn't possible.
-* Fixed a bug where some players would disconnect when trying to enter maps in the Ziggurat Refuge, or guild hideouts while in a party.
-* (Hotfix 4) Fixed a bug where characters who hadn't completed the campaign could enter endgame areas through other players hideouts.
-}}
-{{Version history table row|0.1.0d|
-* Fixed a bug where NPCs were missing their name labels in Hideouts when using a controller.
-* Fixed a bug where you could sometimes be unable to enter your hideout on PlayStation 5.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox World}}
-{{sister|poewiki}}
+- 0.5.1: (Hotfix 9) Players that travel to hideouts to purchase asynchronous trade items can no longer initiate trades directly with other players.
+
+- 0.3.0: The Hooded One can no longer be placed in your Hideout. You are still able to identify items from him in towns. Doryani will continue to serve as the source of identifying items in your Hideout once you've completed the campaign.
+
+- 0.2.0: The vendors in The Ziggurat Refuge and those in your Hideout now correctly have level 65 items available, rather than one having level 60 items and the other level 70.
+
+- 0.1.0e: Alva now has an option to gamble for items when placed in your Hideout.; Fixed a bug where the influence range of Lost Towers could fail to display when interacting with the map device in your Hideout.
+
+- 0.1.0e: Added a button to travel to your Guild Hideout when interacting with the Waypoint.; Fixed a bug where destroying items in hideouts wasn't possible.; Fixed a bug where some players would disconnect when trying to enter maps in the Ziggurat Refuge, or guild hideouts while in a party.; (Hotfix 4) Fixed a bug where characters who hadn't completed the campaign could enter endgame areas through other players hideouts.
+
+- 0.1.0d: Fixed a bug where NPCs were missing their name labels in Hideouts when using a controller.; Fixed a bug where you could sometimes be unable to enter your hideout on PlayStation 5.
+
+- 0.1.0: Introduced to the game.

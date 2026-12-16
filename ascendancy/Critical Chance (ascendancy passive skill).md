@@ -7,11 +7,7 @@ categories: Ascendancy minor passive skills
 Critical Chance is a minor Ascendancy passive skill for the Invoker, Blood Mage, and Infernalist that grants 12% increased Critical Hit Chance.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Added a new Between the Cracks Ascendancy Passive Skill that causes Critical Hits to ignore Monster Armour. Requires Sanguimancy.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Added a new Between the Cracks Ascendancy Passive Skill that causes Critical Hits to ignore Monster Armour. Requires Sanguimancy.
+
+- 0.1.0: Introduced to the game.

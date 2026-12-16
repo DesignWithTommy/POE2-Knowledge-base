@@ -18,8 +18,5 @@ If an explicit value requires to do a calculation, for example Rathpith Globe's 
 The character will not visually have a focus equipped on their 3D model while also wielding a staff.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

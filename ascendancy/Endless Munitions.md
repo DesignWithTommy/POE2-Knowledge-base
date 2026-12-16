@@ -9,8 +9,5 @@ Stats: Skills fire an additional Projectile
 Endless Munitions is a notable Ascendancy passive skill for the Deadeye that adds an additional projectile to skills.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

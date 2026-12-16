@@ -9,8 +9,5 @@ Stats: +16 to Evasion Rating
 Evasion is a small passive skill that grants increased evasion rating.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

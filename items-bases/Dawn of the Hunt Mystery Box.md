@@ -4,20 +4,12 @@ last_edit: 2025-09-16T14:42:07Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Base items, Consumable items
 
-{{Item
-|rarity_id                               = normal
-|name                                    = Dawn of the Hunt Mystery Box
-|class_id                                = Microtransaction
-|size_x                                  = 2
-|size_y                                  = 2
-|tags                                    = not_for_sale, default
-|metadata_id                             = Metadata/Items/MicrotransactionCurrency/MysteryBoxDawnoftheHunt
-|stack_size                              = 1
-|description                             = Contains an unknown item.
-|cosmetic_theme                          = Consumable
-|cosmetic_type                           = Consumable
-|release_version                         = 0.2.0
-}}
+- name: Dawn of the Hunt Mystery Box
+- stack_size: 1
+- description: Contains an unknown item.
+- cosmetic_theme: Consumable
+- cosmetic_type: Consumable
+- release_version: 0.2.0
 
 Dawn of the Hunt Mystery Box is a mystery box.
 
@@ -95,13 +87,5 @@ Dawn of the Hunt Mystery Box is a mystery box.
 ** Time Djinn's Map Device
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-## References
-{{reflist}}
-
-{{sister|poewiki}}
+- 0.2.0: Introduced to the game.

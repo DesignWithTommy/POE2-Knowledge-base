@@ -4,7 +4,7 @@ last_edit: 2026-10-15T23:27:43Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Articles with missing files, Combat mechanics, Gem tags, Pages with broken item links, Pages with broken skill links
 
-{{Keyword infobox|Projectile}}
+Projectile
 Projectiles are entities created by attack and spells that move along a trajectory and can hit other entities. They typically travel in a straight line from point A to point B.
 
 ## General Mechanics
@@ -40,7 +40,7 @@ Examples
 *Tornado Shot
 
 #### Speed and duration
-Different projectiles have a base speed, which can vary depending on the skill and can be increased by other sources, such as modifiers, passive skills and support gems. Such as {{Il|Projectile Acceleration I}} or {{Il|Projectile Deceleration I}}
+Different projectiles have a base speed, which can vary depending on the skill and can be increased by other sources, such as modifiers, passive skills and support gems. Such as Projectile Acceleration I or Projectile Deceleration I
 
 Contrary to popular belief, Projectile Speed DOES NOT increase range in PoE 2 (like it does in PoE 1).
 
@@ -95,9 +95,6 @@ The following are miscellaneous projectile behaviours:
 #### Behavior priority and Interactions
 Whenever a projectile collides, it will attempt each of its remaining behaviors
 *Projectile behaviors occur in the following order, if applicable:
-# Split
-# Pierce
-# Fork
 # Chain
 
 For example:
@@ -111,94 +108,23 @@ Different behaviors cannot occur simultaneously; the priority order determines h
 
 ## Related Attacks
 The following skills have the Projectile gem tag:
-{{Skill table
-|where = items.class_id IN ("Active Skill Gem", "Meta Skill Gem") AND (skill_gems.gem_tags HOLDS "Attack") AND NOT (skill_gems.gem_tags HOLDS "Buff" AND skill_gems.gem_tags HOLDS "Persistent")
-  AND (skill_gems.gem_tags HOLDS "Projectile")
-}}
 
 ## Related Spells
 The following skills have the Projectile gem tag:
-{{Skill table
-|where = items.class_id IN ("Active Skill Gem", "Meta Skill Gem") AND (skill_gems.gem_tags HOLDS "Spell") AND NOT (skill_gems.gem_tags HOLDS "Buff" AND skill_gems.gem_tags HOLDS "Persistent")
-  AND (skill_gems.gem_tags HOLDS "Projectile")
-}}
-
-### Persistent skills
-{{Skill table
-|where = items.class_id IN ("Active Skill Gem", "Meta Skill Gem") AND (skill_gems.gem_tags HOLDS "Buff" AND skill_gems.gem_tags HOLDS "Persistent")
-  AND (skill_gems.gem_tags HOLDS "Projectile")
-}}
-
-## Support gems
-{{Skill table
-|where = items.class_id IN ("Support Skill Gem")
-  AND (skill_gems.gem_tags HOLDS "Projectile")
-}}
-
-## Related unique items
-{{Drop enabled unique item table
-|where= items.stat_text LIKE "%projectile%"
-|large=1
-|base_item=1
-|class=1
-|level=1
-|stat=1
-}}
 
 ## Related passive skills
 The following passive skills are related to projectiles:
 
-### Projectile damage
-{{Query base passive skills
-|where=passive_skill_stats.id LIKE "%projectile_damage_+%"
-}}
-
-### Projectile speed
-{{Query base passive skills
-|where=passive_skill_stats.id LIKE "%projectile_speed_+%"
-}}
-
-### Miscellany
-{{Query base passive skills
-|where=passive_skill_stats.id LIKE "%projectile%"
-  AND passive_skill_stats.id NOT LIKE "%projectile_damage_+%"
-  AND passive_skill_stats.id NOT LIKE "%projectile_speed_+%"
-}}
-
 ### Ascendancy passive skills
 The following Ascendancy passive skills are related to projectiles:
-{{Query ascendancy passive skills
-|where=passive_skills.stat_text LIKE "%projectile%"
-}}
 
 ### Timeless Jewel keystone passive skills
 The following Timeless Jewel keystones are related to projectiles:
-{{Passive skill table
-|q_where = passive_skills.id LIKE "%keystone%" AND
- (passive_skills.id LIKE "%kalguur%" 
-  OR passive_skills.id LIKE "%abyss%") AND
-  passive_skills.is_atlas_passive = false AND
-passive_skills.stat_text LIKE "%projectile%"
-|stat_text=1
-|large=1
-}}
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Fixed a bug where the stat giving a chance for projectiles to be able to chain from terrain did not correctly count how many chains had been used, allowing projectiles in some cases to chain forever from terrain.
-}}
-{{Version history table row|0.3.0|
-* Player Projectile Skills now fire a minimum of 1 projectile, even if they should fire 0.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-## References
-{{reflist|refs=
-}}
+- 0.5.0: Fixed a bug where the stat giving a chance for projectiles to be able to chain from terrain did not correctly count how many chains had been used, allowing projectiles in some cases to chain forever from terrain.
 
-{{Navbox Skills}}
-{{sister|poewiki}}
+- 0.3.0: Player Projectile Skills now fire a minimum of 1 projectile, even if they should fire 0.
+
+- 0.1.0: Introduced to the game.

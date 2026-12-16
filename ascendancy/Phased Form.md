@@ -13,11 +13,8 @@ The delayed damage is applied as a self-Hit and can be mitigated again by armour
 
 Only damage from hits gets dealt again, meaning this passive grants non-conditional less damage taken from damage over time.
 
-{{sl|Temporal Rift}} removes all instances of delayed damage when cast.
+Temporal Rift removes all instances of delayed damage when cast.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.5.0: Introduced to the game.

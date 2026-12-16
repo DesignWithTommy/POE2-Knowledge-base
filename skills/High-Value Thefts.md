@@ -8,12 +8,6 @@ Stats: Strongboxes in your Maps have 60% increased chance to be Rare / Strongbox
 
 High-Value Thefts is a Notable Atlas passive skill. 
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.2.0: Introduced to the game.

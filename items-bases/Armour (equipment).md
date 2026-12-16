@@ -4,7 +4,7 @@ last_edit: 2025-04-15T21:25:32Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Armours
 
-{{for|the defence stat|Armour}}
+Armour
 
 Armour are a category of equipment equipped to slots associated with different body parts to provide both defensive and offensive benefits.
 
@@ -16,56 +16,46 @@ Armour base types follow a specific naming pattern based on their attribute alig
 
 Additionally, all primary attribute shields face left in their 2D artwork, while all hybrid attribute shields face right.
 
-{| class="wikitable sortable"
-|+ Armour attribute alignment
-|-
-! Base type name !! Strength !! Dexterity !! Intelligence
-|-
+| + Armour attribute alignment
+
+| Base type name !! Strength !! Dexterity !! Intelligence
+
 | Greathelm
-Plate{{*}}Cuirass
+PlateCuirass
 Mitts
 Greaves
 Tower Shield || 100% || 0% || 0% 
-|-
-| Hood{{*}}Cap
-Vest{{*}}Coat
+
+| HoodCap
+VestCoat
 Bracers
 Boots
 Buckler || 0% || 100% || 0% 
-|-
-| Tiara{{*}}Circlet
-Robe{{*}}Raiment
+
+| TiaraCirclet
+RobeRaiment
 Gloves
 Sandals
 Focus || 0% || 0% || 100% 
-|-
+
 | Helm
-Armour{{*}}Mail
+ArmourMail
 Gauntlets
 Sabatons
 Targe || 50% || 50% || 0% 
-|-
+
 | Crown
-Vestments{{*}}Mantle
+VestmentsMantle
 Cuffs
 Leggings
 Crest Shield || 50% || 0% || 50% 
-|-
+
 | Mask
-Garb{{*}}Jacket
+GarbJacket
 Wraps
 Shoes
 N/A || 0% || 50% || 50% 
-|}
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Armours}}
-{{Navbox Items}}
-
-{{Sister|poewiki}}
+- 0.1.0: Introduced to the game.

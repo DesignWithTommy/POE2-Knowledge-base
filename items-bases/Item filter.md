@@ -26,19 +26,11 @@ By default, no items are hidden.
 [https://www.poewiki.net/wiki/Guide:Item_filter_guide PoE 1 wiki - Item filter guide]
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Added support for the 'import' keyword in item filters.
-* Added support for multiple custom sounds in item filters.
-}}
-{{Version history table row|0.2.0h|
-* Added "UnidentifiedItemTier" as a filter option for Item Filters.
-}}
-{{Version history table row|0.1.1|
-* Item filters can now be used on consoles by subscribing to a filter on the Path of Exile website.
-* A link to set up an item filter is now provided in the filter section of the settings menu, under the Game tab.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.3.0: Added support for the 'import' keyword in item filters.; Added support for multiple custom sounds in item filters.
+
+- 0.2.0h: Added "UnidentifiedItemTier" as a filter option for Item Filters.
+
+- 0.1.1: Item filters can now be used on consoles by subscribing to a filter on the Path of Exile website.; A link to set up an item filter is now provided in the filter section of the settings menu, under the Game tab.
+
+- 0.1.0: Introduced to the game.

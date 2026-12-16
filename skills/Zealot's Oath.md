@@ -19,10 +19,5 @@ The excess amount applied to energy shield is equal to the amount of life that w
 Zealot's Oath is located on the top left of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.1.0: Introduced to the game.

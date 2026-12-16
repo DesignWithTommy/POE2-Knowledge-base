@@ -8,13 +8,6 @@ Stats: Abyss Pits have 25% chance to spawn all Monsters as at least Magic / Abys
 
 Dark Bloodlines is a Notable Abyss Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Abyss}}
-{{Navbox Endgame}}
+- 0.4.0: Introduced to the game.

@@ -9,11 +9,7 @@ Stats: (not in wiki data)
 The Catha's Guidance is a notable Ascendancy passive skill for the Spirit Walker that grants added attack damage to Companions based on the damage of the equipped main hand weapon.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* The Spirit Walker had mixed up two aspects of the Goddess, but the Spirit set her straight. Updated the names on two Spirit Walker Ascendancy Passive Skills to The Catha's Guidance and The Mórrigan's Balance, to reflect this new wisdom.
-}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: The Spirit Walker had mixed up two aspects of the Goddess, but the Spirit set her straight. Updated the names on two Spirit Walker Ascendancy Passive Skills to The Catha's Guidance and The Mórrigan's Balance, to reflect this new wisdom.
+
+- 0.5.0: Introduced to the game.

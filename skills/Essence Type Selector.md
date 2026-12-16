@@ -6,14 +6,8 @@ categories: Atlas notable passive skills
 
 Stats: (not in wiki data)
 
-Essence Type Selector is a Notable Atlas passive skill. Once allocated, the player can select one of the following options: {{psl|Vital Resonance}}, {{psl|Energetic Resonance}}, or {{psl|Kinetic Resonance}}.
+Essence Type Selector is a Notable Atlas passive skill. Once allocated, the player can select one of the following options: Vital Resonance, Energetic Resonance, or Kinetic Resonance.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.2.0: Introduced to the game.

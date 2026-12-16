@@ -4,7 +4,7 @@ last_edit: 2026-11-29T19:31:25Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Upcoming content
 
-{{New content|1.0.0}}
+1.0.0
 
 Bannerlord is a notable Ascendancy passive skill for the Knight that that causes banner skills to gain additional effects themed around various Wraeclast cultures. 
 
@@ -18,8 +18,5 @@ Bannerlord is a notable Ascendancy passive skill for the Knight that that causes
 Modifiers to cooldown recovery rate also apply to the frequency of the effects that occur at intervals by Standard banners.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: Introduced to the game.

@@ -8,13 +8,6 @@ Stats: (not in wiki data)
 
 Splinter Stack Size is a Delirium Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Delirium}}
-{{Navbox Endgame}}
+- 0.3.0: Introduced to the game.

@@ -15,12 +15,5 @@ The ring is considered to be worn around the neck and is therefore neither in th
 * Kalandra's Touch: Has no effect as it has no corresponding opposite slot.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-## References
-{{reflist|refs=
-}}
+- 0.2.0: Introduced to the game.

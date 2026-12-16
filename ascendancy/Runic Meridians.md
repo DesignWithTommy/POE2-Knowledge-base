@@ -11,11 +11,7 @@ Runic Meridians is a notable Ascendancy passive skill for the Martial Artist tha
 Non-rune augments and Socket-bound runes also cannot be placed in these sockets. Any Aldur's Legacy runes placed within these sockets prior to them becoming socket-bound in version 1.0.0 can be reclaimed by using the chat command /reclaimsocketboundtattooedrunes.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-*Aldur's Legacy Runes are now Socket-Bound. Because of this change, Legacy Runes can no longer be socketed in the Martial Artist Runic Meridian Tattoos. Martial Artists can enter the /reclaimsocketboundtattooedrunes chat command to reclaim Legacy Runes that have been Tattooed.
-}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: Aldur's Legacy Runes are now Socket-Bound. Because of this change, Legacy Runes can no longer be socketed in the Martial Artist Runic Meridian Tattoos. Martial Artists can enter the /reclaimsocketboundtattooedrunes chat command to reclaim Legacy Runes that have been Tattooed.
+
+- 0.5.0: Introduced to the game.

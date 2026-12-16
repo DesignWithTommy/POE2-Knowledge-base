@@ -11,11 +11,7 @@ Archon of Chayula is a notable Ascendancy passive skill for the Acolyte of Chayu
 This passive does not appear on the skill tree until you interact with The Dreamer as an Acolyte of Chayula.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.1|
-* The Acolyte of Chayula's Archon of Chayula skill no longer disables you from dealing elemental damage while active.
-}}
-{{Version history table row|0.5.0|
-* Introduced to the game.{{Undocumented}}
-}}
-{{Version history table end}}
+
+- 0.5.1: The Acolyte of Chayula's Archon of Chayula skill no longer disables you from dealing elemental damage while active.
+
+- 0.5.0: Introduced to the game.

@@ -3,14 +3,12 @@ source: https://www.poe2wiki.net/wiki/Ancient_Vows
 last_edit: 2026-12-14T21:21:35Z
 categories: Act 2 quests, Quests
 
-{{Quest
-|name = Ancient Vows
-|required = no
-|start = Find a Third Pact Relic or the Medallion
-|objective = Find both Relics
-|completion = Insert both Relics
-|act = 2
-}}
+- name: Ancient Vows
+- required: no
+- start: Find a Third Pact Relic or the Medallion
+- objective: Find both Relics
+- completion: Insert both Relics
+- act: 2
 
 Ancient Vows is a quest in the act 2 areas Keth, The Bone Pits and Valley of the Titans. 
 ## Rewards
@@ -96,13 +94,7 @@ Insert the Sun Clan Relic.
 Quest Complete - You have inserted the Sun Clan and Kabala Clan Relics and can now choose to side with one of the Clans and receive a permanent reward.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Reward changed from "30% Increased Charm charges gained" or "15% Increased Mana Recovery from Flasks" to "30% increased Charm Charges gained" or "30% increased Charm Effect Duration". Both rewards now also grant +1 Charm Slot.{{Undocumented}}
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Quests}}
+- 0.3.0: Reward changed from "30% Increased Charm charges gained" or "15% Increased Mana Recovery from Flasks" to "30% increased Charm Charges gained" or "30% increased Charm Effect Duration". Both rewards now also grant +1 Charm Slot.
+
+- 0.1.0: Introduced to the game.

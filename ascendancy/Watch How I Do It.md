@@ -9,8 +9,5 @@ Stats: Allies in your Presence gain added Attack Damage equal / to 25% of your m
 Watch How I Do It is a notable Ascendancy passive skill for the Tactician that grants added attack damage to allies in your presence based on the equipped weapon in your main hand.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Introduced to the game.

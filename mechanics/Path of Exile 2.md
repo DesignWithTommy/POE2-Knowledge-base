@@ -21,7 +21,6 @@ The game's 1.0 full release launched on December 11, 2026. Early Access/Public B
 *Templar
 *Druid
 
-## Videos
 ## Trivia
 * Path of Exile 2 was originally called "Project Chimera". This is referenced by a chimera boss in POE2 which was the first boss originally designed, and the last boss finished prior to the Early Access announcement livestream.
 * The game was originally announced on November 15, 2019, during ExileCon 2019 as a major "Version 4.0" update to the first game with a new campaign and major overhauls to core game mechanics and graphics. In ExileCon 2023, it was announced Path of Exile 2 will now be its own separate game that will be supported alongside the prequel.
@@ -58,10 +57,3 @@ Some mechanics were changed between the ExileCon 2023 build and Early Access:
 
 ## See also
 * Version history
-
-## References
-{{reflist|refs=
-
-}}
-
-{{Sister|poewiki}}

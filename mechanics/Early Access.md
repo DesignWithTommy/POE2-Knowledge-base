@@ -45,6 +45,3 @@ The Early Access launch was originally scheduled for November 15, 2024, but was 
 
 ## See also
 * Version history#Early access
-
-## References
-{{reflist}}

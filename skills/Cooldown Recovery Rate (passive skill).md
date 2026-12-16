@@ -7,8 +7,5 @@ categories: Small passive skills
 Cooldown Recovery Rate is a small passive skill that grants 5% increased Cooldown Recovery Rate.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

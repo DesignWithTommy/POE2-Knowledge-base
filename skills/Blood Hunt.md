@@ -4,200 +4,138 @@ last_edit: 2026-12-09T13:43:15Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: AoE skill gems, Attack skill gems, Base items, Dexterity skill gems, Item tables without results, Melee skill gems, Pages with broken item links, Payoff skill gems, Physical skill gems, Strike skill gems
 
-{{Item
-|rarity_id                               = normal
-|name                                    = Blood Hunt
-|class_id                                = Active Skill Gem
-|size_x                                  = 1
-|size_y                                  = 1
-|tags                                    = gem, default
-|metadata_id                             = Metadata/Items/Gems/SkillGemBloodHunt
-|help_text                               = Skills can be managed in the Skills Panel.
-|dexterity_percent                       = 100
-|gem_tags                                = Attack, AoE, Melee, Strike, Physical, Payoff
-|gem_tier                                = 7
-|skill_id                                = BloodHuntPlayer
-|gem_description                         = Lunge at a target and skewers them. Hitting an enemy that has suffered Blood Loss will cause a blood explosion and also Consume Bleeding. This skill cannot be Ancestrally Boosted.
-|active_skill_name                       = Blood Hunt
-|item_class_id_restriction               = Spear
-|equipment_requirement                   = Spear
-|cast_time                               = 1.0
-|static_cost_types                       = Mana
-|quality_type1_weight                    = 1
-|quality_type1_stat_text                 = +(0.02-0.4) metres to explosion radius
-|quality_type1_breakpoints               = 5.0
-|quality_type1_stat1_id                  = active_skill_base_area_of_effect_radius
-|quality_type1_stat1_value               = 200
-|static_attack_speed_multiplier          = 100
-|static_stat1_id                         = base_melee_dash_range
-|static_stat1_value                      = 50
-|static_stat2_id                         = blood_hunt_X_blood_loss_consumed_to_explode
-|static_stat2_value                      = 1
-|static_stat3_id                         = cannot_cause_bleeding
-|static_stat3_value                      = 1
-|static_stat4_id                         = is_area_damage
-|static_stat4_value                      = 1
-|static_stat5_id                         = melee_conditional_step_distance
-|static_stat5_value                      = 15
-|static_stat6_id                         = melee_defer_damage_prediction
-|static_stat6_value                      = 1
-|static_stat7_id                         = precise_cursor_targeting_uses_contact_point_height_offset
-|static_stat7_value                      = 1
-|static_stat8_id                         = skill_track_enemy_blood_loss
-|static_stat8_value                      = 1
-|static_stat9_id                         = total_attack_time_+_ms
-|static_stat9_value                      = 150
-|stat_text                               = {{c|gem|Dash}}
+- name: Blood Hunt
+- dexterity_percent: 100
+- gem_tags: Attack, AoE, Melee, Strike, Physical, Payoff
+- gem_tier: 7
+- gem_description: Lunge at a target and skewers them. Hitting an enemy that has suffered Blood Loss will cause a blood explosion and also Consume Bleeding. This skill cannot be Ancestrally Boosted.
+- active_skill_name: Blood Hunt
+- item_class_id_restriction: Spear
+- equipment_requirement: Spear
+- cast_time: 1.0
+- static_cost_types: Mana
+- quality_type1_stat_text: +(0.02-0.4) metres to explosion radius
+- quality_type1_breakpoints: 5.0
+- static_attack_speed_multiplier: 100
+- stat_text: Dash
 +0.15 seconds to Total Attack Time
 
-{{c|gem|Explosion}}
-{{c|gemproperty|Attack Damage:}} {{c|value|(100—487)%}}
+Explosion
+Attack Damage: (100—487)%
 Explosion radius is 1.3 metres
 Enemies lose Life equal to 25% of Consumed Blood Loss
 10% more area of effect per (1—381) Blood Loss Consumed, up to 500%
-|level1                                  = True
-|level1_level_requirement                = 0
-|level1_dexterity_requirement            = 0
-|level1_cost_amounts                     = 5
-|level1_damage_multiplier                = 50
-|level2                                  = True
-|level2_level_requirement                = 3
-|level2_dexterity_requirement            = 9
-|level2_cost_amounts                     = 6
-|level2_damage_multiplier                = 55
-|level3                                  = True
-|level3_level_requirement                = 6
-|level3_dexterity_requirement            = 14
-|level3_cost_amounts                     = 7
-|level3_damage_multiplier                = 61
-|level4                                  = True
-|level4_level_requirement                = 10
-|level4_dexterity_requirement            = 21
-|level4_cost_amounts                     = 8
-|level4_damage_multiplier                = 66
-|level5                                  = True
-|level5_level_requirement                = 14
-|level5_dexterity_requirement            = 28
-|level5_cost_amounts                     = 9
-|level5_damage_multiplier                = 72
-|level6                                  = True
-|level6_level_requirement                = 18
-|level6_dexterity_requirement            = 35
-|level6_cost_amounts                     = 10
-|level6_damage_multiplier                = 79
-|level7                                  = True
-|level7_level_requirement                = 22
-|level7_dexterity_requirement            = 41
-|level7_cost_amounts                     = 11
-|level7_damage_multiplier                = 85
-|level8                                  = True
-|level8_level_requirement                = 26
-|level8_dexterity_requirement            = 48
-|level8_cost_amounts                     = 12
-|level8_damage_multiplier                = 92
-|level9                                  = True
-|level9_level_requirement                = 31
-|level9_dexterity_requirement            = 57
-|level9_cost_amounts                     = 14
-|level9_damage_multiplier                = 98
-|level10                                 = True
-|level10_level_requirement               = 36
-|level10_dexterity_requirement           = 65
-|level10_cost_amounts                    = 15
-|level10_damage_multiplier               = 105
-|level11                                 = True
-|level11_level_requirement               = 41
-|level11_dexterity_requirement           = 74
-|level11_cost_amounts                    = 17
-|level11_damage_multiplier               = 113
-|level12                                 = True
-|level12_level_requirement               = 46
-|level12_dexterity_requirement           = 82
-|level12_cost_amounts                    = 18
-|level12_damage_multiplier               = 122
-|level13                                 = True
-|level13_level_requirement               = 52
-|level13_dexterity_requirement           = 92
-|level13_cost_amounts                    = 20
-|level13_damage_multiplier               = 132
-|level14                                 = True
-|level14_level_requirement               = 58
-|level14_dexterity_requirement           = 103
-|level14_cost_amounts                    = 22
-|level14_damage_multiplier               = 143
-|level15                                 = True
-|level15_level_requirement               = 64
-|level15_dexterity_requirement           = 113
-|level15_cost_amounts                    = 24
-|level15_damage_multiplier               = 155
-|level16                                 = True
-|level16_level_requirement               = 66
-|level16_dexterity_requirement           = 116
-|level16_cost_amounts                    = 26
-|level16_damage_multiplier               = 169
-|level17                                 = True
-|level17_level_requirement               = 72
-|level17_dexterity_requirement           = 126
-|level17_cost_amounts                    = 28
-|level17_damage_multiplier               = 184
-|level18                                 = True
-|level18_level_requirement               = 78
-|level18_dexterity_requirement           = 137
-|level18_cost_amounts                    = 31
-|level18_damage_multiplier               = 202
-|level19                                 = True
-|level19_level_requirement               = 84
-|level19_dexterity_requirement           = 147
-|level19_cost_amounts                    = 33
-|level19_damage_multiplier               = 221
-|level20                                 = True
-|level20_level_requirement               = 90
-|level20_dexterity_requirement           = 157
-|level20_cost_amounts                    = 36
-|level20_damage_multiplier               = 243
-|release_version                         = 0.2.0
-}}
+- level1: True
+- level1_level_requirement: 0
+- level1_dexterity_requirement: 0
+- level1_cost_amounts: 5
+- level1_damage_multiplier: 50
+- level2: True
+- level2_level_requirement: 3
+- level2_dexterity_requirement: 9
+- level2_cost_amounts: 6
+- level2_damage_multiplier: 55
+- level3: True
+- level3_level_requirement: 6
+- level3_dexterity_requirement: 14
+- level3_cost_amounts: 7
+- level3_damage_multiplier: 61
+- level4: True
+- level4_level_requirement: 10
+- level4_dexterity_requirement: 21
+- level4_cost_amounts: 8
+- level4_damage_multiplier: 66
+- level5: True
+- level5_level_requirement: 14
+- level5_dexterity_requirement: 28
+- level5_cost_amounts: 9
+- level5_damage_multiplier: 72
+- level6: True
+- level6_level_requirement: 18
+- level6_dexterity_requirement: 35
+- level6_cost_amounts: 10
+- level6_damage_multiplier: 79
+- level7: True
+- level7_level_requirement: 22
+- level7_dexterity_requirement: 41
+- level7_cost_amounts: 11
+- level7_damage_multiplier: 85
+- level8: True
+- level8_level_requirement: 26
+- level8_dexterity_requirement: 48
+- level8_cost_amounts: 12
+- level8_damage_multiplier: 92
+- level9: True
+- level9_level_requirement: 31
+- level9_dexterity_requirement: 57
+- level9_cost_amounts: 14
+- level9_damage_multiplier: 98
+- level10: True
+- level10_level_requirement: 36
+- level10_dexterity_requirement: 65
+- level10_cost_amounts: 15
+- level10_damage_multiplier: 105
+- level11: True
+- level11_level_requirement: 41
+- level11_dexterity_requirement: 74
+- level11_cost_amounts: 17
+- level11_damage_multiplier: 113
+- level12: True
+- level12_level_requirement: 46
+- level12_dexterity_requirement: 82
+- level12_cost_amounts: 18
+- level12_damage_multiplier: 122
+- level13: True
+- level13_level_requirement: 52
+- level13_dexterity_requirement: 92
+- level13_cost_amounts: 20
+- level13_damage_multiplier: 132
+- level14: True
+- level14_level_requirement: 58
+- level14_dexterity_requirement: 103
+- level14_cost_amounts: 22
+- level14_damage_multiplier: 143
+- level15: True
+- level15_level_requirement: 64
+- level15_dexterity_requirement: 113
+- level15_cost_amounts: 24
+- level15_damage_multiplier: 155
+- level16: True
+- level16_level_requirement: 66
+- level16_dexterity_requirement: 116
+- level16_cost_amounts: 26
+- level16_damage_multiplier: 169
+- level17: True
+- level17_level_requirement: 72
+- level17_dexterity_requirement: 126
+- level17_cost_amounts: 28
+- level17_damage_multiplier: 184
+- level18: True
+- level18_level_requirement: 78
+- level18_dexterity_requirement: 137
+- level18_cost_amounts: 31
+- level18_damage_multiplier: 202
+- level19: True
+- level19_level_requirement: 84
+- level19_dexterity_requirement: 147
+- level19_cost_amounts: 33
+- level19_damage_multiplier: 221
+- level20: True
+- level20_level_requirement: 90
+- level20_dexterity_requirement: 157
+- level20_cost_amounts: 36
+- level20_damage_multiplier: 243
+- release_version: 0.2.0
 
 Blood Hunt is a spear skill.
 
 ## Skill functions and interactions
 Support gems that consume bleeding on the target (e.g. Drain Ailments and Haemocrystals) will not have any effect as Blood Hunt already consumes bleeding.
 
-## Gem level progression
-{{Skill progression
-}}
-
-## Recommended support gems
-{{Recommended support gems
-|t1_1 = Expanse
-|t1_2 = Magnified Area I
-|t2_1 = Maim
-|t2_2 = Overreach
-|t2_3 = Pin II
-|t3_1 = Armour Break II
-|t3_2 = Life Leech II
-|t3_3 = Magnified Area II
-|t4_1 = Culling Strike I
-|t4_2 = Impale
-|t5_1 = Physical Mastery
-|t5_2 = Rapid Attacks III
-}}
-
-{{Item acquisition}}
-
-{{Alternate skill effect list}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Now has 0.15 seconds Added Attack Time (previously 0.15 seconds Total Attack Time).
-}}
-{{Version history table row|0.3.0|
-* Blood Hunt: Explosion now causes Life Loss rather than unscalable damage.
-}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Skills}}
+- 1.0.0: Now has 0.15 seconds Added Attack Time (previously 0.15 seconds Total Attack Time).
+
+- 0.3.0: Blood Hunt: Explosion now causes Life Loss rather than unscalable damage.
+
+- 0.2.0: Introduced to the game.

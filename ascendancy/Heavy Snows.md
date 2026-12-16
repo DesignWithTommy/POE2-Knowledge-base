@@ -9,8 +9,5 @@ Stats: Targets can be affected by two of your Chills at the same time / 25% less
 Heavy Snows is a notable Ascendancy passive skill for the Stormweaver that allows you to apply two Chills to the same enemy, at the cost of less Chill magnitude. It also sets the maximum reduction in action speed from your Chills to 35%.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

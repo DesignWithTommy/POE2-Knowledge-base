@@ -9,14 +9,9 @@ Stats: Skills used by Totems have 30% more Skill Speed / Totems only use Skills 
 Cannons, Ready! is a notable Ascendancy passive skill for the Tactician that grants additional totem limit and grants your totems more skill speed and makes them use their skills only when you fire an attack projectile.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Fixed a bug where Tactician's Cannons, Ready! Notable Passive Skill would not cause totems to attack when the player uses Molten Blast, Rolling Magma, Oil Barrage, or Power Charged Falling Thunder.
-}}
-{{Version history table row|0.3.0|
-* The Cannons, Ready! Notable Passive Skill now also provides +1 to maximum number of Summoned Totems.
-}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.5.0: Fixed a bug where Tactician's Cannons, Ready! Notable Passive Skill would not cause totems to attack when the player uses Molten Blast, Rolling Magma, Oil Barrage, or Power Charged Falling Thunder.
+
+- 0.3.0: The Cannons, Ready! Notable Passive Skill now also provides +1 to maximum number of Summoned Totems.
+
+- 0.2.0: Introduced to the game.

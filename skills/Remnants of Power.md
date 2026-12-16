@@ -8,12 +8,6 @@ Stats: 20% chance for double effect of Explicit Modifiers on Tablets
 
 Remnants of Power is a Notable Atlas passive skill. 
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.1.0: Introduced to the game.

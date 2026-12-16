@@ -6,14 +6,8 @@ categories: Atlas notable passive skills
 
 Stats: (not in wiki data)
 
-Strongbox Type Selector is a Notable Atlas passive skill. Once allocated, the player can select one of the following options: {{psl|Noble's Plunder}}, {{psl|Cartographer's Plunder}}, or {{psl|Researcher's Plunder}}.
+Strongbox Type Selector is a Notable Atlas passive skill. Once allocated, the player can select one of the following options: Noble's Plunder, Cartographer's Plunder, or Researcher's Plunder.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.2.0: Introduced to the game.

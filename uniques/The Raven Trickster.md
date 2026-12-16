@@ -3,22 +3,13 @@ source: https://www.poe2wiki.net/wiki/The_Raven_Trickster
 last_edit: 2026-12-13T06:10:35Z
 categories: Delirium, Monsters, Pinnacle bosses, Stubs, Unique monsters
 
-{{MonsterBox
-| name = The Raven Trickster
-| rarity = Unique
-| image = The Raven Trickster.png
-| imagealt =
-| level = 79 (quest)
+- name: The Raven Trickster
+- rarity: Unique
+- image: The Raven Trickster.png
+- level: 79 (quest)
 82
-| location = The Withered Hollow
-| resistance = 
-| weakness = 
-| damage = 
-| skill = 
-| aura = 
-}}
+- location: The Withered Hollow
 
-{{stub}}
 The Raven Trickster (also known as Tangmazu) is the pinnacle boss of Delirium. He can be fought by bringing a page=Raven's Reflection to The Withered Hollow and placing it in the mirror. He also appears as in the Simulacrum, though he functions as an NPC there instead. He is the "Strange Voice" narrating the dialogues that play during Delirium encounters.
 
 ## Skills
@@ -27,8 +18,6 @@ The Raven Trickster (also known as Tangmazu) is the pinnacle boss of Delirium. H
 The large copy periodically fires a powerful beam across the arena.
 
 ## Drops
-{{Mbox|text= Estimated drop rates from version 0.5.0. n=295 (234 kills)Actual drop rates may vary.
-}}
 
 The Raven Trickster always drops one of the following:
 
@@ -54,27 +43,8 @@ Entering the Raven Trickster's boss arena plays a flashback of the Bodach touchi
 
 He was imprisoned centuries ago in Journey's End using Karui totems after he was put to sleep by the Beast long before the Vaal Cataclysm, but was eventually freed by the player's character in Act 4 by disguising himself as Freya Hartlin. However, even while his physical form was trapped, Tangmazu could create a thick fog that could cause hallucinations and madness to any who enter it.
 
-## Related items
-{{Item table
-|where= items.flavour_text LIKE "%Tangmazu%" OR items.flavour_text LIKE "% Raven %" OR items.flavour_text LIKE "% Ravens%" OR items.flavour_text LIKE "% Trickster %"
-OR items.name LIKE "%Tangmazu%"
-OR items.name LIKE "%Trickster%"
-OR items.name LIKE "%Veilpiercer%"
-OR (items.name LIKE "Raven%" AND items.name NOT LIKE "Ravenous%")
-|large=1
-|flavour_text=1
-}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.5|
-* The Raven Trickster no longer has All Elemental Resistances.
-}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Delirium}}
-{{Navbox Unique Monsters}}
-{{sister|poewiki=Strange Voice}}
+- 0.5.5: The Raven Trickster no longer has All Elemental Resistances.
+
+- 0.5.0: Introduced to the game.

@@ -4,32 +4,29 @@ last_edit: 2026-09-08T07:18:10Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 4 quests, Newly released content, Quests, Stubs
 
-{{new content|0.3.0}}{{stub}}
-{{Quest
-|name = The Search
-|required = Yes
-|start = Speak to Doryani
-|objective = Find a Boat Charter in Kingsmarch
+0.3.0
+- name: The Search
+- required: Yes
+- start: Speak to Doryani
+- objective: Find a Boat Charter in Kingsmarch
 Find the pieces of the Precursor weapon
-|completion = Defeat Tavakai, the Chieftain and speak to The Hooded One in Kingsmarch
-|act = 4
-}}
+- completion: Defeat Tavakai, the Chieftain and speak to The Hooded One in Kingsmarch
+- act: 4
+
 The Search is the primary Main Story Quest in Act 4, begun by speaking with Doryani at the end of Act 3.
 
-## Rewards
-## Quest logs
 ### Talk to Doryani
 You have arrived in Kingsmarch. Talk to Doryani to learn more about why you've come here.
 
 * Talk to Doryani
 
-The Hooded One: {{quote|Utzaal is close. Be careful. The Vaal heavily relied on the use of Corruption. Their lands may still be dangerous.}}
+The Hooded One: Utzaal is close. Be careful. The Vaal heavily relied on the use of Corruption. Their lands may still be dangerous.
 
-Doryani: {{quote|This is it? This... is Kingsmarch? Science and civilisation must have never recovered.}}
+Doryani: This is it? This... is Kingsmarch? Science and civilisation must have never recovered.
 
-The Hooded One: {{quote|Your time was different, yes, but don't discount the Kalguurans just yet. They have potential.}}
+The Hooded One: Your time was different, yes, but don't discount the Kalguurans just yet. They have potential.
 
-Doryani: {{quote|Hmm... we shall see.}}
+Doryani: Hmm... we shall see.
 
 * Huntress: Oi. Where did Alva get to? 
 * Monk: So... where is Alva? 
@@ -39,9 +36,9 @@ Doryani: {{quote|Hmm... we shall see.}}
 * Ranger: Did Alva come this way? 
 * Mercenary: So fellas... where's Alva? 
 
-The Hooded One: {{quote|She has gone ahead to meet her local contact.}}
+The Hooded One: She has gone ahead to meet her local contact.
 
-Doryani: {{quote|We will need a vessel to navigate the archipelago. We must begin our search to locate the pieces of the Weapon.}}
+Doryani: We will need a vessel to navigate the archipelago. We must begin our search to locate the pieces of the Weapon.
 
 * Huntress: Behave yourselves, will ya?  
 * Monk: Please - remain civil in my absence.  
@@ -56,16 +53,16 @@ Doryani has told you about the search that you must undertake. Meet up with Alva
 
 * Meet up with Alva
 
-Alva: {{quote|Ahhh, Kingsmarch! It's been months since I had a bath!}}
+Alva: Ahhh, Kingsmarch! It's been months since I had a bath!
 
 ### Talk to Alva
 Speak to Alva about selling your artefacts.
 
 * Talk to Alva
 
-Rog, the Dealer: {{quote|Is this the friend you mentioned?}}
+Rog, the Dealer: Is this the friend you mentioned?
 
-Alva: {{quote|Ah, there you are! This is my contact Rog, a trader with a keen eye for valuable artefacts! Rog, my friends are after a ship... And it just so happens we've a cart load of Vaal treasure to cover the charter.}}
+Alva: Ah, there you are! This is my contact Rog, a trader with a keen eye for valuable artefacts! Rog, my friends are after a ship... And it just so happens we've a cart load of Vaal treasure to cover the charter.
 
 * Huntress: My hunt leads me toward the most dangerous islands.  
 * Monk: My path unfortunately leads me to your most dangerous islands.  
@@ -75,11 +72,11 @@ Alva: {{quote|Ah, there you are! This is my contact Rog, a trader with a keen ey
 * Ranger: We're looking for something that can only be found on the most dangerous islands.  
 * Mercenary: Apparently, we're looking to head right to the most dangerous islands. 
 
-Rog, the Dealer: {{quote|Hmm, Kalguuran merchant vessels don't intentionally seek out danger. However... there is one Captain who may be up to the task. Name's Makoru. I'll set up an account for you, but for now, here is your charter. Take it to her. I've no doubt she'll accept.}}
+Rog, the Dealer: Hmm, Kalguuran merchant vessels don't intentionally seek out danger. However... there is one Captain who may be up to the task. Name's Makoru. I'll set up an account for you, but for now, here is your charter. Take it to her. I've no doubt she'll accept.
 
 If you chose to speak to Makoru and Kanu before obtaining the Boat Charter, they will have alternative dialogue.
 
-Makoru: {{quote|Welcome aboard. I'm Makoru, Captain of the Aurora May. Yes, we are indeed looking for work, but we only operate under the Meridian Free Traders of Kingsmarch. You can't just turn up with gold and demand passage.}}
+Makoru: Welcome aboard. I'm Makoru, Captain of the Aurora May. Yes, we are indeed looking for work, but we only operate under the Meridian Free Traders of Kingsmarch. You can't just turn up with gold and demand passage.
 
 * Warrior: My apologies. What do I need to do?  
 * Witch: Are you sure? What if I had quite a lot of gold?  
@@ -97,27 +94,27 @@ Makoru: {{quote|Welcome aboard. I'm Makoru, Captain of the Aurora May. Yes, we a
 * Makoru (Monk): It won't take a moment...  
 * Makoru (Mercenary): Oh we want it alright... but first... 
 
-Makoru: {{quote|You'll need to arrange an account and charter. Rog's your man for that. Once it's all sorted, we can talk.}}
+Makoru: You'll need to arrange an account and charter. Rog's your man for that. Once it's all sorted, we can talk.
 
-Kanu: {{quote|If you're after a ship and crew, you'll need a charter. We don't just work for anyone who shuffles aboard off the dock, you know! Speak to Rog about the charter. Yeah, he can sort you out.}}   
+Kanu: If you're after a ship and crew, you'll need a charter. We don't just work for anyone who shuffles aboard off the dock, you know! Speak to Rog about the charter. Yeah, he can sort you out.   
 
 ### Take the Boat Charter from Rog
 Rog is offering you a Boat Charter. Take it and show it to Makoru to gain access to the ship.
 
 * Take the Boat Charter from Rog
 
-Alva: {{quote|I suppose it's time we said farewell, for now. I'm off to study a tome on Blood Magic I... found... back in Utzaal. How exciting! Do be careful out there!}}
+Alva: I suppose it's time we said farewell, for now. I'm off to study a tome on Blood Magic I... found... back in Utzaal. How exciting! Do be careful out there!
 
-Rog, the Dealer: {{quote|Come visit my shop some time!}}
+Rog, the Dealer: Come visit my shop some time!
 
 ### Talk to Makoru
 Speak to Makoru to hire her ship.
 
 * Talk to Makoru about hiring a ship
 
-Makoru (first met): {{quote|Welcome aboard. I'm Makoru. Captain of the Aurora May.}}
+Makoru (first met): Welcome aboard. I'm Makoru. Captain of the Aurora May.
 
-Makoru (already met): {{quote|Welcome back!}}
+Makoru (already met): Welcome back!
 
 * Warrior: I've acquired a charter, and I'm told you're the best Captain for the job.  
 * Witch: So, this charter here means you have to do what I say, right?  
@@ -135,11 +132,11 @@ Makoru (already met): {{quote|Welcome back!}}
 * Makoru: Seek no further. We'll take you wherever you need to go.  
 * Makoru: It seems that way, doesn't it? 
 
-Makoru: {{quote|We can take you wherever you need. Places other captains would never dream of going! Your business is your business. Now, we can set sail whenever you like.}}  
+Makoru: We can take you wherever you need. Places other captains would never dream of going! Your business is your business. Now, we can set sail whenever you like.  
 
-Kanu: {{quote|Watch your step, eh! Slip overboard and you're on your own. I'm Kanu. First Mate of the Aurora May.}}  
+Kanu: Watch your step, eh! Slip overboard and you're on your own. I'm Kanu. First Mate of the Aurora May.  
 
-Kanu: {{quote|If you're lookin' for a ship, best speak to the boss, Makoru. And mind your manners while you're at it!}} 
+Kanu: If you're lookin' for a ship, best speak to the boss, Makoru. And mind your manners while you're at it! 
 
 * Warrior: Well, quite the introduction. Good to meet you, Kanu.  
 * Witch: Young Kanu. Confidence... or arrogance? Which is it? We may get along, depending on which you choose.  
@@ -177,13 +174,13 @@ Explore the Islands in search of Weapon Pieces.
 ### Witness The Hooded One
 You have summoned The Hooded One and notified them of the weapon piece. Watch as they gather it.
 
-* The Hooded One: {{quote|This piece of the Weapon... it has writing on it...}} 
-* Doryani: {{quote|The first example of Precursor writing I've ever seen!}} 
-* The Hooded One: {{quote|I... recognise some of these symbols...}} 
-* Doryani: {{quote|What? How?}} 
-* The Hooded One: {{quote|When I was very young, but a boy, and still mortal... hmm. Such a faded memory... I was... in her lap... and symbols like these, decorated a vivid book... I can almost hear her saying the words... what they mean...}}   
-* The Hooded One: {{quote|I'm not sure... I have to think on it... I have to try to remember...}}
-* Doryani: {{quote|Then we must find the other pieces. We need more information.}}
+* The Hooded One: This piece of the Weapon... it has writing on it... 
+* Doryani: The first example of Precursor writing I've ever seen! 
+* The Hooded One: I... recognise some of these symbols... 
+* Doryani: What? How? 
+* The Hooded One: When I was very young, but a boy, and still mortal... hmm. Such a faded memory... I was... in her lap... and symbols like these, decorated a vivid book... I can almost hear her saying the words... what they mean...   
+* The Hooded One: I'm not sure... I have to think on it... I have to try to remember...
+* Doryani: Then we must find the other pieces. We need more information.
 
 ### Explore the Islands
 You have obtained a weapon piece. Speak to Makoru to travel to a new island.
@@ -191,10 +188,10 @@ You have obtained a weapon piece. Speak to Makoru to travel to a new island.
 ### Witness The Hooded One
 You have summoned The Hooded One and notified them of the weapon piece. Watch as they gather it.
 
-* The Hooded One: {{quote|This piece has writing, too! I have some sense of the meaning...}}
-* Doryani: {{quote|Give me everything you recall, no matter how insignificant. We must try to translate them.}}
-* The Hooded One: {{quote|As a child, I was sent to live among the Azmeri with my brother and sister... But before that, I lived... somewhere else... Somewhere with great works of stone and metal and glass... And a kind, smiling face... a woman's face... I haven't thought about this in thousands of years... it's a mortal memory, faded to static...}}
-* Doryani: {{quote|Don't get distracted. Keep the thought in your mind. You must find the last piece. Now go. We will work on this.}}
+* The Hooded One: This piece has writing, too! I have some sense of the meaning...
+* Doryani: Give me everything you recall, no matter how insignificant. We must try to translate them.
+* The Hooded One: As a child, I was sent to live among the Azmeri with my brother and sister... But before that, I lived... somewhere else... Somewhere with great works of stone and metal and glass... And a kind, smiling face... a woman's face... I haven't thought about this in thousands of years... it's a mortal memory, faded to static...
+* Doryani: Don't get distracted. Keep the thought in your mind. You must find the last piece. Now go. We will work on this.
 
 ### Explore the Islands
 You have obtained two weapon pieces. Speak to Makoru to travel to a new island.
@@ -208,11 +205,11 @@ You have obtained all weapon pieces. Return to Kingsmarch and speak to The Hoode
 ### Speak to The Hooded One
 Speak to the Hooded One.
 
-* The Hooded One: {{quote|The final piece... these symbols...}}
-* Doryani: {{quote|The translation work we've done... is it enough?}} 
-* The Hooded One: {{quote|Something about a forge... This part says 'You must finish it,' or something like it. 'You must forge it.' The word forge is drawn like a name. It's not an action. It's a place.}}   
-* Doryani: {{quote|So, we must find an ancient Precursor forge.}} 
-* Doryani: {{quote|This is the first time in my life I'm forced to admit - I have no idea. Ask the crew perhaps. The Karui. They live here, after all.}}
+* The Hooded One: The final piece... these symbols...
+* Doryani: The translation work we've done... is it enough? 
+* The Hooded One: Something about a forge... This part says 'You must finish it,' or something like it. 'You must forge it.' The word forge is drawn like a name. It's not an action. It's a place.   
+* Doryani: So, we must find an ancient Precursor forge. 
+* Doryani: This is the first time in my life I'm forced to admit - I have no idea. Ask the crew perhaps. The Karui. They live here, after all.
 
 ### Travel to Arastas
 Travel to Arastas.
@@ -293,13 +290,13 @@ Tavakai flees, taking Makoru with him.
 ### Speak to The Hooded One
 Speak to The Hooded One.
 
-* The Hooded One: {{quote|The Weapon is radiating intense Corruption... It will sicken and madden all those who near it... Quickly... he has returned to Ngakanu... You must stop him!}}
+* The Hooded One: The Weapon is radiating intense Corruption... It will sicken and madden all those who near it... Quickly... he has returned to Ngakanu... You must stop him!
 
 ### Return to Kingsmarch
 Return to Kingsmarch.
 
-* The Hooded One: {{quote|There is no doubt now in my mind. It is the Weapon I saw in that third mural. The forging revealed an inscription. The symbols declare it 'The instrument of the Third Edict.' It was designed for the sole purpose of cleansing Corruption... ... and destroying the Beast.}} 
-* Doryani: {{quote|The Third Edict? What is the meaning... of these Edicts? Perhaps it follows that the Seed was the instrument of a Second Edict... But why? What part of this tale are we missing? Why would any civilisation intentionally create the Seed of Corruption?}}
+* The Hooded One: There is no doubt now in my mind. It is the Weapon I saw in that third mural. The forging revealed an inscription. The symbols declare it 'The instrument of the Third Edict.' It was designed for the sole purpose of cleansing Corruption... ... and destroying the Beast. 
+* Doryani: The Third Edict? What is the meaning... of these Edicts? Perhaps it follows that the Seed was the instrument of a Second Edict... But why? What part of this tale are we missing? Why would any civilisation intentionally create the Seed of Corruption?
 
 ### Speak to Rhodri
 Speak to Rhodri.
@@ -339,10 +336,10 @@ Witness Sin cure Tavakai and Makoru.
 * Tavakai: Do... what you must.
 * Makoru: Father!
 
-* Tavakai: {{quote|Forgive me... daughter. The fever took hold, and I... I lost my way.}}
-* The Hooded One: {{quote|You must not forget your mistake, Tavakai. For the coming war, we need you and your people to fight alongside us. I will use the Weapon to heal those infected here. In return, the Karui must aid us in fighting Oriana and her forces.}}
-* Tavakai: {{quote|You have my word.}}  
-* The Hooded One: {{quote|Return to Kingsmarch. We must prepare to bring the fight to Oriana. With the Weapon in hand... we must face the Beast.}}
+* Tavakai: Forgive me... daughter. The fever took hold, and I... I lost my way.
+* The Hooded One: You must not forget your mistake, Tavakai. For the coming war, we need you and your people to fight alongside us. I will use the Weapon to heal those infected here. In return, the Karui must aid us in fighting Oriana and her forces.
+* Tavakai: You have my word.  
+* The Hooded One: Return to Kingsmarch. We must prepare to bring the fight to Oriana. With the Weapon in hand... we must face the Beast.
 
 ### Return to Kingsmarch
 Return to Kingsmarch.
@@ -350,19 +347,14 @@ Return to Kingsmarch.
 ### Speak to the Hooded One
 Speak to the Hooded One.
 
-* The Hooded One: {{quote|Now, we need allies. I believe we have earned good will throughout Wraeclast. It is time to call upon those debts. One last journey, recruiting any who will join us, before we assault Oriath. The Karui are already with us. We should call upon the Ezomytes and the Maraketh.}}
-* Doryani: {{quote|As it so happens, I may... also have some forces in reserve.}}  
-* Doryani: {{quote|Suffice to say, I've always got a contingency plan.}}  
-* The Hooded One: {{quote|On we go, then, to build an alliance against the end.}}
+* The Hooded One: Now, we need allies. I believe we have earned good will throughout Wraeclast. It is time to call upon those debts. One last journey, recruiting any who will join us, before we assault Oriath. The Karui are already with us. We should call upon the Ezomytes and the Maraketh.
+* Doryani: As it so happens, I may... also have some forces in reserve.  
+* Doryani: Suffice to say, I've always got a contingency plan.  
+* The Hooded One: On we go, then, to build an alliance against the end.
 
 ### Quest Complete
 Quest Complete - You have helped the Hooded One reforge the Weapon. Tavakai has been cured but the search must continue.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Quests}}
+- 0.3.0: Introduced to the game.

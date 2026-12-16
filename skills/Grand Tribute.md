@@ -9,11 +9,7 @@ Stats: Remnants can be collected from 80% further away if you have at least 100 
 Grand Tribute is a notable passive skill that can be added by Undying Hate.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* The Grand Tribute notable from the Heart of the Well {{sic}} Unique Jewel now has Remnants can be collected from 80% further away if you have at least 100 Tribute (previously 50%).
-}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: The Grand Tribute notable from the Heart of the Well  Unique Jewel now has Remnants can be collected from 80% further away if you have at least 100 Tribute (previously 50%).
+
+- 0.3.0: Introduced to the game.

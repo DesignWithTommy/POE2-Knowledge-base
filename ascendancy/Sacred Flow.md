@@ -12,8 +12,5 @@ Sacred Flow is a notable Ascendancy passive skill for the Shaman that grants add
 This passive grants spirit for each unlocked charm slot that is currently empty. It will not grant spirit if the slot is not unlocked. The maximum spirit obtainable this way is +240 with 6 empty charm slots.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

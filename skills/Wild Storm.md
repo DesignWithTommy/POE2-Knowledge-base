@@ -9,11 +9,7 @@ Stats: Gain 4% of Damage as Extra Lightning Damage / Gain 4% of Damage as Extra 
 Wild Storm is a notable passive skill.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Wild Storm no longer grants 15% more Maximum Lightning Damage. It instead now grants: Gain 4% of Damage as Extra Lightning Damage, Gain 4% of Damage as Extra Cold Damage and +10 to Dexterity.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Wild Storm no longer grants 15% more Maximum Lightning Damage. It instead now grants: Gain 4% of Damage as Extra Lightning Damage, Gain 4% of Damage as Extra Cold Damage and +10 to Dexterity.
+
+- 0.1.0: Introduced to the game.

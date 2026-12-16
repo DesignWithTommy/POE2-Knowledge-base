@@ -11,8 +11,5 @@ Point Blank is an Ascendancy passive skill for the Deadeye that gives projectile
 This passive requires Projectile Proximity Specialisation to be allocated first. It is mutually exclusive with Far Shot.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

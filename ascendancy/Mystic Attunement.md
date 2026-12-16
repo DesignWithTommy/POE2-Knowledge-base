@@ -9,8 +9,5 @@ Stats: 25% increased bonuses gained from Equipped Rings and Amulets
 Mystic Attunement is a notable Ascendancy passive skill for the Ritualist that increases the modifier effects from your equipped rings and amulet.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Introduced to the game.

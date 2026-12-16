@@ -4,14 +4,6 @@ last_edit: 2026-10-28T12:49:07Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 2 areas, Areas
 
-{{Query area infoboxes
-|where=areas.id="G2_3a"
-|cats=yes
-}}
-{{Query area infoboxes
-|where=areas.id="G2_3"
-|cats=yes
-}}
 The Halani Gates is an area in Act 2. This area has a waypoint and is connected to Traitor's Passage.
 
 __TOC__
@@ -23,14 +15,14 @@ The Halani Gates is a mostly linear area, consisting of the tops of the massive 
 
 ### Points of interest
 * [Boss arena] Infested Tower: A small arena found past the third gate, covered by the Beast's tendrils, where Jamanra, the Risen King awaits.
-* [Miniboss arena] Forward Command Tents: A small tent surrounded by corpses impaled on spears. The boss is a rare rarity monster with a fixed name: "{{c|rare|L'im the Impaler}}". The impaled corpses nearby each drop a magic weapon.
+* [Miniboss arena] Forward Command Tents: A small tent surrounded by corpses impaled on spears. The boss is a rare rarity monster with a fixed name: "L'im the Impaler". The impaled corpses nearby each drop a magic weapon.
 
 ## Quests
-* {{Ql|The Trail of Corruption (Act 2)|The Trail of Corruption|The Trail of Corruption Act 2}}
+* The Trail of Corruption Act 2
 
 ## Monsters
-* {{c|unique|Jamanra, the Risen King}}
-* {{c|rare|L'im the Impaler}}
+* Jamanra, the Risen King
+* L'im the Impaler
 * Boulder Ant 
 * Faridun Bladedancer 
 * Faridun Heavy Infantry 
@@ -44,24 +36,11 @@ The Halani Gates is a mostly linear area, consisting of the tops of the massive 
 * Faridun Wind-slicer
 * Terracotta Soldier
 
-{{Area item drops|area_id=G2_3}}
-
-## Videos
-{{#ev:youtube|67doTGtM7Ks|||OST: The Halani Gates (Early Access)}}
-
 ## Trivia
 If the player dies, it is possible for Sekhema Asala to complete the Jamanra, the Risen King encounter and unlock the stairs by herself, progressing the quest.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Cruel difficulty variant is removed from the game.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox World}}
+- 0.3.0: Cruel difficulty variant is removed from the game.
 
-{{DEFAULTSORT:Halani Gates, The}}
+- 0.1.0: Introduced to the game.

@@ -9,11 +9,7 @@ Stats: Sorcery Ward's Barrier can also take Physical and Chaos Damage from Hits
 Ceremonial Ablution is a notable Ascendancy passive skill for the Witchhunter that enhances the effect of Sorcery Ward, allowing it to take Physical and Chaos Damage before you as well as Elemental Damage.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Ceremonial Ablution now instead grants Sorcery Ward also protects against Physical and Chaos Damage.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Ceremonial Ablution now instead grants Sorcery Ward also protects against Physical and Chaos Damage.
+
+- 0.1.0: Introduced to the game.

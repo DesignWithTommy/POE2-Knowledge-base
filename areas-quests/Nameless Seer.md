@@ -9,12 +9,5 @@ Nameless Seer is a NPC that can be encountered in Moment of Zen in the Atlas. He
 The item level of unique items are determined by the area level and thus the map tier used on the Map Device to travel to the Moment of Zen.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Sister|poewiki}}
-
-{{Navbox NPCs}}
+- 0.1.0: Introduced to the game.

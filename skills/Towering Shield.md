@@ -12,8 +12,5 @@ Towering Shield is a notable passive skill.
 Towering Shield is located on the middle left side of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

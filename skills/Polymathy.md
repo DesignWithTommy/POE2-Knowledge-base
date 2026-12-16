@@ -9,11 +9,7 @@ Stats: 7% increased Attributes
 Polymathy is a notable passive skill.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* The Polymathy Notable Passive Skill now grants 7% increased Attributes (previously 10%).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: The Polymathy Notable Passive Skill now grants 7% increased Attributes (previously 10%).
+
+- 0.1.0: Introduced to the game.

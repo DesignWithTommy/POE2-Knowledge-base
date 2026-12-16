@@ -9,8 +9,5 @@ Stats: 20% increased Movement Speed while an enemy with an Open Weakness is in y
 In for the Kill is a notable Ascendancy passive skill for the Amazon that grants more movement and skill speed if there is an enemy with an Open Weakness within your Presence.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Introduced to the game.

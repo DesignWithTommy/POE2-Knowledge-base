@@ -8,13 +8,9 @@ Stats: +2 to Maximum Endurance Charges
 
 Endurance is a notable passive skill that increases the maximum number of Endurance Charges a player can have.
 
-## Mechanics
 ## Location
 Endurance is located on the middle-left side of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

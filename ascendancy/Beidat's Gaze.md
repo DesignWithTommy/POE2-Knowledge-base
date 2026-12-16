@@ -9,11 +9,7 @@ Stats: (not in wiki data)
 Beidat's Gaze is a notable Ascendancy passive skill for the Infernalist that reserves 33% of the player's Life in exchange for additional maximum Mana scaling with the user's maximum Life.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-*Now reserves 33% of Maximum Life (previously 25%).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: Now reserves 33% of Maximum Life (previously 25%).
+
+- 0.1.0: Introduced to the game.

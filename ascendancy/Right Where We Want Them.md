@@ -13,11 +13,7 @@ Affliction Fiendish Wings (Monsters' Action Speed cannot be slowed below base.
 Monsters have 25% increased Attack, Cast, and Movement speed) does not affect functionality of this notable.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* The Right Where we Want Them Notable Passive Skill now also grants Projectile Damage builds Pin.
-}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.3.0: The Right Where we Want Them Notable Passive Skill now also grants Projectile Damage builds Pin.
+
+- 0.2.0: Introduced to the game.

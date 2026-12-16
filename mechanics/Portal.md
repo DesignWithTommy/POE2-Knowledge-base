@@ -31,10 +31,5 @@ When a player dies inside a map, one of their portal will be consumed. If a play
 Similarly to acts, portals cannot be opened when fighting map or pinnacle bosses.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.1.0: Introduced to the game.

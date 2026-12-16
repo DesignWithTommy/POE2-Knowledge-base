@@ -4,15 +4,11 @@ last_edit: 2025-02-12T03:14:32Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 2 NPCs
 
-{{NPC
-|portrait = Zarka portrait.png
-|name         = Zarka
-|fullname     = 
-|area1        = Vastiri Outskirts (Act 2), The Ardura Caravan (Act 2), Sandswept Marsh (Act 3)
-|function     = Vendor
-|quest1       =
-|image        = Zarka NPC screenshot.jpg
-}}
+- portrait: Zarka portrait.png
+- name: Zarka
+- area1: Vastiri Outskirts (Act 2), The Ardura Caravan (Act 2), Sandswept Marsh (Act 3)
+- function: Vendor
+- image: Zarka NPC screenshot.jpg
 
 Zarka is an NPC that lives in The Ardura Caravan in Act 2. She is also found in Vastiri Outskirts and Sandswept Marsh
 
@@ -37,10 +33,5 @@ The Maraketh were not disturbed. We did not lose hope. We knew who we were, and 
 We have protected these fair plains for three hundred and four generations, and we will continue to do so for another three hundred and four. That is our duty, and our birthright.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox NPCs}}
+- 0.1.0: Introduced to the game.

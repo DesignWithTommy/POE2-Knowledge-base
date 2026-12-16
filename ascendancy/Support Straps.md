@@ -11,11 +11,7 @@ Support Straps is a notable Ascendancy passive skill for the Smith of Kitava tha
 This passive requires the Smith's Masterwork passive to allocate.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Each Notable connected to the Smith's Masterwork Notable now grants +200 to Armour in addition to its other bonuses.
-}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Each Notable connected to the Smith's Masterwork Notable now grants +200 to Armour in addition to its other bonuses.
+
+- 0.2.0: Introduced to the game.

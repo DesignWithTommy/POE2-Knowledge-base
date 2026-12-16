@@ -12,8 +12,5 @@ The Lightbringer Armour Set is a discounted microtransaction package consisting 
 * Lightbringer Boots
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.3.0: Introduced to the game.

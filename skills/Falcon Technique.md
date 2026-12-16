@@ -9,11 +9,7 @@ Stats: 1% increased Attack Speed per 25 Dexterity
 Falcon Technique is a notable passive skill.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* The Falcon Technique Notable Passive Skill now grants 1% increased Attack Speed per 25 Dexterity (previously per 15 Dexterity).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: The Falcon Technique Notable Passive Skill now grants 1% increased Attack Speed per 25 Dexterity (previously per 15 Dexterity).
+
+- 0.1.0: Introduced to the game.

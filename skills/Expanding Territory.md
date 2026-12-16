@@ -6,15 +6,8 @@ categories: Atlas keystone passive skills, Expedition
 
 Stats: Select additional Verisium Remnant or Expedition chance / Remnants: 10% chance for an additional Verisium Remnant Encounter / Expeditions: 25% increased chance of Expedition Encounters
 
-Expanding Territory is a Keystone Expedition Atlas passive skill. Once allocated, the player can select one of the following options: {{psl|Expanding Territory: Remnants}} or {{psl|Expanding Territory: Expeditions}}.
+Expanding Territory is a Keystone Expedition Atlas passive skill. Once allocated, the player can select one of the following options: Expanding Territory: Remnants or Expanding Territory: Expeditions.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.4|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Expedition}}
-{{Navbox Endgame}}
+- 0.5.4: Introduced to the game.

@@ -4,31 +4,6 @@ last_edit: 2026-11-09T02:46:25Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Character classes
 
-{{Infocard
-| header = The Druid
-| 1= 
-| 2= 
-{{c|default|Gender:}} {{c|normal|M}}
-
-{{c|default|Strength:}} {{c|normal|11}}
-
-{{c|default|Dexterity:}} {{c|normal|7}}
-
-{{c|default|Intelligence:}} {{c|normal|11}}
-
-{{c|default|Weapon:}} {{c|normal|Primal Skills}}
-* Voltaic Staff
-* Changeling Talisman
-* Volcano
-
-|3 = {{c|default|Ascendancies:}}
-
- Oracle
-
- Shaman
-
-}}
-
 The Druid is a strength/intelligence-oriented class that specializes in shapeshifting and nature spells.
 
 __TOC__
@@ -46,8 +21,6 @@ The Druid is an Ezomyte who was once part of the Druids of Skothe, an ancient or
 
 The Druid is the last of his kind, having managed to avoid being hunted down by hiding in the wilderness as a beast. Years later, he manages to regain his human form, but had lost most of his memories, and he wanders Wraeclast in search of his wife, Aoife.
 
-## Dialogues
-### Entering locations
 #### Act 1
 * The Riverbank: Och... Seems the Draíocht's not done with me yet.
 * Clearfell Encampment: This is no stronghold. Wouldnae stand up to a stiff breeze.
@@ -111,7 +84,6 @@ The Druid is the last of his kind, having managed to avoid being hunted down by 
 * The Ziggurat Refuge: So this is to be our refuge... It's no Caer Tarth, but it'll serve.
 * The Temple of Chaos: Lucky for me... chaos is where I thrive.
 
-### Boss defeated
 #### Act 1
 * The Bloated Miller: Sleep, now. Whatever's left of ye.
 * Beira of the Rotten Pack: A grave sickness nests in these roots...
@@ -169,7 +141,6 @@ The Druid is the last of his kind, having managed to avoid being hunted down by 
 * Reaching level 90: Everythin', for Aoife!
 * Reaching level 100: I am whole once more!
 
-### Miscellaneous
 #### Post-King in the Mists cutscene
 * The King in the Mists:Hahahaha! Your path will always lead back to me...
 * Aoife: Oh, how good it is to see you again...
@@ -213,15 +184,6 @@ The Druid is the last of his kind, having managed to avoid being hunted down by 
 * Old dog. New tricks.
 * Old wolf. New tricks.
 
-## Gameplay video
-{{#ev:youtube|buc4-NTomSU}}
-{{#ev:youtube|HUsjULYd2q8}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Characters}}
+- 0.4.0: Introduced to the game.

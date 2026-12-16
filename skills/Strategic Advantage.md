@@ -6,16 +6,8 @@ categories: Atlas keystone passive skills, Expedition, Pages with broken skill l
 
 Stats: Improve Explosives used within Expeditions and Grand Expeditions / Speed: Explosives only wait for 50% of Monsters to be slain before continuing / Impact: Runic Monsters spawn with an additional 20% of Life missing
 
-Strategic Advantage is a Keystone Expedition Atlas passive skill. Once allocated, the player can select one of the following options: {{psl|Strategic Advantage: Speed}} or {{psl|Strategic Advantage: Impact}}.
+Strategic Advantage is a Keystone Expedition Atlas passive skill. Once allocated, the player can select one of the following options: Strategic Advantage: Speed or Strategic Advantage: Impact.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.4|
-* Renamed from Weight of History. It is now an atlas keystone rather than a notable.
-* Improve Explosives used within Expeditions and Grand Expeditions
-}}
-{{Version history table end}}
 
-{{Navbox Expedition}}
-{{Navbox Endgame}}
+- 0.5.4: Renamed from Weight of History. It is now an atlas keystone rather than a notable.; Improve Explosives used within Expeditions and Grand Expeditions

@@ -4,22 +4,20 @@ last_edit: 2026-01-08T20:31:09Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 2 quests, Quests
 
-{{Quest
-|name = A Theft of Ivory
-|required = yes
-|start = Speak to Sekhema Asala after encountering the sandstorm at the Halani Gates
-|objective = Obtain Mastodon Tusks
-|completion = Return to The Ardura Caravan and talk to Zarka
-|act = 2
-}}
+- name: A Theft of Ivory
+- required: yes
+- start: Speak to Sekhema Asala after encountering the sandstorm at the Halani Gates
+- objective: Obtain Mastodon Tusks
+- completion: Return to The Ardura Caravan and talk to Zarka
+- act: 2
+
 A Theft of Ivory is a quest in the act 2 area The Bone Pits.
 
-The player needs to defeat {{c|unique|Ekbab, Ancient Steed}} in the Bone Pits, who will drop {{c|quest|page=Mastodon Tusks}}, which is required to finish the quest.
+The player needs to defeat Ekbab, Ancient Steed in the Bone Pits, who will drop quest, which is required to finish the quest.
 
 ## Rewards
 Level 2 Uncut Support Gem, 400 Gold
 
-## Walkthrough
 ### Use the Desert Map to travel to the Mastodon Badlands
 Use the Desert Map to travel to the Mastodon Badlands.
 
@@ -50,7 +48,7 @@ Return to the Ardura Caravan and give the Mastodon Tusks to Zarka for safekeepin
 
 * Return to the Ardura Caravan and talk to Zarka
 
-Zarka: {{quote|These tusks are truly worthy of Orbala's steed!}}
+Zarka: These tusks are truly worthy of Orbala's steed!
 
 ### Take the Reward
 Zarka is offering you a reward for the securing the Mastodon Tusks. Take it.
@@ -63,10 +61,5 @@ Zarka rewards you with a Level 2 Uncut Support Gem and 400 Gold.
 Quest Complete - You have returned the Mastodon Tusks to the Ardura for safekeeping.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Quests}}
+- 0.1.0: Introduced to the game.

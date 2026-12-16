@@ -9,8 +9,5 @@ Stats: 50% more Armour from Equipped Body Armour
 Stone Skin is a notable Ascendancy passive skill for the Titan that grants more Armour rating from your equipped body armour.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

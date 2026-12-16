@@ -13,5 +13,3 @@ Damage can be mitigated or prevented by various defences.
 Damage can have various keywords which affect its calculation.
 
 Receiving damage
-
-{{sister|poewiki}}

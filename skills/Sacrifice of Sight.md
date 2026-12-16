@@ -15,8 +15,5 @@ If the projectile gains Cannot collide with targets, the projectile will be unab
 This keystone will conquer any keystones within the radius of a Undying Hate jewel with modifier Glorifying the defilement of 79-30977 souls in tribute to Ulaman.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.3.0: Introduced to the game.

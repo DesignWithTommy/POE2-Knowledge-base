@@ -11,5 +11,3 @@ Devourer is a type of monster.
 
 ### Unique
 * The Devourer
-
-{{sister|poewiki=Devourer (monster type)}}

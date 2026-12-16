@@ -12,10 +12,5 @@ Corrupted Infusion is a Keystone Atlas passive skill.
 It causes corrupted waystones to gain an additional corruption outcome when used to open a map. 
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.1.0: Introduced to the game.

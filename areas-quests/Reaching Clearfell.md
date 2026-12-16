@@ -4,22 +4,19 @@ last_edit: 2025-08-29T23:08:49Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 1 quests, Articles with missing files, Quests
 
-{{Quest
-|name = Reaching Clearfell
-|required = yes
-|start = Talk to the Wounded Man
-|objective = Kill the Bloated Miller
-|boss = The Bloated Miller
-|boss_image = The Bloated Miller monster screenshot.jpg
-|completion = Talk to Renly‎
-|act = 1
-}}
+- name: Reaching Clearfell
+- required: yes
+- start: Talk to the Wounded Man
+- objective: Kill the Bloated Miller
+- boss: The Bloated Miller
+- completion: Talk to Renly‎
+- act: 1
+
 Reaching Clearfell is a quest in the act 1 area The Riverbank.
 
 ## Rewards
 * Level 1 page=Uncut Skill Gem (quest item)
 
-## Walkthrough
 ### Find Clearfell
 The wounded man mentioned his chief Miller went to warn Clearfell about a sickness plaguing their men. Track down the Miller and find safety in Clearfell.
 
@@ -57,10 +54,5 @@ Quest Complete – You have slain the Bloated Miller and received a reward from 
 Reaching Clearfell was originally called "Mercy for the Miller" prior to Early Access.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Quests}}
+- 0.1.0: Introduced to the game.

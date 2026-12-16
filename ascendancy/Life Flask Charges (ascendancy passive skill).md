@@ -7,8 +7,5 @@ categories: Ascendancy minor passive skills
 Life Flask Charges is a minor Ascendancy passive skill for the Pathfinder that grants 20% increased Life Flask Charges gained.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

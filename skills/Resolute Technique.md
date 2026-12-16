@@ -15,13 +15,7 @@ Effects which guarantees critical hits will be overridden by this keystone.
 Resolute Technique is located on the left side of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* The Resolute Technique Keystone Passive Skill now grants Accuracy Rating is Doubled instead of Your Hits cannot be Evaded.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.3.0: The Resolute Technique Keystone Passive Skill now grants Accuracy Rating is Doubled instead of Your Hits cannot be Evaded.
+
+- 0.1.0: Introduced to the game.

@@ -9,8 +9,5 @@ Stats: 20% more Charm Charges gained / +1 Charm Slot
 Intricate Sigils is a notable Ascendancy passive skill for the Ritualist that grants an additional charm slot and increased charm charge gain.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Introduced to the game.

@@ -4,7 +4,6 @@ last_edit: 2025-01-01T05:15:37Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Ascension trials, Stubs
 
-{{stub}}
 Maraketh Shrines are found as room rewards in the Trial of the Sekhemas.
 
 Shrines will do one of the following:

@@ -8,11 +8,6 @@ Beast is a category of monsters that generally describes enemies that resemble a
 
 ## Skills
 The following skills summon Beast minions:
-{{Skill table
-|where = items.class_id IN ("Active Skill Gem", "Meta Skill Gem")
-  AND (skill_gems.gem_description LIKE "%beast%")
-OR items.name LIKE "%Rhoa%"
-}}
 
 ## Monsters
 * Bramble Apes
@@ -29,6 +24,3 @@ OR items.name LIKE "%Rhoa%"
 * Mighty Silverfist
 * Xyclucian, the Chimera
 * Uxmal, the Beastlord
-
-{{Navbox Monsters}}
-{{sister|poewiki}}

@@ -17,8 +17,5 @@ Rage effectively becomes just a resource for skill costs, making it useful for b
 Primal Hunger is located on the outer edge of the lower northwest side of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

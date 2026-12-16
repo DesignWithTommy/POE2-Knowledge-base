@@ -8,13 +8,6 @@ Stats: 50% increased chance for Abysses in your Maps to spawn monsters loyal to 
 
 Blackblooded Dominance is an Abyss Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Abyss}}
-{{Navbox Endgame}}
+- 0.4.0: Introduced to the game.

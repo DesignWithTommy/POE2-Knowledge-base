@@ -4,7 +4,7 @@ last_edit: 2026-12-08T17:18:56Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Breach, Encounters
 
-{{Keyword infobox|ContainsBreach}}
+ContainsBreach
 Breach is a type of map encounter. Breaches are tears in reality that summon Hiveborn monsters from another dimension.
 
 ## Mechanics
@@ -32,7 +32,7 @@ When starting the encounter, multiple purple flames will spawn near Ailith, whic
 * Give Ailith a Shield: Protects Ailith from taking damage for a duration.
 * Gain an Enhanced Flame: Grants a buff to your character that deals significant damage over time to nearby enemies and destroy nearby walls.
 * Create a Wall of the Dreamer's Flame: Creates a long purple flame wall that deals significant damage over time enemies it touches.
-* Freeze and Hinder the Hiveborn: Temporarily inflicts nearby Hiveborn with {{stl|Freeze}} and {{stl|Hinder}} over a large area.
+* Freeze and Hinder the Hiveborn: Temporarily inflicts nearby Hiveborn with Freeze and Hinder over a large area.
 * Bombard the Hiveborn: Summons a hail of meteors to attack the Hiveborn, dealing area damage for a long duration.
 
 Breach Hives can also be randomly added to nearby maps after completing any Breach encounter in a map while Reactive Hiveseeding is allocated.
@@ -64,109 +64,35 @@ Tul and Esh drop a Breachlord Sac, which can be used at the Monastery in the Dre
 ## Rewards
 Breach encounters grant Hiveblood and wombgifts used for crafting with the Genesis Tree, as well as Breach Splinters used to create page=Breachstones.
 
-## Related items
-{{Drop enabled item table
-|where= items.name NOT LIKE "%Catalyst" AND (items.stat_text LIKE "%Breach%" OR items.drop_text LIKE "%Breach%" OR items.name LIKE "%Breachstone%" OR items.name LIKE "%Breach Splinter%")
-|large=1
-|drop_level=1
-|stat=1
-}}
-
 ### Catalysts
-{{main|Catalyst}}
+
 Catalysts are currencies that can be obtained from the Genesis Tree. They add quality effects to jewellery or jewels to increase the modifier magnitudes of specific types of modifiers.
 
 ## Related atlas passive skills
 Breach Atlas Tree
-{{AtlasTree|breach|width=1000}}
+breach
 The following atlas passive skills are related to breach:
 
-{{Query base passive skills
-|q_where=passive_skills.is_atlas_passive = true
-  AND passive_skills.is_starting_node = false
-  AND passive_skills.atlas_sub_tree = "Breach"
-}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.5|
-* When stabilising an Unstable Breach, it now spawns the Rare Monsters in waves of 5, instead of spawning them all at once.
-}}
-{{Version history table row|0.5.3|
-* Increased the number of Maps that spawn in Breach Strongholds. The size of the Stronghold in the infinite Atlas should now be approximately the same size as the one encountered near the Ziggurat.
-* Improved the user experience when consuming Breach Fruits in large quantities. You can now Ctrl+Click the button that normally births a Wombgift to activate the cursor into a mode where you can rapidly click all the Wombgifts in your inventory and drop the items.
-* Adjusted the Modifiers that are applied to Maps in a Breach Stronghold when using an additional Breachstone with the Tear Open the Rift Breach Atlas Passive Skill:
-** The Modifier to Ailith Skill Damage can no longer roll.
-** Modifiers to the chance to find specific Wombgift types can no longer roll.
-* Added the following new Modifiers:
-** All Monsters spawned in Breach Hives are at least Magic.
-** Ailith can create Dreamer's Sight. A new skill which creates a zone that upgrades the Rarity of Monsters that enter it.
-** Ailith can create Otherworldly Nemesis. A new skill which adds an additional Pack with a Rare Monster to the start of each wave.
-** Ailith can create Xesht's Fervour. A new skill which increases the Effectiveness of all monsters spawned in the Breach Hive.
-* Additionally the Ailith Skill which previously spawned a small amount of Magic Monsters now adds 2 Packs of Magic Monsters to the start of each wave.
-}}
-{{Version history table row|0.5.1|
-* The constant damaging wave after a Hive Fortress starts collapsing no longer knocks you down while Sprinting.
-* Additional Rares spawned when an Unstable Breach stabalises will now always spawn, regardless of if Vruun is going to spawn or not. Vruun will now spawn after all the rares are killed.
-* Breach Monster density now correctly increases the number of monsters in the Breach. This now stacks additively with Pack Size, relevant descriptions will be updated in a future patch.
-}}
-{{Version history table row|0.5.0|
-* New Breach Storyline: Travel to the Monastery of the Keepers, the hallowed halls of the Keepers of the Flame, and discover The Genesis Tree, stolen from the enemy and gifted to the Keepers by the Dreamer himself. For more information see: https://pathofexile2.com/ancients#breach
-* There a new Hub Area, "The Monastery of the Keepers" to the south of your starting location on the atlas. The maps around this location all contain Breach encounters. Completing these maps gives you points for the Breach Atlas Tree.
-* The Breach Atlas Passive Tree has been completely revamped with many new nodes and existing nodes changed.
-* Starting a breach now shows a progress bar that indicates how long you have until the breach will close as well as how much time killing monsters is extending the life of the Breach.
-* Reaching 100% on this bar will begin a new mechanic: A Stabilised Breach. A stabilised breach will spawn new challenges at its starting point.
-* Added new Boss to Stabilised Breach: Vruun, Marshal of Xesht
-* Added new crafting System: The Genesis Tree
-* The Genesis Tree allows consuming of Wombgifts and Hiveblood to create Rings, Amulets, Belts and Currency.
-* Nodes on the Genesis Tree can be allocated to affect what items will be crafted
-* New Nodes are unlocked by using Wombgifts
-* Added 6 new Ring base types that can be exclusively crafted from the Genesis Tree
-* Added 4 new Amulet base types that can be exclusively crafted from the Genesis Tree
-* Added 4 new Belt base types that can be exclusively crafted from the Genesis Tree
-* Added a new set of Caster and Minion mods that can be crafted onto Rings and Belts using the Genesis Tree
-* Catalysts can no longer drop from Monsters, these are now solely obtained from the Genesis Tree.
-* Added a new set of 12 Catalysts that can add new quality modifiers to Jewels.
-* Killing monsters in a Breach now drops Hiveblood and Wombgifts and Breachstone Splinters.
-* Breachstone splinters turn into a special wombgift when fully stacked. This can be turned in at the Genesis Tree to create a page=Breachstone.
-* New Breach Domains now spawn on the Atlas. Using a Breachstone will reveal the maps inside the domain allowing you to enter them.
-* Maps inside the breach domain contain a new encounters: Breach Hives, Sky Hives and Sky Fortresses.
-* Breach Hives have a series of walls that can be burned by walking through them. Each wall destroyed will increase the number of monsters in the encounter which can be started in the center.
-* Sky Hives are a new area in which the Breachlords have constructed fortresses that you will need to assail. Sky hives contain a challenging multi-wave encounter in which you will need to defend Ailith while she closes the domain. Ailith will gain a series of abilities that can be triggered during the encounter with various effects.
-* Fortresses are a new area with a new pair of bosses, Tul and Esh. Defeating Tul and Esh will give you a key to access the existing Breach Pinnacle boss.
-}}
-{{Version history table row|0.3.0|
-* Currently, access to most Pinnacle Content requires the same key at the easiest, and most difficult version of the content. This creates a negative feeling where at lower difficulties, instead of wanting to run the content, you're often better off just selling it to someone who can run it at maximum difficulty.
-* To address this, each content (excluding The Arbiter of Ash) will now drop Splinters, which will not form into singular Items. Instead of using the singular, combined item in the Realmgate, you can now just bring your Splinters. Upon inserting the splinters into the Realmgate, an interface will appear allowing you to pick your difficulty, each with a different entry cost.
-* As a result of this change, the corresponding Atlas Passive Trees no longer affects the difficulty of the content, and has been changed to purely affect the content in the Maps on the Atlas.
-}}
-{{Version history table row|0.2.0g|
-* Breach Splinter drop rates have been increased by +50%.
-}}
-{{Version history table row|0.2.0f|
-* Breach hands now can drop Breach Splinter at all levels. This amount starts low and increases with area level, similar to splinter drops from monsters.
-}}
-{{Version history table row|0.2.0|
-* Extra content, such as Breach, Delirium, Expedition and Ritual, now start spawning further away from The Ziggurat Refuge.
-* The number of Monsters spawned from Breaches has been reduced.
-* A higher percentage of the total number of Breach monsters spawned are now spawned earlier in the encounter.
-* Reduced the number of small Breach chests found.
-* Breach Splinters can now be obtained from Breaches in all Map Tiers, with the amount scaling up per Map Tier.
-* Breach and Delirium encounters are now considered complete when you open the Clasped Hand or Delirium Mirror.
-* The chance for Breach Rings to drop has been greatly reduced.
-}}
-{{Version history table row|0.1.1|
-* Reduced the number of monsters and small chests from Breaches by 15%.
-}}
-{{Version history table row|0.1.0e|
-* Lowered the baseline monster density of Breach Encounters, primarily by reducing the frequency of the "Elite" monsters appearing.
-* Fixed an inconsistency in the different types of packs that could spawn during Breach Encounters, you should now see more different types of Monsters appearing on an area to area basis.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Breach}}
-{{Navbox Endgame}}
-{{sister|poewiki}}
+- 0.5.5: When stabilising an Unstable Breach, it now spawns the Rare Monsters in waves of 5, instead of spawning them all at once.
+
+- 0.5.3: Increased the number of Maps that spawn in Breach Strongholds. The size of the Stronghold in the infinite Atlas should now be approximately the same size as the one encountered near the Ziggurat.; Improved the user experience when consuming Breach Fruits in large quantities. You can now Ctrl+Click the button that normally births a Wombgift to activate the cursor into a mode where you can rapidly click all the Wombgifts in your inventory and drop the items.; Adjusted the Modifiers that are applied to Maps in a Breach Stronghold when using an additional Breachstone with the Tear Open the Rift Breach Atlas Passive Skill:; ; The Modifier to Ailith Skill Damage can no longer roll.; ; Modifiers to the chance to find specific Wombgift types can no longer roll.; Added the following new Modifiers:; ; All Monsters spawned in Breach Hives are at least Magic.; ; Ailith can create Dreamer's Sight. A new skill which creates a zone that upgrades the Rarity of Monsters that enter it.; ; Ailith can create Otherworldly Nemesis. A new skill which adds an additional Pack with a Rare Monster to the start of each wave.; ; Ailith can create Xesht's Fervour. A new skill which increases the Effectiveness of all monsters spawned in the Breach Hive.; Additionally the Ailith Skill which previously spawned a small amount of Magic Monsters now adds 2 Packs of Magic Monsters to the start of each wave.
+
+- 0.5.1: The constant damaging wave after a Hive Fortress starts collapsing no longer knocks you down while Sprinting.; Additional Rares spawned when an Unstable Breach stabalises will now always spawn, regardless of if Vruun is going to spawn or not. Vruun will now spawn after all the rares are killed.; Breach Monster density now correctly increases the number of monsters in the Breach. This now stacks additively with Pack Size, relevant descriptions will be updated in a future patch.
+
+- 0.5.0: 
+
+- 0.3.0: Currently, access to most Pinnacle Content requires the same key at the easiest, and most difficult version of the content. This creates a negative feeling where at lower difficulties, instead of wanting to run the content, you're often better off just selling it to someone who can run it at maximum difficulty.; To address this, each content (excluding The Arbiter of Ash) will now drop Splinters, which will not form into singular Items. Instead of using the singular, combined item in the Realmgate, you can now just bring your Splinters. Upon inserting the splinters into the Realmgate, an interface will appear allowing you to pick your difficulty, each with a different entry cost.; As a result of this change, the corresponding Atlas Passive Trees no longer affects the difficulty of the content, and has been changed to purely affect the content in the Maps on the Atlas.
+
+- 0.2.0g: Breach Splinter drop rates have been increased by +50%.
+
+- 0.2.0f: Breach hands now can drop Breach Splinter at all levels. This amount starts low and increases with area level, similar to splinter drops from monsters.
+
+- 0.2.0: Extra content, such as Breach, Delirium, Expedition and Ritual, now start spawning further away from The Ziggurat Refuge.; The number of Monsters spawned from Breaches has been reduced.; A higher percentage of the total number of Breach monsters spawned are now spawned earlier in the encounter.; Reduced the number of small Breach chests found.; Breach Splinters can now be obtained from Breaches in all Map Tiers, with the amount scaling up per Map Tier.; Breach and Delirium encounters are now considered complete when you open the Clasped Hand or Delirium Mirror.; The chance for Breach Rings to drop has been greatly reduced.
+
+- 0.1.1: Reduced the number of monsters and small chests from Breaches by 15%.
+
+- 0.1.0e: Lowered the baseline monster density of Breach Encounters, primarily by reducing the frequency of the "Elite" monsters appearing.; Fixed an inconsistency in the different types of packs that could spawn during Breach Encounters, you should now see more different types of Monsters appearing on an area to area basis.
+
+- 0.1.0: Introduced to the game.

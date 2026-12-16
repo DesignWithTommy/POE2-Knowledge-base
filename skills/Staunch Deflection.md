@@ -9,11 +9,7 @@ Stats: Deflected Hits cannot inflict Bleeding on you / Deflected Hits cannot inf
 Staunch Deflection is a notable passive skill.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.3|
-* The Staunch Deflection Notable Passive Skill now additionally grants Gain Deflection Rating equal to 8% of Evasion Rating.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.5.3: The Staunch Deflection Notable Passive Skill now additionally grants Gain Deflection Rating equal to 8% of Evasion Rating.
+
+- 0.1.0: Introduced to the game.

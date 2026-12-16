@@ -7,8 +7,5 @@ categories: Ascendancy minor passive skills
 Skill Speed is a minor Ascendancy passive skill for the Deadeye, Pathfinder and Acolyte of Chayula that grants 4% increased Skill Speed.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

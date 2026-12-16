@@ -8,13 +8,6 @@ Stats: Ritual Altars spawn a Wildwood Wisp
 
 Between Two Worlds is a Notable Ritual Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Ritual}}
-{{Navbox Endgame}}
+- 0.1.0: Introduced to the game.

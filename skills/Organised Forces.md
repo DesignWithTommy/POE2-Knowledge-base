@@ -12,16 +12,9 @@ Organised Forces is a Notable Boss Atlas passive tree.
 It adds Irradiated to maps with Map Bosses, adding +1 to monster level for the entire map (not just the boss). It will have no effect on maps which are already irradiated.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.1|
-* The following Map Boss Atlas Passive Skills now require a Powerful Boss to be present in the Map: Beyond Reality, Crystal Realm, Directed Worship, Drawn To Light, Old Pirate's Trick, and Organised Forces.
-}}
-{{Version history table row|0.1.0e|
-* Fixed a bug where the stat granted by the Organized Forces Atlas Passive Notable was causing less Waystones to drop due to trying to upgrade them to a Tier that didn't exist.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.3.1: The following Map Boss Atlas Passive Skills now require a Powerful Boss to be present in the Map: Beyond Reality, Crystal Realm, Directed Worship, Drawn To Light, Old Pirate's Trick, and Organised Forces.
+
+- 0.1.0e: Fixed a bug where the stat granted by the Organized Forces Atlas Passive Notable was causing less Waystones to drop due to trying to upgrade them to a Tier that didn't exist.
+
+- 0.1.0: Introduced to the game.

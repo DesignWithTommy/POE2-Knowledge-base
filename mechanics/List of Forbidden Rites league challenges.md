@@ -6,34 +6,30 @@ categories: Challenges
 
 The Forbidden Rites event launched on September 4, 2026 and includes 8 optional challenges. Completing them awards the following microtransactions.
 
-{{TOC right}}
 ## Rewards
-{| class="wikitable" style="text-align: center;"
-|-
-! Challenges !! Reward
-|-
+
+| Challenges !! Reward
+
 | 1 || Forbidden Rites Challenger Trophy
-|-
+
 | 2 || Locust Footprints Effect
 Forbidden Rites Challenger Trophy
-|-
+
 | 3 || Forbidden Rites Challenger Trophy
-|-
+
 | 4 || Locust Swarm Finisher Effect
 Forbidden Rites Challenger Trophy
-|-
+
 | 5 || Forbidden Rites Challenger Trophy
-|-
+
 | 6 || Wildwood Guardian Pet
 Forbidden Rites Challenger Trophy
-|-
+
 | 7 || Forbidden Rites Challenger Trophy
-|-
+
 | 8 || Wildwood Affliction Level-up Effect
 Forbidden Rites Challenger Trophy
-|}
 
-## Challenges
 ### The Riteseeker
 Banish each Rite by completing Rituals in the Campaign
 

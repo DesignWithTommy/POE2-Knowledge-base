@@ -8,13 +8,6 @@ Stats: Rituals contain an additional pack of Wildwood Monsters
 
 From the Mists is a Notable Ritual Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Ritual}}
-{{Navbox Endgame}}
+- 0.1.0: Introduced to the game.

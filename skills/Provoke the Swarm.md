@@ -8,13 +8,6 @@ Stats: Ailith gains skills which can summon additional Breach Monsters / 25% inc
 
 Provoke the Swarm is a Notable Breach Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Breach}}
-{{Navbox Endgame}}
+- 0.5.0: Introduced to the game.

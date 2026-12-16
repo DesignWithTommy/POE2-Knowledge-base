@@ -9,8 +9,5 @@ Ignagduk's Harvest is a buff which is granted by completing the Flameskin Ritual
 The buff only applies while in the area. If the area is reset it can be repeated.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

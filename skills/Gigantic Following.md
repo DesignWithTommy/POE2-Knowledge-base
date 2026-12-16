@@ -16,10 +16,5 @@ Gigantic Following is a notable passive skill that makes all of your minions Gig
 Gigantic Following is located in the top side of the passive skill tree, slightly to the left.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.3.0: Introduced to the game.

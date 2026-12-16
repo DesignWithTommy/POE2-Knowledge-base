@@ -4,9 +4,9 @@ last_edit: 2026-12-06T23:40:09Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Pages with broken keywords, Pages with script errors, Resources, Upcoming content
 
-{{New content|1.0.0}}
-{{Keyword infobox|Darkness}}
-{{Hatnote|Not to be confused with Darkness used by Embrace the Darkness.}}
+1.0.0
+Darkness
+Not to be confused with Darkness used by Embrace the Darkness.
 
 Darkness is a resource that is related to Stealth. Ambushing attacks out of stealth will consume all Darkness to give the skill more damage.
 
@@ -18,8 +18,5 @@ The amount of Darkness you currently have can be seen as a dark green bar next t
 Darkness and Rage share the same resource maximum; if the maximum is full of both Darkness and Rage, gaining additional Darkness will simultaneously cause loss of Rage at an equivalent rate, or vice versa.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: Introduced to the game.

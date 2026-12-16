@@ -9,8 +9,5 @@ Stats: 4% increased Magnitude of Unholy Might Buffs you grant per 100 maximum Ma
 Blackened Heart is a notable Ascendancy passive skill for the Lich that increases the effect of your Unholy Might buff based on your maximum mana.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Introduced to the game.

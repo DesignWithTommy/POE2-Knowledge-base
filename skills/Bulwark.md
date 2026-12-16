@@ -8,13 +8,9 @@ Stats: Dodge Roll cannot Avoid Damage / Take 30% less Damage from Hits while Dod
 
 Bulwark is a keystone passive skill that alters the player's dodge roll to prevent it from being able to avoid attacks it normally would and cause it to make you take less damage from hits during the dodge roll instead.
 
-## Mechanics
 ## Location
 Bulwark is located on the bottom left side of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

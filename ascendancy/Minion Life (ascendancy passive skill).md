@@ -7,8 +7,5 @@ categories: Ascendancy minor passive skills
 Minion Life is a minor Ascendancy passive skill for the Infernalist that grants 12% increased maximum Life to Minions.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

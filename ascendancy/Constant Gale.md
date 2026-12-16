@@ -8,10 +8,6 @@ Stats: You have Arcane Surge
 
 Constant Gale is a notable Ascendancy passive skill for the Stormweaver that permanently grants you the Arcane Surge buff.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

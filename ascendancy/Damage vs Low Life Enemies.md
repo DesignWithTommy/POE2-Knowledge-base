@@ -7,8 +7,5 @@ categories: Ascendancy minor passive skills
 Damage vs Low Life Enemies is a minor Ascendancy passive skill for the Witchhunter that grants 35% increased Damage with Hits against Enemies that are on Low Life.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

@@ -6,11 +6,8 @@ categories: Notable passive skills, Paths Not Taken passive skills
 
 Stats: Spells Cast by Totems have 6% increased Cast Speed / Attacks used by Totems have 6% increased Attack Speed / 40% increased Totem Placement speed
 
-Rustle of the Leaves is a notable passive skill. It is normally hidden and can only be allocated if the character has allocated the Oracle's {{psl|The Unseen Path}}.
+Rustle of the Leaves is a notable passive skill. It is normally hidden and can only be allocated if the character has allocated the Oracle's The Unseen Path.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

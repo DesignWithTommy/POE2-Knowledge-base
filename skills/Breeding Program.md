@@ -6,15 +6,8 @@ categories: Atlas keystone passive skills, Breach
 
 Stats: 100% increased chance to find selected Wombgifts / Lavish Wombgifts / Ornate Wombgifts / Banded Wombgifts / Signet Wombgifts
 
-Breeding Program is a Keystone Breach Atlas passive skill. Once allocated, the player can select one of the following options: {{psl|Breeding Program: Lavish Fruit}}, {{psl|Breeding Program: Ornate Fruit}}, {{psl|Breeding Program: Banded Fruit}}, or {{psl|Breeding Program: Signet Fruit}}.
+Breeding Program is a Keystone Breach Atlas passive skill. Once allocated, the player can select one of the following options: Breeding Program: Lavish Fruit, Breeding Program: Ornate Fruit, Breeding Program: Banded Fruit, or Breeding Program: Signet Fruit.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Breach}}
-{{Navbox Endgame}}
+- 0.5.0: Introduced to the game.

@@ -8,13 +8,9 @@ Stats: (not in wiki data)
 
 Trarthan Ingenuity is a keystone passive skill that lets you use Grenade skills with any Martial weapon while additionally needing Mana flask charges.
 
-## Mechanics
 ## Location
 Trarthan Ingenuity is located to the south-east of the Duelist/Mercenary starting location
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: Introduced to the game.

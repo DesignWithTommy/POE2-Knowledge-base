@@ -18,13 +18,7 @@ This passive synergises with Spires of the Precursors, which adds Ancient Modifi
 Requires completion of the Burning Monolith and applies to areas of level 75 or higher.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Reworked to spread Ancient Modifiers instead of increasing the quantity of Tablets found.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 1.0.0: Reworked to spread Ancient Modifiers instead of increasing the quantity of Tablets found.
+
+- 0.1.0: Introduced to the game.

@@ -9,11 +9,7 @@ Stats: 20% of Damage from Hits is taken from your nearest Totem's Life before yo
 Wooden Wall is a notable Ascendancy passive skill for the Warbringer that transfers 30% of the damage you would take from hits to your nearest totem, if you have one.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Now causes 30% of Damage from Hits is taken from your nearest Totem's Life before you (previously, 20%).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: Now causes 30% of Damage from Hits is taken from your nearest Totem's Life before you (previously, 20%).
+
+- 0.1.0: Introduced to the game.

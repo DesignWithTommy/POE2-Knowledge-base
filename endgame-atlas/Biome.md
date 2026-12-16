@@ -26,18 +26,9 @@ A Precursor Terraformer can change the biome of a map.
 
 ## Related atlas passive skills
 The following atlas passive skills are related to biomes:
-{{Query base passive skills
-|q_where=passive_skills.is_atlas_passive = true
-  AND (passive_skills.stat_text LIKE "%biome%")
-}}
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.1|
-* Maps now display their Biome when hovered in the Atlas UI.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
-{{Navbox Endgame}}
+
+- 0.1.1: Maps now display their Biome when hovered in the Atlas UI.
+
+- 0.1.0: Introduced to the game.

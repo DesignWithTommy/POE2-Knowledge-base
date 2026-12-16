@@ -9,8 +9,5 @@ Stats: Ignites you inflict deal Damage 18% faster
 Arsonist is a notable passive skill.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

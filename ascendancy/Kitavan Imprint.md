@@ -11,9 +11,5 @@ Kitavan Imprint is a notable Ascendancy passive skill for the Smith of Kitava th
 This passive requires the Smith's Masterwork passive to allocate.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Each Notable connected to the Smith's Masterwork Notable now grants +200 to Armour in addition to its other bonuses.
-* Added Kitavan Imprint in place of Padded Plates, which causes your Body Armour to grant 60% increased Glory Generation.
-}}
-{{Version history table end}}
+
+- 0.4.0: Each Notable connected to the Smith's Masterwork Notable now grants +200 to Armour in addition to its other bonuses.; Added Kitavan Imprint in place of Padded Plates, which causes your Body Armour to grant 60% increased Glory Generation.

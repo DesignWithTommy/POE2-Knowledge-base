@@ -13,5 +13,3 @@ The designated Global Chat Channel is #1618.
 ## List of projects
 * Ritual price tier (ongoing)
 * Item Rarity science
-
-{{sister|poewiki=Prohibited Library (forum)}}

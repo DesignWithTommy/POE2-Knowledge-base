@@ -8,28 +8,7 @@ Buff is a gem tag. Skills with the Buff gem tag grant a beneficial effect to the
 
 ## Related skills
 The following skills have the Buff gem tag:
-{{Skill table
-|where = items.class_id IN ("Active Skill Gem", "Meta Skill Gem") AND NOT (skill_gems.gem_tags HOLDS "Buff" AND skill_gems.gem_tags HOLDS "Persistent")
-  AND (skill_gems.gem_tags HOLDS "Buff")
-}}
-
-### Persistent skills
-{{Skill table
-|where = items.class_id IN ("Active Skill Gem", "Meta Skill Gem") AND (skill_gems.gem_tags HOLDS "Buff" AND skill_gems.gem_tags HOLDS "Persistent")
-  AND (skill_gems.gem_tags HOLDS "Buff")
-}}
-
-## Support gems
-{{Skill table
-|where = items.class_id IN ("Support Skill Gem")
-  AND (skill_gems.gem_tags HOLDS "Buff")
-}}
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Skills}}
+- 0.1.0: Introduced to the game.

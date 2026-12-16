@@ -11,11 +11,7 @@ Adaptive Capability is a notable Ascendancy passive skill for the Gemling Legion
 Both the stat requirements of equipped skill/meta gems and the maximum number of support gems socketed for one colour will check your highest attribute.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0d|
-* Fixed a bug where you could be unable to upgrade Gems despite satisfying the Attribute Requirement by having the Adaptive Capability Gemling Legionnaire Ascendancy Passive Skill allocated.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0d: Fixed a bug where you could be unable to upgrade Gems despite satisfying the Attribute Requirement by having the Adaptive Capability Gemling Legionnaire Ascendancy Passive Skill allocated.
+
+- 0.1.0: Introduced to the game.

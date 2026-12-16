@@ -7,8 +7,3 @@ categories:
 Accessories are a type of equipment that can be equipped on your character. They do not have any inherent base stats and always have at least one implicit modifier.
 
 Amulets and rings are subcategorized as Jewellery, which can be given a quality stat using catalysts. Belts are not considered jewellery.
-
-{{Navbox Accessory}}
-{{Navbox Items}}
-
-{{sister|poewiki=Jewellery}}

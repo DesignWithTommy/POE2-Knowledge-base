@@ -5,7 +5,6 @@ categories: Lore
 
 Environmental lore are interactable locations found in the campaign which give information about the lore of Wraeclast. Many environmental lore items are voiced.
 
-## Act 1
 ### Proclamation
 Found in Clearfell Encampment
 
@@ -126,7 +125,6 @@ Twelve initiates have agreed to perform the Rite and become disciples. I’ve gi
 
 I hope to eventually return and see them alive... and fully starlit. But, if necessary, I will make certain that no one will ever return through that mirror.
 
-## Act 2
 ### Wayfarer's Stone
 Found in Vastiri Outskirts
 
@@ -196,9 +194,8 @@ Whatever foul curse he has placed upon these halls has sealed me here... Not so 
 
 I’m tired but... I must find my escape.
 
-## Act 3
 ### Oswald's Death Journal
-{{main|Oswald's Death Journal}}
+
 Found in Ziggurat Encampment
 
 ### Expedition Logbook
@@ -233,7 +230,6 @@ Found in Aggorat.
 
 Step forth, true believers, unto Atziri's graceful shadow. She alone will shade you from the pains and ills of this world. By her grace, and hers alone, shall you be given eternal life.
 
-## Act 4
 ### Captain's Log
 She called to me! I heard her voice! How could she have gotten here, when I left her in Middengard? It sounded like she was hurt, so I turned the ship toward this island, against the protests of the crew. The weather was clear, and the sea was calm... until we struck upon shoals we couldn't see. Soon after, the crews of other marooned ships came to greet us, smiling and embracing each of us in turn. My men screamed shouts of joy, but then turned to smile and embrace others. Overwhelming fear gripped me, but I could not say why. I ran. I had seen nothing wrong, but in my heart, I knew my crew was dead. Soon, I will join them.
 
@@ -422,7 +418,6 @@ I had my Knights gather some nearby island-men. They would noot speak. We kept t
 
 In the morning, all their throats had been slit. My Knights claim they saw nothing, but their eyes shine with fear. We must move on, empty-handed.
 
-## Other
 ### The Perfect Design
 Found in the Architect's Chamber in Atziri's Temple.
 
@@ -467,13 +462,11 @@ Found in Caer Tarth.
 I am the Mhacha. The kindness. The earth itself. I am the gift that surrounds and protects every Maji.
 
 ### The Word of the Dreamer
-{{main|poewiki:The Word of the Dreamer}}
+
 Found in the Monastery of the Keepers to the left. More entries will be added as you use the Genesis Tree.
 
 The contents of the book are exactly the same as the PoE1 version.
 
-## Removed
-### Interlude
 #### Order of the Red Thane
 Found in Scorched Farmlands.
 
@@ -661,10 +654,5 @@ We have one task, and one task alone: to survive with our dignity intact. It is 
 We must accept that our Now is not At Long Last, and we must bring stillness to the dream. As your new High Priest, alongside my sister, I will endeavour to bring calm to your minds, to bring numbness to the pains in our hearts. That is the greatest calling our Now has to offer.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.1.0: Introduced to the game.

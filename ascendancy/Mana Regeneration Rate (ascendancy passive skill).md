@@ -7,8 +7,5 @@ categories: Ascendancy minor passive skills
 Mana Regeneration Rate is a minor Ascendancy passive skill for the Stormweaver that grants 12% increased Mana Regeneration Rate.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Introduced to the game.

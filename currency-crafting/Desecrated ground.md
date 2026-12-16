@@ -11,8 +11,5 @@ Desecrated Ground is a detrimental ground effect that deals physical damage over
 * Various Abyssal monsters
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.3.0: Introduced to the game.

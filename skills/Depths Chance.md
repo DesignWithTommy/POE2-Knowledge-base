@@ -8,16 +8,8 @@ Stats: Abysses have 10% increased chance to lead to an Abyssal Depths
 
 Depths Chance is an Abyss Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0d|
-* Fixed Abyss Atlas Passive Skills that applied to Depths Chance were not applying to Boss Depths Chance.
-}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Abyss}}
-{{Navbox Endgame}}
+- 0.4.0d: Fixed Abyss Atlas Passive Skills that applied to Depths Chance were not applying to Boss Depths Chance.
+
+- 0.4.0: Introduced to the game.

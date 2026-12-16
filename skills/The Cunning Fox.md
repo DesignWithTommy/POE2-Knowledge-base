@@ -14,8 +14,5 @@ This includes Skills granted through Items and Ascendancies.
 The Cunning fox is located at the bottom right of the Skill Tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.3.0: Introduced to the game.

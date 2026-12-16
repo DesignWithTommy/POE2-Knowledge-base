@@ -8,13 +8,9 @@ Stats: (not in wiki data)
 
 Arcane Archery is a keystone passive skill that allows a wand to be equipped in the off-hand with a bow with reduced bonuses.
 
-## Mechanics
 ## Location
 Arcane Archery is located to the east of the Ranger/Huntress starting location.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: Introduced to the game.

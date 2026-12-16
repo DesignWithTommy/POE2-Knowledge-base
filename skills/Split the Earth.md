@@ -9,11 +9,7 @@ Stats: 10% chance for Mace Slam Skills you use yourself to cause an additional A
 Split the Earth is a notable passive skill.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* The Split the Earth Notable Passive Skill now has 10% chance for Mace Strike Skills you use yourself to cause Aftershocks, dealing the same damage to enemies within 1.8 metres (area previously not specified).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: The Split the Earth Notable Passive Skill now has 10% chance for Mace Strike Skills you use yourself to cause Aftershocks, dealing the same damage to enemies within 1.8 metres (area previously not specified).
+
+- 0.1.0: Introduced to the game.

@@ -9,8 +9,5 @@ Stats: 2% increased Reservation Efficiency of Skills per Idol in your Equipment 
 Idolatry is a notable Ascendancy passive skill for the Spirit Walker that grants increased reservation efficiency and companion damage per socketed idol on equipment, but applies an elemental resistance penalty per socketed non-idol augment.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.5.0: Introduced to the game.

@@ -4,17 +4,12 @@ last_edit: 2025-09-28T00:19:34Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 2 areas, Areas
 
-{{Query area infoboxes
-|where=areas.id="G2_2"
-|cats=yes
-}}
 Traitor's Passage is an area in Act 2. This area has a waypoint and is connected to The Ardura Caravan and The Halani Gates.
 
 Traitor's Passage is a winding cavern with two floors, separated by a large staircase of the Six Sisters.
 
 __TOC__
 
-## Points of interest
 ### Balbala, the Traitor
 [Boss Arena] Prison of the Disgraced: Balbala's arena can be found on the second floor behind a sealed door. She drops a Level 6 page=Uncut Skill Gem.
 
@@ -35,11 +30,11 @@ There is a Check Point next to it, making it easier to find. Drops a Level 6 pag
 * Decree of Imprisonment
 
 ## Quests
-* {{Ql|The Trail of Corruption (Act 2)|The Trail of Corruption|The Trail of Corruption Act 2}}: "Ascend Traitor's Passage to reach the top of the Gates"
-* {{Ql|Ascent to Power}} (optional) This quest is only granted after killing Balbala and picking up Balbala's Barya (a quest item) or a Djinn Barya.
+* The Trail of Corruption Act 2: "Ascend Traitor's Passage to reach the top of the Gates"
+* Ascent to Power (optional) This quest is only granted after killing Balbala and picking up Balbala's Barya (a quest item) or a Djinn Barya.
 
 ## Monsters
-* {{c|unique|Balbala, the Traitor}}
+* Balbala, the Traitor
 * Black Strider
 * Quake Golem
 * Risen Maraketh 
@@ -47,16 +42,8 @@ There is a Check Point next to it, making it easier to find. Drops a Level 6 pag
 * Vault Lurker 
 * Tombshrieker
 
-{{Area item drops|area_id=G2_2}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Cruel difficulty variant is removed from the game.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox World}}
+- 0.3.0: Cruel difficulty variant is removed from the game.
+
+- 0.1.0: Introduced to the game.

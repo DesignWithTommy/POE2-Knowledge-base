@@ -12,10 +12,5 @@ Unstable Energies is a Keystone Atlas passive skill.
 It causes your maps to have more Prefix or Suffix modifier effect.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.1.0: Introduced to the game.

@@ -4,7 +4,7 @@ last_edit: 2026-10-07T16:06:39Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Articles with unconfirmed statements, Breach, Encounters, Newly released content
 
-{{New content|0.5.0}}
+0.5.0
 
 The Genesis Tree is a type of crafting mechanic located in the Monastery of the Keepers. Using Hiveblood and wombgifts collected from Breach monsters, the Genesis Tree can birth items. The tree's wombs have a set of passive skills that can be allocated to modify the outcome of the crafts.
 
@@ -17,7 +17,7 @@ Each womb tree has 10 or 15 passive points that can be allocated to them, which 
 
 The Genesis Tree can generate exclusive item bases, as well as catalysts used to add quality to jewellery and jewels. It can also create rings and amulets with exclusive caster or minion explicit modifiers.
 
-All collected Hiveblood with automatically go to the Genesis Tree. The Genesis Tree can hold up to 100,000{{confirm}} Hiveblood.
+All collected Hiveblood with automatically go to the Genesis Tree. The Genesis Tree can hold up to 100,000 Hiveblood.
 
 Holding Ctrl while left clicking the "Use Wombgift" button will change the cursor to quick-use other wombgifts by left-clicking them.
 
@@ -34,75 +34,37 @@ Each of the four wombs has 10 or 15 passive points each that must be unlocked, s
 
 On the Breach Atlas Passive Tree, Diverse Control grants 2 points for each womb, Exquisite Design grants 5 points for the Amulet womb, and Growing Wealth grants 5 points for the Currency womb.
 
-## List of wombs
 ### Currency item womb
 Wombgift: Lavish Wombgift
 
 Exclusive items: Catalysts, Essence of the Breach, Altered Collarbone, Breach Splinter
-
-{{Query base passive skills
-|where=passive_skills.id LIKE "%BrequelTreeCurrency%"
-}}
 
 ### Ring womb
 Wombgift: Signet Wombgift
 
 Exclusive items: Breach Ring, Refined Breach Ring, Biostatic Ring, Vitalic Ring, Mnemonic Ring, Kinetic Ring, Oneiric Ring, Grasping Ring
 
-{{Query base passive skills
-|where=passive_skills.id LIKE "%BrequelTreeRing%"
-}}
-
 ### Amulet womb
 Wombgift: Ornate Wombgift
 
 Exclusive items: Lament Amulet, Portent Amulet, Absent Amulet
-
-{{Query base passive skills
-|where=passive_skills.id LIKE "%BrequelTreeAmulet%"
-}}
 
 ### Belt womb
 Wombgift: Banded Wombgift
 
 Exclusive items: Forking Belt, Stalking Belt, Invoking Belt, Sinew Belt
 
-{{Query base passive skills
-|where=passive_skills.id LIKE "%BrequelTreeBelt%"
-}}
-
 ### Breachstone
 Wombgift: Revelatory Wombgift
 
 Exclusive items: page=Breachstone
 
-## List of Genesis Tree exclusive modifiers
-{{Query spawnable modifiers
-|where= mods.domain = 1
-  AND mod_spawn_weights.tag LIKE "genesis_tree%"
-  AND mod_spawn_weights.value > 0
-|spawn_weights=1
-|generation_type=1
-|q_orderBy=mods.domain ASC, mods.generation_type ASC, mods.id ASC, mods.required_level ASC
-}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.3|
-* Improved the user experience when consuming Breach Fruits in large quantities. You can now Ctrl+Click the button that normally births a Wombgift to activate the cursor into a mode where you can rapidly click all the Wombgifts in your inventory and drop the items.
-}}
-{{Version history table row|0.5.2|
-* Added a new Necrotic Catalyst which adds quality that enhances Minion Modifiers on a Ring or Amulet. There is also a Refined Necrotic Catalyst, both of which are available through the Genesis Tree.
-}}
-{{Version history table row|0.5.1|
-* Additional Rares spawned when an Unstable Breach stabalises will now always spawn, regardless of if Vruun is going to spawn or not. Vruun will now spawn after all the rares are killed.
-* Breach Monster density now correctly increases the number of monsters in the Breach. This now stacks additively with Pack Size, relevant descriptions will be updated in a future patch.
-}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Breach}}
-{{Navbox Endgame}}
-{{sister|poewiki}}
+- 0.5.3: Improved the user experience when consuming Breach Fruits in large quantities. You can now Ctrl+Click the button that normally births a Wombgift to activate the cursor into a mode where you can rapidly click all the Wombgifts in your inventory and drop the items.
+
+- 0.5.2: Added a new Necrotic Catalyst which adds quality that enhances Minion Modifiers on a Ring or Amulet. There is also a Refined Necrotic Catalyst, both of which are available through the Genesis Tree.
+
+- 0.5.1: Additional Rares spawned when an Unstable Breach stabalises will now always spawn, regardless of if Vruun is going to spawn or not. Vruun will now spawn after all the rares are killed.; Breach Monster density now correctly increases the number of monsters in the Breach. This now stacks additively with Pack Size, relevant descriptions will be updated in a future patch.
+
+- 0.5.0: Introduced to the game.

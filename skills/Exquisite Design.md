@@ -8,19 +8,10 @@ Stats: The Genesis Tree has 5 extra passive points for the Amulet Womb
 
 Exquisite Design is a Notable Breach Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Renamed from Interdimensional Assault.
-}}
-{{Version history table row|0.2.0|
-* The Interdimensional Assault Atlas Notable Passive now has Breaches in your Maps have 10% increased Monster Density (previously 15%).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Breach}}
-{{Navbox Endgame}}
+- 0.5.0: Renamed from Interdimensional Assault.
+
+- 0.2.0: The Interdimensional Assault Atlas Notable Passive now has Breaches in your Maps have 10% increased Monster Density (previously 15%).
+
+- 0.1.0: Introduced to the game.

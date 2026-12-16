@@ -11,12 +11,7 @@ Colossal Capacity is a notable Ascendancy passive skill for the Titan that grant
 Items in the secondary inventory must be removed before unallocating this node.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.1|
-* (Hotfix 4) Fixed a bug where trading was not calculating the amount of free space correctly when using the Titan Inventory Expansion.
-* Fixed a bug where The Hooded One would not identify items stored in additional inventory slots granted by the Colossal Capacity Titan Ascendancy Passive Skill.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.1: (Hotfix 4) Fixed a bug where trading was not calculating the amount of free space correctly when using the Titan Inventory Expansion.; Fixed a bug where The Hooded One would not identify items stored in additional inventory slots granted by the Colossal Capacity Titan Ascendancy Passive Skill.
+
+- 0.1.0: Introduced to the game.

@@ -4,10 +4,6 @@ last_edit: 2026-07-12T10:21:59Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 1 areas, Areas, Articles with missing files
 
-{{Query area infoboxes
-|where=areas.id="ExpeditionSubArea_Kalguur_Act1"
-|cats=yes
-}}
 Lost Catacombs is an area in Act 1. This area is connected to The Grelwood.
 
 __TOC__
@@ -35,13 +31,6 @@ This area is similar in layout and tileset to the Grim Tangle. At the end of the
 * Unearthed Runecaster
 * Unearthed Zombie
 
-{{Area item drops|area_id=ExpeditionSubArea_Kalguur_Act1}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox World}}
+- 0.5.0: Introduced to the game.

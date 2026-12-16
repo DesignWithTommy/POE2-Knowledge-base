@@ -1,0 +1,28 @@
+# Spiked Club
+source: https://www.poe2wiki.net/wiki/Spiked_Club
+last_edit: 2026-12-15T23:39:40Z
+categories: Pages with script errors
+
+- name: Spiked Club
+- drop_level: 16
+- implicit1_text: 25% increased Melee Strike Range with this weapon
+- required_level: 16
+- required_strength: 31
+- critical_strike_chance: 5
+- attack_speed: 1.4
+- physical_damage_min: 15
+- physical_damage_max: 25
+- weapon_range: 1.3
+- release_version: 0.1.0
+- implicit1: MaceImplicitWeaponRange1
+
+Spiked Club is a one hand mace base type.
+
+## Legacy variants
+Spiked Club has a legacy variant.
+
+## Version history
+
+- 1.0.0: Adjusted the Attack Speed, Critical Hit Chance and base Damage of many Martial Weapons. The Attack Speed and Critical Hit Chance changes are listed below, but the base Damage changes are far too numerous to list. If a Weapon has had an Attack Speed adjustment made, its base Damage has also received changes.; Smithing Hammer, Spiked Club, Brigand Mace, Jade Club, Calescent Hammer, Bandit Mace, Molten Hammer, Marauding Mace and Akoyan Club now have 1.4 Attacks per second (previously 1.45).; Spiked Club and Runeforged Spiked Club now have an Implicit Modifier, granting 25% increased Melee Strike Range with this weapon. Existing items are not affected by this change.
+
+- 0.1.0: Introduced to the game.

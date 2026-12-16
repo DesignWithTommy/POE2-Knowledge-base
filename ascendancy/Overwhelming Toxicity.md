@@ -9,15 +9,9 @@ Stats: Double the number of your Poisons that targets can be affected by at the 
 Overwhelming Toxicity is a notable Ascendancy passive skill for the Pathfinder that doubles the maximum number of poison stacks you can apply to an enemy, at the cost of less poison duration.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* The Overwhelming Toxicity Notable Passive Skill now grants 50% less Poison Duration (previously 35%).
-}}
-{{Version history table row|0.4.0|
-* Contagious Contamination has been Removed.
-** Overwhelming Toxicity no longer requires Contagious Contamination as a prerequisite.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.5.0: The Overwhelming Toxicity Notable Passive Skill now grants 50% less Poison Duration (previously 35%).
+
+- 0.4.0: Contagious Contamination has been Removed.; ; Overwhelming Toxicity no longer requires Contagious Contamination as a prerequisite.
+
+- 0.1.0: Introduced to the game.

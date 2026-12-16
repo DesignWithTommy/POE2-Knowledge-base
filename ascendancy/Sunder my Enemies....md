@@ -11,8 +11,5 @@ Sunder My Enemies... is a notable Ascendancy passive skill for the Invoker that 
 It does not take effect if the enemy resistance is negative, so there is no downside.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

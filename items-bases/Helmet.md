@@ -17,33 +17,8 @@ There are 6 main categories of helmets:
 ** "Crown" - Strength/Intelligence - Armour/Energy Shield
 ** "Mask" - Dexterity/Intelligence - Evasion/Energy Shield
 
-## List of helmets
-{{main|List of helmets}}
-{{:List of helmets}}
-
-### Unique helmets
-{{main|List of unique helmets}}
-
-## Related passive skills
-{{Query base passive skills
-|where=passive_skill_stats.id LIKE "%helmet%"
-}}
-
-### Ascendancy passive skills
-{{Query ascendancy passive skills
-|where=passive_skills.stat_text LIKE "%helmet%"
-}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* The Corrupted modifier on Helmets and Rings that provides 1-2% of Life Regenerated per Second can no longer roll. It has been replaced with a new Corrupted modifier that provides 1-2% increased Life Regeneration Rate.
-* Helmets can now only roll up to +125-149 to Maximum Mana.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Armours}}
-{{sister|poewiki}}
+- 0.2.0: The Corrupted modifier on Helmets and Rings that provides 1-2% of Life Regenerated per Second can no longer roll. It has been replaced with a new Corrupted modifier that provides 1-2% increased Life Regeneration Rate.; Helmets can now only roll up to +125-149 to Maximum Mana.
+
+- 0.1.0: Introduced to the game.

@@ -8,12 +8,6 @@ Stats: 37% chance when Corrupting Essence Monsters to Corrupt them an additional
 
 Harmonic Corruption is a Notable Atlas passive skill. 
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.2.0: Introduced to the game.

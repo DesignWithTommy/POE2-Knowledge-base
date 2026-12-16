@@ -8,12 +8,6 @@ Stats: Possessed Monsters have 25% chance to release Spirits on death / 25% incr
 
 Shining Trail is a Notable Atlas passive skill. 
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.2.0: Introduced to the game.

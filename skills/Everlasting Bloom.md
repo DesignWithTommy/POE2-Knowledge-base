@@ -6,11 +6,8 @@ categories: Notable passive skills, Paths Not Taken passive skills
 
 Stats: 30% increased Skill Effect Duration
 
-Everlasting Bloom is a notable passive skill. It is normally hidden and can only be allocated if the character has allocated the Oracle's {{psl|The Unseen Path}}.
+Everlasting Bloom is a notable passive skill. It is normally hidden and can only be allocated if the character has allocated the Oracle's The Unseen Path.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

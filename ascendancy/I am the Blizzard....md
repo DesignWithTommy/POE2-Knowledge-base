@@ -9,11 +9,7 @@ Stats: On Freezing Enemies create Chilled Ground / Gain 10% of Damage as Extra C
 I am the Blizzard... is a notable Ascendancy passive skill for the Invoker that grants extra cold damage and causes you to create chilled ground when you freeze an enemy.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Now grants Gain 15% of Damage as Extra Cold Damage (previously 10%).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: Now grants Gain 15% of Damage as Extra Cold Damage (previously 10%).
+
+- 0.1.0: Introduced to the game.

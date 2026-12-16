@@ -8,12 +8,6 @@ Stats: 33% chance for Shrine Worshippers to be Magic
 
 Mystic Guardians is a Notable Atlas passive tree.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.2.0: Introduced to the game.

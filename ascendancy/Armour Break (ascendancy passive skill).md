@@ -7,8 +7,5 @@ categories: Ascendancy minor passive skills
 Armour Break is a minor Ascendancy passive skill for the Warbringer that grants 25% increased Armour break.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

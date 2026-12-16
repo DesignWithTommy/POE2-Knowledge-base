@@ -22,12 +22,7 @@ The player is considered to be on Low Infernal Flame if they are at 35% of Maxim
 The player is considered to be on High Infernal Flame if they are at 65% of Maximum Infernal Flame or higher. Seething Body will give a buff when you are on High Infernal Flame.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* The Pyromantic Pact Ascendancy Passive Skill now causes 50% of Infernal Flame to be lost per second if none was gained in the past 2 seconds (previously 10%).
-* After allocating the Pyromantic Pact Ascendancy Passive Skill, you will now have at least 1 maximum Infernal Flame, even with 100% reduced maximum Mana.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: The Pyromantic Pact Ascendancy Passive Skill now causes 50% of Infernal Flame to be lost per second if none was gained in the past 2 seconds (previously 10%).; After allocating the Pyromantic Pact Ascendancy Passive Skill, you will now have at least 1 maximum Infernal Flame, even with 100% reduced maximum Mana.
+
+- 0.1.0: Introduced to the game.

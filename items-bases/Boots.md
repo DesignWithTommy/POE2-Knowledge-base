@@ -17,32 +17,8 @@ There are 6 main categories of boots:
 ** "Leggings" - Strength/Intelligence - Armour/Energy Shield
 ** "Shoes" - Dexterity/Intelligence - Evasion/Energy Shield
 
-## List of boots
-{{main|List of boots}}
-{{:List of boots}}
-
-### Unique boots
-{{main|List of unique boots}}
-
-## Related passive skills
-{{Query base passive skills
-|where=passive_skill_stats.id LIKE "%boots%"
-}}
-
-### Ascendancy passive skills
-{{Query ascendancy passive skills
-|where=passive_skills.stat_text LIKE "%boots%"
-}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Belts, Gloves, and Boots can now only roll up to +105-124 to Maximum Mana.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Armours}}
-{{sister|poewiki}}
+- 0.2.0: Belts, Gloves, and Boots can now only roll up to +105-124 to Maximum Mana.
+
+- 0.1.0: Introduced to the game.

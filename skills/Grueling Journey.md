@@ -8,12 +8,6 @@ Stats: 2% increased effect of Explicit Modifiers on your Waystones for each Expl
 
 Grueling Journey is a Notable Atlas passive skill. 
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.1.0: Introduced to the game.

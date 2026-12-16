@@ -4,34 +4,6 @@ last_edit: 2026-10-15T23:29:06Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Character classes
 
-{{Infocard
-| header = The Witch
-| 1= 
-| 2= 
-{{c|default|Gender:}} {{c|normal|F}}
-
-{{c|default|Strength:}} {{c|normal|7}}
-
-{{c|default|Dexterity:}} {{c|normal|7}}
-
-{{c|default|Intelligence:}} {{c|normal|15}}
-
-{{c|default|Weapon:}} {{c|normal|Occult Spells}}
-* Withered Wand
-* Rattling Sceptre
-* Unearth
-
-|3 = {{c|default|Ascendancies:}}
-
- Infernalist
-
- Blood Mage
-
- Lich
-
- Abyssal Lich
-
-}}
 I do not fear death. I am its master. Darkness and the dead are my weapons of war. My enemies will rot from the inside out, as my army of corpses tear them screaming limb from limb.
 
 The Witch is an intelligence-oriented class that specializes in minion and occult spells.
@@ -53,8 +25,6 @@ Witches also have access to these alternate Ascendancy classes:
 ## Lore
 The Witch a power seeker with a mysterious past. Her exact heritage is unknown, though she was born to a swamp coven, likely the Black Fen.
 
-## Dialogues
-### Entering locations
 #### Act 1
 * The Riverbank: I will not join the dead today.
 * Clearfell Encampment: Is this all that remains?
@@ -116,7 +86,6 @@ The Witch a power seeker with a mysterious past. Her exact heritage is unknown, 
 * The Ziggurat Refuge: So... alive after being hit in the face by the Cataclysm... I'd almost say I'm lucky.
 * The Temple of Chaos: I will seize the power of Chaos.
 
-### Boss defeated
 #### Act 1
 * The Bloated Miller: Impressive size but little acuity. Dismal.
 * Beira of the Rotten Pack: —
@@ -177,7 +146,6 @@ The Witch a power seeker with a mysterious past. Her exact heritage is unknown, 
 ** Absolute power.
 ** I've learned everything there is to know!
 
-### Miscellaneous
 #### Ascending
 * Power awaits me. As expected.
 * Blood Mage: Of my blood, they will see true power. And of my blood, they shall know true pain.
@@ -205,28 +173,15 @@ The Witch a power seeker with a mysterious past. Her exact heritage is unknown, 
 * I must keep calculating.
 
 ## Gameplay video
-{|
-{{#ev:youtube|vpzv8JkDOqI}}
-|
-{{#ev:youtube|82CGiyshJ0c}}
-|}
 
-## Gallery
+| ## Gallery
 File:Witch wanted poster.webp | The witch's wanted poster.
 File:Witch character class.jpg | 
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Added the new Abyssal Lich Alternate Ascendancy Class.{{undocumented}}
-}}
-{{Version history table row|0.2.0|
-* Added the new Lich Ascendancy Class for the Witch.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Characters}}
-{{sister|poewiki}}
+- 0.3.0: Added the new Abyssal Lich Alternate Ascendancy Class.
+
+- 0.2.0: Added the new Lich Ascendancy Class for the Witch.
+
+- 0.1.0: Introduced to the game.

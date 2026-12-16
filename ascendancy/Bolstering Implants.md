@@ -11,8 +11,5 @@ Bolstering Implants is a notable Ascendancy passive skill for the Gemling Legion
 This passive requires Implanted Gems to be allocated first. It is mutually exclusive with Neurological Implants and Motoric Implants.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* The Implanted Gems Ascendancy Passive Skill no longer provides +1 to level of all Skills. Instead, it now provides a choice between +2 to level of all Skills with a Strength requirement, +2 to level of all Skills with a Dexterity requirement, or +2 to level of all Skills with an Intelligence requirement.
-}}
-{{Version history table end}}
+
+- 0.2.0: The Implanted Gems Ascendancy Passive Skill no longer provides +1 to level of all Skills. Instead, it now provides a choice between +2 to level of all Skills with a Strength requirement, +2 to level of all Skills with a Dexterity requirement, or +2 to level of all Skills with an Intelligence requirement.

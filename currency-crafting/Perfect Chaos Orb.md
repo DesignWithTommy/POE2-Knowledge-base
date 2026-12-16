@@ -4,25 +4,15 @@ last_edit: 2025-09-12T04:04:37Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Base items, Currency items
 
-{{Item
-|rarity_id                               = normal
-|name                                    = Perfect Chaos Orb
-|class_id                                = StackableCurrency
-|size_x                                  = 1
-|size_y                                  = 1
-|drop_level                              = 79
-|tags                                    = currency, default
-|metadata_id                             = Metadata/Items/Currency/CurrencyRerollRare3
-|stack_size                              = 20
-|description                             = Removes a random modifier and augments a Rare item with a new random modifier
-|help_text                               = Right click this item then left click a rare item to apply it.
-|stack_size_currency_tab                 = 5000
-|crafting_mod_level_min                  = 50
-|inventory_icon                          = Chaos Orb
-|release_version                         = 0.3.0
-}}
+- name: Perfect Chaos Orb
+- drop_level: 79
+- stack_size: 20
+- description: Removes a random modifier and augments a Rare item with a new random modifier
+- stack_size_currency_tab: 5000
+- crafting_mod_level_min: 50
+- release_version: 0.3.0
 
-Perfect Chaos Orb is a currency item that removes a random modifier and adds a random modifier with minimum modifier level of 50 to a {{c|rare|rare}} item.
+Perfect Chaos Orb is a currency item that removes a random modifier and adds a random modifier with minimum modifier level of 50 to a rare item.
 
 ## Mechanics
 Minimum Modifier Level: Added random modifiers are at least this level or higher, except if a specific modifier type would be excluded entirely from being able to roll.
@@ -30,23 +20,11 @@ Minimum Modifier Level: Added random modifiers are at least this level or higher
 
 ## Related omens
 These omens can be used alongside a Perfect Chaos Orb:
-{{Drop enabled base item table
-|where = items.class_id = "omen" AND items.description LIKE "%Chaos Orb%"
-|large=1
-|description=1
-}}
-
-{{Item acquisition}}
 
 ## See also
 * Chaos Orb
 * Greater Chaos Orb
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Items}}
+- 0.3.0: Introduced to the game.

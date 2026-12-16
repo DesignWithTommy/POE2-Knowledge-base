@@ -8,13 +8,6 @@ Stats: Killing Vruun will allow you to return his Head to The Genesis Tree / to 
 
 Flesh Flower is a Notable Breach Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Breach}}
-{{Navbox Endgame}}
+- 0.5.0: Introduced to the game.

@@ -9,8 +9,5 @@ Stats: Gain additional maximum Life equal to 100% of the Item Energy Shield on E
 Crimson Power is a notable Ascendancy passive skill for the Blood Mage that grants maximum Life equal to the amount of maximum Energy Shield provided by the equipped Body Armour.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

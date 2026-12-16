@@ -9,8 +9,5 @@ Stats: Evasion Rating from Equipped Helmet, Gloves and Boots is doubled / Evasio
 Stalking Panther is a notable Ascendancy passive skill for the Amazon that doubles the amount of Evasion granted by your equipped helmet, gloves, and boots, but halve the amount of Evasion granted by your equipped body armour.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Introduced to the game.

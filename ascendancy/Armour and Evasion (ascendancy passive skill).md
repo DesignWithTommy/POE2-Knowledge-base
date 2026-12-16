@@ -7,8 +7,5 @@ categories: Ascendancy minor passive skills
 Armour and Evasion is a minor Ascendancy passive skill for the Witchhunter that grants 15% increased Armour and Evasion Rating.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

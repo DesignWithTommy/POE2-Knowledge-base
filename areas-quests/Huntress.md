@@ -4,32 +4,6 @@ last_edit: 2026-08-27T00:46:25Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Character classes
 
-{{Infocard
-| header = The Huntress
-| 1= 
-| 2= 
-{{c|default|Gender:}} {{c|normal|F}}
-
-{{c|default|Strength:}} {{c|normal|7}}
-
-{{c|default|Dexterity:}} {{c|normal|15}}
-
-{{c|default|Intelligence:}} {{c|normal|7}}
-
-{{c|default|Weapon:}} {{c|normal|Spear}}
-* Hardwood Spear
-* Leather Buckler
-* Whirling Slash
-
-|3 = {{c|default|Ascendancies:}}
-
- Amazon
-
- Spirit Walker
-
- Ritualist
-
-}}
 The Huntress is a dexterity-oriented class that specializes in agility and spear skills.
 
 __TOC__
@@ -47,8 +21,6 @@ The Huntress is an Azmeri who once lived among the Maji, a group of Azmeri who l
 
 Delwyn comes from the same village as the Huntress.
 
-## Dialogues
-### Entering locations
 #### Act 1
 * The Riverbank: That were a lucky break... so to speak...
 * Clearfell Encampment: What a sorry sight... Spirit, watch over this lot.
@@ -110,7 +82,6 @@ Delwyn comes from the same village as the Huntress.
 * The Ziggurat Refuge: Ugh, me head...
 * The Temple of Chaos: I know nowt o' this Chaos... but a fight's a fight.
 
-### Boss defeated
 #### Act 1
 * The Bloated Miller: At least your friend weren't here to see what you've become!
 * Beira of the Rotten Pack: —
@@ -170,7 +141,6 @@ Delwyn comes from the same village as the Huntress.
 ** I am the true might of the Azmeri!
 ** I am the Spirit's wrath made flesh!
 
-### Miscellaneous
 #### Full inventory
 * I'm bent double as is.
 * I've enough in me pack already.
@@ -199,14 +169,6 @@ Delwyn comes from the same village as the Huntress.
 * Time to change me ways.
 * Nowt wrong with a new approach.
 
-## Gameplay video
-{{#ev:youtube|-CnACIrCOkc}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Characters}}
+- 0.2.0: Introduced to the game.

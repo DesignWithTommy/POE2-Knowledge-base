@@ -13,10 +13,5 @@ This passive synergises with Precursor Influence, which can spread Ancient Modif
 The passive also increases the tower reveal radius by 33%, resulting in approximately 77% more revealed area.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 1.0.0: Introduced to the game.

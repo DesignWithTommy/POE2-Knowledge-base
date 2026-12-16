@@ -8,13 +8,6 @@ Stats: 5% chance on completing Abysses in your Maps for a nearby map to be Overr
 
 Stir the Swarm is a Notable Abyss Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Abyss}}
-{{Navbox Endgame}}
+- 0.4.0: Introduced to the game.

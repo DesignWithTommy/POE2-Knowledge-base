@@ -8,19 +8,10 @@ Stats: Completing Breaches has a 10% chance to add a Hive to a nearby map
 
 Reactive Hiveseeding is a Notable Breach Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Renamed from Grasping Hands.
-}}
-{{Version history table row|0.2.0|
-* The Grasping Hands Atlas Notable Passive now has 30% more Clasped Hands (previously 50%) and Clasped Hands in your Maps have 20% chance to be guarded by a pack of Magic monsters (previously 25%).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Breach}}
-{{Navbox Endgame}}
+- 0.5.0: Renamed from Grasping Hands.
+
+- 0.2.0: The Grasping Hands Atlas Notable Passive now has 30% more Clasped Hands (previously 50%) and Clasped Hands in your Maps have 20% chance to be guarded by a pack of Magic monsters (previously 25%).
+
+- 0.1.0: Introduced to the game.

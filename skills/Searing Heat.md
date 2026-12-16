@@ -9,11 +9,7 @@ Stats: 100% increased Flammability Magnitude / Ignites you inflict deal Damage 1
 Searing Heat is a notable passive skill.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0b|
-* The Searing Heat Notable Passive Skill now provides 10% faster Ignites instead of 8% reduced Skill Effect Duration.
-}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0b: The Searing Heat Notable Passive Skill now provides 10% faster Ignites instead of 8% reduced Skill Effect Duration.
+
+- 0.4.0: Introduced to the game.

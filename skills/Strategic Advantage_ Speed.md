@@ -8,13 +8,6 @@ Stats: Explosives only wait for 50% of Monsters to be slain before continuing
 
 Strategic Advantage: Speed is an Expedition Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.4|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Expedition}}
-{{Navbox Endgame}}
+- 0.5.4: Introduced to the game.

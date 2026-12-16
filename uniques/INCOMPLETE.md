@@ -11,7 +11,7 @@ __TOC__
 ## Mechanics
 INCOMPLETE are templates of unique items for weapon item classes that were unreleased during Early Access; specifically swords, axes, flails, daggers, traps, and formerly spears. 
 
-All INCOMPLETEs lacked explicit modifiers (though they had implicit modifiers when relevant to their base type). They all had the flavour text {{c|unique|Coming soon}}. INCOMPLETEs obtained from the Trial of Chaos always dropped corrupted.
+All INCOMPLETEs lacked explicit modifiers (though they had implicit modifiers when relevant to their base type). They all had the flavour text Coming soon. INCOMPLETEs obtained from the Trial of Chaos always dropped corrupted.
 
 In most cases, INCOMPLETEs have the same 2D and 3D art as their basetypes. With the release of Dawn of the Hunt, INCOMPLETE spears retroactively obtained new 2D/3D art and flavour text, but did not gain their corresponding official uniques' current explicit modifiers.
 
@@ -27,90 +27,83 @@ Historically, they could be obtained from the following sources:
 * 0.5.0 to 0.5.5: As a reward from Expedition unique item chests.
 
 ## Earliest documented public appearances
-{| class="wikitable sortable"
-|+ List of documented INCOMPLETEs
-|-
-! Official unique !! Base type !! data-sort-type="date"| Discovery/listing date
-|-
+
+| + List of documented INCOMPLETEs
+
+| Official unique !! Base type !! data-sort-type="date"| Discovery/listing date
+
 | || Clamping Trap || Dec 8, 2024
-|-
+
 | || Iron Greatsword || Dec 16, 2024
-|-
+
 | || Rippled Greatsword || Dec 17, 2024
-|-
+
 | || Bandit Hatchet || Dec 18, 2024
-|-
+
 | || Elegant Glaive || Dec 18, 2024
-|-
+
 | || Vampiric Blade || Dec 18, 2024
-|-
+
 | || Charred Shortsword || Dec 18, 2024
-|-
+
 | || Crone Knife || Dec 18, 2024
-|-
+
 | || Bladed Trap || Dec 18, 2024
-|-
+
 | Tyranny's Grip || Ironhead Spear || Dec 19, 2024
-|-
+
 | || Broad Greatsword || Dec 19, 2024
-|-
+
 | || Chain Flail || Dec 19, 2024
-|-
+
 | || Broadsword || Dec 19, 2024
-|-
+
 | || Arched Greataxe || Dec 20, 2024
-|-
+
 | || Hook Axe || Dec 20, 2024
-|-
+
 | || Bearded Axe || Dec 20, 2024
-|-
+
 | || Urn Trap || Dec 20, 2024
-|-
+
 | || Dull Hatchet || Dec 20, 2024
-|-
+
 | || Crescent Axe || Dec 20, 2024
-|-
+
 | || Splitting Greataxe || Dec 20, 2024
-|-
+
 | || Light Halberd || Dec 20, 2024
-|-
+
 | || Moon Dagger || Dec 20, 2024
-|-
+
 | || Holy Flail || Dec 21, 2024
-|-
+
 | || Corroded Longsword || Dec 21, 2024
-|-
+
 | Daevata's Wind || War Spear || Dec 21, 2024
-|-
+
 | || Simple Dagger || Dec 22, 2024
-|-
+
 | || Skinning Knife || Dec 22, 2024
-|-
+
 | || Executioner Greataxe || Dec 23, 2024
-|-
+
 | || Twin Flail || Dec 24, 2024
-|-
+
 | Chainsting || Hunting Spear || Dec 25, 2024
-|-
+
 | || Splintered Flail || Dec 26, 2024
-|-
+
 | || Extended Cleaver || Dec 26, 2024
-|-
+
 | || Blessed Claymore || Dec 29, 2024
-|-
+
 | || Iron Flail || Jan 2, 2025
-|}
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.5|
-* Fixed a bug where some Unique Swords, Axes and Daggers were able to drop from Expedition Unique Chests.
-}}
-{{Version history table row|0.1.1|
-* Fixed a bug where incomplete unique items could be obtained.
-}}
-{{Version history table row|0.1.0e|rel=before|
-* Introduced to the game.
-}}
-{{Version history table end}}
-{{Navbox Unique Items}}
+
+- 0.5.5: Fixed a bug where some Unique Swords, Axes and Daggers were able to drop from Expedition Unique Chests.
+
+- 0.1.1: Fixed a bug where incomplete unique items could be obtained.
+
+- 0.1.0e: Introduced to the game.

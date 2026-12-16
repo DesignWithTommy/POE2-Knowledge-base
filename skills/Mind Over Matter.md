@@ -22,10 +22,5 @@ In the Trial of the Sekhemas, Mind over Matter will cause the player's maximum m
 Mind Over Matter is located on the top left side of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.1.0: Introduced to the game.

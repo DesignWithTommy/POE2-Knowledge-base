@@ -9,20 +9,13 @@ Stats: 30% less Movement Speed Penalty from using Skills while moving / Cannot b
 Running Assault is a notable Ascendancy passive skill for the Pathfinder that lessens the penalty to movement speed while using skills, such as while firing a bow, and prevents the user from becoming Heavy Stunned if they get hit while sprinting.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Now grants 40% less Movement Speed Penalty from using Skills while moving (previously 30%).
-}}
-{{Version history table row|0.5.0|
-* The Running Assault Notable Passive Skill now grants 30% less Movement Speed Penalty from using Skills while moving (previously 50%).
-}}
-{{Version history table row|0.4.0|
-* Running Assault now also grants Cannot be Heavy Stunned while Sprinting.
-}}
-{{Version history table row|0.1.0|
-* The Running Assault Ascendancy Passive Skill now grants 50% less Movement Speed penalty from using Skills while moving (previously 30%).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: Now grants 40% less Movement Speed Penalty from using Skills while moving (previously 30%).
+
+- 0.5.0: The Running Assault Notable Passive Skill now grants 30% less Movement Speed Penalty from using Skills while moving (previously 50%).
+
+- 0.4.0: Running Assault now also grants Cannot be Heavy Stunned while Sprinting.
+
+- 0.1.0: The Running Assault Ascendancy Passive Skill now grants 50% less Movement Speed penalty from using Skills while moving (previously 30%).
+
+- 0.1.0: Introduced to the game.

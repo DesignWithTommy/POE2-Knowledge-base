@@ -3,26 +3,21 @@ source: https://www.poe2wiki.net/wiki/Makoru
 last_edit: 2026-12-16T02:51:23Z
 categories: Act 4 NPCs
 
-{{NPC
-|portrait     = Makoru portrait.png
-|name         = Makoru
-|fullname     = 
-|area1        = Kingsmarch
-|area2        = Ruins of Kingsmarch
-|function     = Takes the player to islands
-|quest1       = 
-|image        = Makoru NPC screenshot.jpg
-}}
+- portrait: Makoru portrait.png
+- name: Makoru
+- area1: Kingsmarch
+- area2: Ruins of Kingsmarch
+- function: Takes the player to islands
+- image: Makoru NPC screenshot.jpg
 
 Makoru is a NPC in Act 4. She will take you to the various islands of Act 4.
 
-## Dialogue
 ### Career
-Makoru: {{Quote|I'm a freshly-minted captain, but not new to these waters.
+Makoru: I'm a freshly-minted captain, but not new to these waters.
 
 I joined the Trade Guild as a deckhand after I ran away from home. I then worked my way up ever since.
 
-I finally took the Captain's Challenge not too long ago. and now, I'm the first Karui captain on a Kalguuran ship!}}
+I finally took the Captain's Challenge not too long ago. and now, I'm the first Karui captain on a Kalguuran ship!
 
 Player: 
 (Warrior): What a story. Good for you.
@@ -45,15 +40,10 @@ Player:
 
 (Shadow): That's a good thing, I assume.
 
-Makoru: {{Quote| Now I've just got to get out there and make a name for myself. I've put a lot on the line to get to where I am.
+Makoru: Now I've just got to get out there and make a name for myself. I've put a lot on the line to get to where I am.
 
-Who knows? Maybe we'll achieve great things together.}}
+Who knows? Maybe we'll achieve great things together.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox NPCs}}
+- 0.3.0: Introduced to the game.

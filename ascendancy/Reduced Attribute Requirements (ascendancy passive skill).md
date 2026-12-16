@@ -9,8 +9,5 @@ Stats: +5 to all Attributes
 Reduced Attribute Requirements is a minor Ascendancy passive skill for the Gemling Legionnaire that grants 4% reduced Attribute requirements for Equipment and Skill Gems.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

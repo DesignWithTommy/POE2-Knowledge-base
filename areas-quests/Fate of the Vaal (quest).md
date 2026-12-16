@@ -4,17 +4,15 @@ last_edit: 2026-01-05T14:09:49Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 4 quests, Fate of the Vaal, Quests
 
-{{Quest
-|name = Fate of the Vaal
-|required = no
-|start = Summon Alva and Doryani at the Vaal Ruins
-|objective = Locate the Royal Architect and Atziri
-|boss = Atziri, the Red Queen
-|boss_image = Atziri corrupted cinematic.jpg
-|completion = Defeat Atziri and open her Vault
-|act = 4
-}}
-{{about|the quest|the encounter|Atziri's Temple}}
+- name: Fate of the Vaal
+- required: no
+- start: Summon Alva and Doryani at the Vaal Ruins
+- objective: Locate the Royal Architect and Atziri
+- boss: Atziri, the Red Queen
+- completion: Defeat Atziri and open her Vault
+- act: 4
+
+Atziri's Temple
 
 Fate of the Vaal is a quest that is automatically obtained in Act 4 after unlocking Atziri's Temple and recruiting Doryani. It is exclusive to Fate of the Vaal league.
 
@@ -89,11 +87,5 @@ Return to Atziri's Vault and open her Vault.
 Quest Complete - You have defeated Atziri, the Red Queen... but you failed to stop the Vaal Cataclysm.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Quests}}
-{{Navbox Fate of the Vaal}}
+- 0.4.0: Introduced to the game.

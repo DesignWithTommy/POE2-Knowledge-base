@@ -14,8 +14,5 @@ The Life loss from prevented damage is not considered damage over time. Life Rec
 As recoup recovers over 8 seconds by default, at 50% recoup the life loss per second from Grasping Wounds gets negated entirely. With Pliable Flesh, recoup occurs over 6.4 seconds, lowering the amount of recoup required to  achieve this effect to 40%.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

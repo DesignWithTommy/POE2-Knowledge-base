@@ -9,12 +9,9 @@ Stats: Adapt to the highest Elemental Damage Type of each Hit you take / 10% les
 Reactive Growth is a notable Ascendancy passive skill for the Shaman that grants less elemental damage taken and grants the user a stack of Adaptation matching the most damaging element received from a hit, granting additional damage reduction against that element.
 
 ## Mechanics
-{{Keyword infobox|Adaptation}}
+Adaptation
 Adaptation can stack up to 3 times and has an infinite duration.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

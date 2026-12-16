@@ -14,24 +14,3 @@ All Kalguuran gems interact with Runic Ward in some way, such as by spending it 
 Kalguuran skill gems cannot be levelled up using uncut gems; instead, their levels can be upgraded using a Thaumaturgic Flux. 
 
 Otherwise, they are functionally identical with regular gems in terms of quality or corruption.
-
-## List of Kalguuran skill gems
-### Skills
-{{Skill table
-|where = items.class_id IN ("Active Skill Gem", "Meta Skill Gem") AND NOT (skill_gems.gem_tags HOLDS "Buff" AND skill_gems.gem_tags HOLDS "Persistent") AND items.tags HOLDS "Runeforged"
-
-}}
-### Persistent buffs
-{{Skill table
-|where = items.class_id IN ("Active Skill Gem", "Meta Skill Gem") AND (skill_gems.gem_tags HOLDS "Buff" AND skill_gems.gem_tags HOLDS "Persistent") AND items.tags HOLDS "Runeforged"
-}}
-
-## List of Kalguuran support gems
-{{Skill table
-|where = items.class_id IN ("Support Skill Gem") AND items.tags HOLDS "Runeforged"
-AND skill_gems.gem_tags HOLDS NOT "lineage"
-}}
-
-{{Navbox Skills}}
-{{Navbox Runes of Aldur}}
-{{Navbox Expedition}}

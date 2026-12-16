@@ -11,5 +11,3 @@ GGG is best known for their first title, Path of Exile, which officially release
 ## External links
 * [http://www.grindinggear.com Grinding Gear Games official website]
 * [http://www.pathofexile.com Path of Exile official website]
-
-{{sister|poe2wiki}}

@@ -4,23 +4,19 @@ last_edit: 2026-10-15T23:28:03Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 1 NPCs
 
-{{NPC
-|portrait = Renly portrait.png
-|name         = Renly
-|fullname     = 
-|area1        = Clearfell Encampment (Act 1)
-|function     = Vendor
-|quest1       = Reaching Clearfell
-|quest2       = Treacherous Ground
-|quest3       = Finding the Forge
-|image        = Renly NPC screenshot.jpg
-}}
+- portrait: Renly portrait.png
+- name: Renly
+- area1: Clearfell Encampment (Act 1)
+- function: Vendor
+- quest1: Reaching Clearfell
+- quest2: Treacherous Ground
+- quest3: Finding the Forge
+- image: Renly NPC screenshot.jpg
 
 Renly is an NPC that lives in the Clearfell Encampment in Act 1. He is the Warrior's adoptive father.
 
 As a vendor, he sells martial weapons and armours.
 
-## Dialogues
 ### Introduction (Warrior)
 Where've you been, lad? I've been worried sick! I looked for you everywhere, but when I couldn't find you...
 
@@ -118,11 +114,8 @@ Every time I listen to her songs, I know I have to try harder to defend this pla
 The Count's name will not be remembered in our songs. Hah! Good riddance.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.
+
 ## See also
 * Renly's Training, a passive skill node
-{{Navbox NPCs}}

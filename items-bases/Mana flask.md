@@ -11,25 +11,10 @@ __TOC__
 ## Mechanics
 Mana flask gain charges from killing monsters, using the Well, or activating a checkpoint, the same way charms do. Unequipping a flask will remove all charges on the flask.
 
-Mana flasks can only be {{c|normal|normal}}, {{c|magic|magic}} or {{c|unique|unique}}. There are no {{c|rare|rare}} mana flasks.
-
-## List of mana flasks
-{{main|List of mana flasks}}
-{{:List of mana flasks}}
-
-## List of unique mana flasks
-{{main|List of unique mana flasks}}
-{{:List of unique mana flasks}}
+Mana flasks can only be normal, magic or unique. There are no rare mana flasks.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0d|
-* Fixed a bug that prevented Orb of Chance being used on Life and Mana Flasks that had a non-boss drop Unique Flask on their base type.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Items}}
-{{Sister|poewiki}}
+- 0.4.0d: Fixed a bug that prevented Orb of Chance being used on Life and Mana Flasks that had a non-boss drop Unique Flask on their base type.
+
+- 0.1.0: Introduced to the game.

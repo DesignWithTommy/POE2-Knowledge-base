@@ -9,11 +9,7 @@ Stats: 25% chance on Shocking Enemies to created Shocked Ground / Gain 10% of Da
 I am the Thunder... is a notable Ascendancy passive skill for the Invoker that grants extra lightning damage and a chance to create shocked ground when you shock an enemy.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Now grants Gain 15% of Damage as Extra Lightning Damage (previously 10%).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: Now grants Gain 15% of Damage as Extra Lightning Damage (previously 10%).
+
+- 0.1.0: Introduced to the game.

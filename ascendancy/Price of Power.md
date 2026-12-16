@@ -14,14 +14,9 @@ Using a skill will always attempt to consume one power charge per skill use. If 
 Skills which already consume power charges are not affected by this passive.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-*Now specifies that it cannot add additional Power Charge consumption or add damage to Spells that already consume Power Charges, now stating Spells which do not already consume Power Charges consume a Power Charge if able to deal 40% more Damage. This is not a functional change.
-}}
-{{Version history table row|0.3.0|
-* The Price of Power Notable Passive Skill no longer grants Non-Channelling Spells consume a Power Charge if able to deal 25% more Damage. Instead, it now provides Spells consume a Power Charge if able to deal 40% more Damage.
-}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: Now specifies that it cannot add additional Power Charge consumption or add damage to Spells that already consume Power Charges, now stating Spells which do not already consume Power Charges consume a Power Charge if able to deal 40% more Damage. This is not a functional change.
+
+- 0.3.0: The Price of Power Notable Passive Skill no longer grants Non-Channelling Spells consume a Power Charge if able to deal 25% more Damage. Instead, it now provides Spells consume a Power Charge if able to deal 40% more Damage.
+
+- 0.2.0: Introduced to the game.

@@ -4,11 +4,11 @@ last_edit: 2026-06-18T18:25:51Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Articles with missing files, Damage, Pages with broken skill links
 
-{{distinguish|Damage taken as}}
-{{for|non-damage conversion|stat conversion}}
+Damage taken as
+stat conversion
 
-{{Keyword infobox|Conversion}}
-{{Keyword infobox|Gain}}
+Conversion
+Gain
 
 Damage conversion is a conversion mechanic that changes a portion of the damage type of a hit into another damage type. The converted damage is only affected by modifiers to their new damage type, and are not scaled through their original damage type. Damage conversions do not apply to damage over time. In general, conversion is a two step process - inherent conversion from skills gems apply first, then conversion from other sources like support gems, items, and the passive skill tree apply to the remainder; however, there are some additional caveats described below.
 
@@ -56,92 +56,12 @@ Gain conversion adds a value based on the total base value of relevant stats. Li
 Because conversion cannot be recursive, it is possible to gain a percentage of a certain damage type as extra damage of the same damage type. For example, Gain 20% of Damage as extra Fire Damage causes a base damage of 50 phys, 50 fire to become 50 phys, 70 fire.
 
 Example:
- If the character uses {{sl|Explosive Grenade}}, which has 80% of Physical damage to Fire, is wearing Blueflame Bracers, and gains 50% of Damage as extra Fire Damage from consuming Heat, and deals 100 physical damage, the skill conversion will make it deal 80 fire and 20 physical damage, then the extra fire damage would increase it to 130 fire and 20 physical, then Blueflame Bracers wlll convert all the fire damage to cold, resulting in 130 cold and 20 physical damage.
-
-## Skills
-### Regular conversion
-{{main|List of gems with regular damage conversion}}
-{{:List of gems with regular damage conversion }}
-
-### Gain conversion
-{{main|List of gems with gain damage conversion}}
-{{:List of gems with gain damage conversion}}
-
-## Base items
-### Base damage conversion
-{{Drop enabled base item table
-|where= items.stat_text LIKE "%of this Weapon's base Physical Damage Converted to %Damage (Hidden)%"
-|large=1
-|class=1
-|level=1
-|stat=1
-}}
-
-### Gain conversion
-{{Drop enabled base item table
-|where= items.description LIKE "%Gain%Damage%as%"
-|orderBy = items.drop_level, items.metadata_id
-|large=1
-|description=1
-}}
-
-## Unique items
-### Regular conversion
-{{Drop enabled unique item table
-|where= items.stat_text LIKE "%damage conver%"
-|large=1
-|base_item=1
-|class=1
-|level=1
-|stat=1
-}}
-
-### Gain conversion
-{{Drop enabled unique item table
-|where= items.stat_text LIKE "%gain%damage% as %"
-|large=1
-|base_item=1
-|class=1
-|level=1
-|stat=1
-}}
-
-## Passive skills
-{{Query base passive skills
-|where=
-  passive_skill_stats.id LIKE "%damage%convert%"
-OR passive_skills.stat_text LIKE "%damage%gain% as %"
-}}
-
-### Ascendancy passives
-{{Query ascendancy passive skills
-|where=
-  passive_skill_stats.id LIKE "%damage%convert%"
-OR passive_skills.stat_text LIKE "%as extra%damage%"
-}}
-
-### Keystones
-{{Query keystone passive skills
-|where=
-  passive_skills.stat_text LIKE "%damage%convert%"
-OR passive_skills.stat_text LIKE "%damage%gain% as %"
-}}
+ If the character uses Explosive Grenade, which has 80% of Physical damage to Fire, is wearing Blueflame Bracers, and gains 50% of Damage as extra Fire Damage from consuming Heat, and deals 100 physical damage, the skill conversion will make it deal 80 fire and 20 physical damage, then the extra fire damage would increase it to 130 fire and 20 physical, then Blueflame Bracers wlll convert all the fire damage to cold, resulting in 130 cold and 20 physical damage.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Fixed a bug where sources of less minimum or more maximum Physical Attack Damage, such as Heft Support or the Ryslatha's Coil Unique Belt, were not working correctly with damage conversion.
-}}
-{{Version history table row|0.1.1|rel=before|
-* Modifiers that cause you to "Gain #% of Damage as Extra X" now have the appropriate tag of the damage type gained. {{Undocumented}}
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-## References
-{{reflist|refs=
-}}
+- 0.2.0: Fixed a bug where sources of less minimum or more maximum Physical Attack Damage, such as Heft Support or the Ryslatha's Coil Unique Belt, were not working correctly with damage conversion.
 
-{{sister|poewiki=Damage conversion}}
+- 0.1.1: Modifiers that cause you to "Gain #% of Damage as Extra X" now have the appropriate tag of the damage type gained.
+
+- 0.1.0: Introduced to the game.

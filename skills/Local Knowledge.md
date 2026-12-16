@@ -18,10 +18,5 @@ It adds various effects to the different Biomes on the Atlas Map:
 * Grass Biome Maps have 40% increased chance to drop Socket Currency
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.1.0: Introduced to the game.

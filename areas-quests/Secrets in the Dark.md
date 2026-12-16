@@ -4,24 +4,22 @@ last_edit: 2026-12-08T00:04:27Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 1 quests, Quests
 
-{{Quest
-|name = Secrets in the Dark
-|required = yes
-|start = Talk to Una
-|objective = Release the Hooded One from the Tree of Souls
-|completion = Talk to Una
-|key_item = Runed Girdle
+- name: Secrets in the Dark
+- required: yes
+- start: Talk to Una
+- objective: Release the Hooded One from the Tree of Souls
+- completion: Talk to Una
+- key_item: Runed Girdle
 Runed Guard
 Runed Skull Cap
 Runed Spikes
-|act = 1
-}}
+- act: 1
+
 Secrets in The Dark is a quest in the act 1 areas The Grelwood and The Red Vale.
 
 ## Rewards
 Story progression.
 
-## Walkthrough
 ### Travel to the Grelwood
 Travel through Clearfell to the Grelwood and search for any clues about the night the Count took his men out there.
 
@@ -37,9 +35,9 @@ You have found the Tree of Souls. An ancient entity hangs upon it. Summon Una an
 
 * Summon Una and ask her about the entity in the Tree
 
-Una: {{Quote|This shade... Is it... still alive? Perhaps it can give us the answers we seek. Only the Count's sword has the power to bind souls to the Tree like this. We must free it somehow.}}
+Una: This shade... Is it... still alive? Perhaps it can give us the answers we seek. Only the Count's sword has the power to bind souls to the Tree like this. We must free it somehow.
 
-{{Quote|To release that being from the Tree of Souls we'll need more than simply cutting his rope... The ancient runes that imbue the count's blade created the binding, and only ancient runes can break it.}}
+To release that being from the Tree of Souls we'll need more than simply cutting his rope... The ancient runes that imbue the count's blade created the binding, and only ancient runes can break it.
 
 ### Find the Red Vale
 To release the Hooded One, you must find the 3 runes in the Red Vale. Look for the Red Vale in the Grelwood.
@@ -100,9 +98,9 @@ You have found the Runes of Power in the Red Vale. Take them to Renly for forgin
 
 * Travel to Clearfell Encampment
 
-Renly: {{Quote|Here are your spikes but... be cautious. They stayed warm after the forging no matter how many times I quenched them.}}
+Renly: Here are your spikes but... be cautious. They stayed warm after the forging no matter how many times I quenched them.
 
-{{Quote|I would ask what you need these for, but I'm putting my trust in you.}}
+I would ask what you need these for, but I'm putting my trust in you.
 
 Renly‎ offers you a Runed Spikes.
 
@@ -127,27 +125,22 @@ You have released a dark entity called the Hooded One from the Tree of Souls. Sp
 
 * Speak to Una about what you have just witnessed
 
-Una: {{Quote|He's unconscious, but he's breathing. Though... this wound... We should take him back to Clearfell. He may be the only one who knows what truly happened out here.}}
+Una: He's unconscious, but he's breathing. Though... this wound... We should take him back to Clearfell. He may be the only one who knows what truly happened out here.
 
 ### Meet Una in Clearfell
 You have released a dark entity called the Hooded One from the Tree of Souls. Return to Clearfell Encampment and speak to Una.
 
 * Return to Clearfell Encampment and speak to Una
 
-Una: {{Quote|The wound... It should be fatal, but somehow he clings to life... I fear it will not be long until his song ends. He will never heal while the count's binding still holds sway.}}
+Una: The wound... It should be fatal, but somehow he clings to life... I fear it will not be long until his song ends. He will never heal while the count's binding still holds sway.
 
-{{Quote|Only by a Count's hand can this binding be released. I know an old tale. One that speaks of a ring we might be able to recover, buried three centuries ago in our ancient graveyard... A count's signet ring, bearing his rune of Authority. But how to reach it in time...}}
+Only by a Count's hand can this binding be released. I know an old tale. One that speaks of a ring we might be able to recover, buried three centuries ago in our ancient graveyard... A count's signet ring, bearing his rune of Authority. But how to reach it in time...
 
-{{Quote|The Grim Tangle! The overgrown sinkholes and gullies that run beneath Ogham can lead you there. The path is dangerous but... go back to the Grelwood. Find the entrance. We shall see if the spirits of this land still have the will to see you through.}}
+The Grim Tangle! The overgrown sinkholes and gullies that run beneath Ogham can lead you there. The path is dangerous but... go back to the Grelwood. Find the entrance. We shall see if the spirits of this land still have the will to see you through.
 
 ### Quest Complete
 You have released a dark entity called the Hooded One from the Tree of Souls.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Quests}}
+- 0.1.0: Introduced to the game.

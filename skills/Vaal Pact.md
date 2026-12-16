@@ -17,16 +17,9 @@ Vaal Pact will cause all forms of life recovery besides life leech to not recove
 Vaal Pact is located on the bottom side of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.2|
-* Effects that prevent players from recovering Life, Mana or Energy Shield except in specific ways, such as Vaal Pact, Cat O' Nine Tails or Indigon, no longer prevent recovery caused by core game systems (including but not limited to: checkpoints, healing wells, levelling up). This also means that changing areas while you have one of these effects can no longer cause you to lose Life, Mana or Energy Shield. Effects that prevent all forms of recovery (such as Lich's Eternal Life) have not received this change.
-}}
-{{Version history table row|0.5.0|
-* The Vaal Pact Keystone Passive Skill now grants 50% more amount of Life Leeched, 67% less Life Leech speed, Cannot Recover Life other than from Leech, and Life Leech effects are not removed when Unreserved Life is Filled. It no longer provides Life Leech is Instant, or Cannot use Life Flasks.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.5.2: Effects that prevent players from recovering Life, Mana or Energy Shield except in specific ways, such as Vaal Pact, Cat O' Nine Tails or Indigon, no longer prevent recovery caused by core game systems (including but not limited to: checkpoints, healing wells, levelling up). This also means that changing areas while you have one of these effects can no longer cause you to lose Life, Mana or Energy Shield. Effects that prevent all forms of recovery (such as Lich's Eternal Life) have not received this change.
+
+- 0.5.0: The Vaal Pact Keystone Passive Skill now grants 50% more amount of Life Leeched, 67% less Life Leech speed, Cannot Recover Life other than from Leech, and Life Leech effects are not removed when Unreserved Life is Filled. It no longer provides Life Leech is Instant, or Cannot use Life Flasks.
+
+- 0.1.0: Introduced to the game.

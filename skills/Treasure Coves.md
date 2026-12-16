@@ -8,12 +8,6 @@ Stats: 20% increased amount of Rare Chests / 30% increased amount of Magic Chest
 
 Treasure Coves is a Notable Atlas passive skill. 
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.1.0: Introduced to the game.

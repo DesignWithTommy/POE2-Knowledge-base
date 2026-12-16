@@ -7,8 +7,5 @@ categories: Ascendancy minor passive skills
 Armour is a minor Ascendancy passive skill for the Titan and Warbringer that grants 20% increased Armour.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

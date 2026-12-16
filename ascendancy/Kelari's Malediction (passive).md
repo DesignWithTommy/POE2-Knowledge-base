@@ -11,11 +11,7 @@ Kelari's Malediction is a notable Ascendancy passive skill for the Disciple of V
 Barya of Kelari and its connected passive skills do not have preceding small passives, therefore only requiring a single passive each to allocate.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* The Kelari's Malediction Skill granted by the Kelari's Malediction Ascendancy Passive Skill no longer scales its beetle spawning frequency negatively with increased Skill Effect Duration. It instead now scales with Cooldown Recovery Speed.
-}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: The Kelari's Malediction Skill granted by the Kelari's Malediction Ascendancy Passive Skill no longer scales its beetle spawning frequency negatively with increased Skill Effect Duration. It instead now scales with Cooldown Recovery Speed.
+
+- 0.4.0: Introduced to the game.

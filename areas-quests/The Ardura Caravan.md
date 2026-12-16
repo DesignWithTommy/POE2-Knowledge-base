@@ -3,10 +3,6 @@ source: https://www.poe2wiki.net/wiki/The_Ardura_Caravan
 last_edit: 2026-12-14T00:42:21Z
 categories: Areas, Town areas
 
-{{Query area infoboxes
-|where=areas.id="G2_town"
-|cats=yes
-}}
 The Ardura Caravan is the town for Act 2 and allows movement to several areas within the Vastiri Desert.
 
 __TOC__
@@ -26,35 +22,24 @@ __TOC__
 * Desert Map - Allows for movement of the Caravan to new areas.
 
 ## Quests
-* {{Ql|The Trail of Corruption (Act 2)|The Trail of Corruption|The Trail of Corruption Act 2}}
-* {{Ql|A Theft of Ivory}}
-* {{Ql|The City of Seven Waters}}
-* {{Ql|A Crown of Stone}}
-* {{Ql|Ancient Vows}} (optional)
-* {{Ql|Ascent to Power}} (optional)
-* {{Ql|Tradition's Toll}} (optional)
+* The Trail of Corruption Act 2
+* A Theft of Ivory
+* The City of Seven Waters
+* A Crown of Stone
+* Ancient Vows (optional)
+* Ascent to Power (optional)
+* Tradition's Toll (optional)
 
 ## Shrine of Garukhan
 .]]
 
 After defeating Jamanra, the Abomination, a small area connected to the Ardura Caravan is unlocked. This area contains a shrine to Garukhan, the queen of the winds. Additionally, the Hooded One reveals his identity as Sin, and offers some information about his past history with Garukhan and Shakari.
 
-## Videos
-{{#ev:youtube|gVFrM13tBiQ|||OST: The Ardura Caravan (Early Access)}}
-
 ## Trivia
 After defeating Jamanra, the Abomination at the Dreadnought Vanguard, his decapitated head can be found attached to the front of the caravan.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* The Reforging Benches in towns have been repositioned to more optimal locations. The Stash and Guild Stashes have also been slightly spaced apart to reduce misclicking.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox World}}
+- 0.2.0: The Reforging Benches in towns have been repositioned to more optimal locations. The Stash and Guild Stashes have also been slightly spaced apart to reduce misclicking.
 
-{{DEFAULTSORT:Ardura Caravan, The}}
+- 0.1.0: Introduced to the game.

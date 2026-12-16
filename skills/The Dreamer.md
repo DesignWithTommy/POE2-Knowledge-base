@@ -4,24 +4,20 @@ last_edit: 2026-10-15T23:28:38Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Lore, Pages with broken skill links
 
-{{NPC
-|portrait     = The Dreamer portrait.png
-|name         = The Dreamer
-|fullname     = Chayula, the Belevolent Dreamer
+- portrait: The Dreamer portrait.png
+- name: The Dreamer
+- fullname: Chayula, the Belevolent Dreamer
 The One Who Dreamt
-|area1        = Monastery of the Keepers
-|area2        = 
-|function     = 
-|quest1       = Keepers of the Flame
-|image        = The Dreamer NPC screenshot.jpg
-}}
+- area1: Monastery of the Keepers
+- quest1: Keepers of the Flame
+- image: The Dreamer NPC screenshot.jpg
+
 The Dreamer is an NPC who is part of the Breach questline.
 
 After defeating It That Was Esh and It That Was Tul and retrieving the Breachlord Sac, you can enter a hidden area in the Monastery of the Keepers, where the Dreamer lies in wait.
 
-In addition, if you are playing as an Acolyte of Chayula, he will unlock a new notable for the Acolyte, {{psl|Archon of Chayula}}.
+In addition, if you are playing as an Acolyte of Chayula, he will unlock a new notable for the Acolyte, Archon of Chayula.
 
-## Dialogue
 ## Lore
 Chayula, also known as The Dreamer or The Benevolent Dreamer, is a Breachlord, a powerful otherworldly entity from the domain beyond reality. Though he was initially considered an antagonist alongside the other Breachlords during the events of Path of Exile, various lore introduced in Path of Exile 2 reveals he had aided humanity in the past.
 
@@ -42,25 +38,5 @@ Path of Exile II's version of Ailith has become somewhat aware of her nature, bu
 
 The Monk character is part of the same Order, sentenced to be hanged in Ogham due to his heretical beliefs on Ezomyte land. He had left the Monastery some time ago when he was having dreams that were casting doubt on his faith in the Dreamer. His ascension to the Acolyte of Chayula represents him uncovering the secrets of the Dreamer and embracing the knowledge. When playing as the Monk, upon awakening the Dreamer, he learns the horrible truth that he is a clone in the same way Ailith is and rejects the Dreamer. In his disappointment, the Dreamer kills the Monk and has a clone absorb his essence, who reawakens as the player Monk with his loyalty to the Dreamer intact.
 
-## Related items
-{{Item table
-|where= 
-items.name LIKE "%Palm of the%"
-OR items.name LIKE "%Chayula%"
-OR items.flavour_text LIKE "%Chayula%"
-OR items.flavour_text LIKE "%Dreamer%"
-|orderBy = items.class_id
-|level=1
-|stat=1
-|flavour_text=1
-}}
-
 ## See also
 * The Word of the Dreamer
-
-## References
-{{reflist}}
-
-{{Navbox NPCs}}
-
-{{sister|poewiki=The Dreamer (NPC)}}

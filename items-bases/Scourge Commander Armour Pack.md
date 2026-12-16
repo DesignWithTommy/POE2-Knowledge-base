@@ -12,19 +12,12 @@ The Scourge Commander Armour Pack is a discounted microtransaction package consi
 * Scourge Commander Boots
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* Re-enabled
-}}
-{{Version history table row|0.2.0|
-* (Hotfix 1) Temporarily disabled while we investigate a client crash.
-}}
-{{Version history table row|0.2.0|rel=before|
-* Ported to POE 2 from POE 1.
-}}
-{{Version history table end}}
+
+- 0.3.0: Re-enabled
+
+- 0.2.0: (Hotfix 1) Temporarily disabled while we investigate a client crash.
+
+- 0.2.0: Ported to POE 2 from POE 1.
 
 ## See also
 * Legion Commander Armour Pack
-
-{{sister|poewiki}}

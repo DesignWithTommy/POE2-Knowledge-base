@@ -9,8 +9,5 @@ Stats: Culling Strike
 Pitiless Killer is a notable Ascendancy passive skill for the Witchhunter that gives you Culling Strike on all your hits.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

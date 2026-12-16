@@ -7,8 +7,5 @@ categories: Ascendancy minor passive skills
 Strength is a minor Ascendancy passive skill for the Titan that grants 4% increased Strength.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

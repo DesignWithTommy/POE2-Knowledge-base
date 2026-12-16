@@ -14,11 +14,7 @@ This passive grants additional base critical hit chance equal to 25% of hit chan
 Due to how Accuracy calculations work, the maximum chance to hit you can have is 125% (+6.25% base critical hit chance).
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* The Critical Strike Notable no longer specifies it ignores Hobble on the target.
-}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.3.0: The Critical Strike Notable no longer specifies it ignores Hobble on the target.
+
+- 0.2.0: Introduced to the game.

@@ -8,17 +8,8 @@ Stats: (not in wiki data)
 
 Projectile Proximity Specialisation is a notable Ascendancy passive skill for the Deadeye that allows the player to allocate either Point Blank or Far Shot, which modifies projectile damage based on distance traveled.
 
-{| class="wikitable sortable" style="text-align: center;"
-! Skill !! class="unsortable" | Modifiers
-|-
-{{psl|id=AscendancyRanger1Notable2_2|format=tablerow}}
-|-
-{{psl|id=AscendancyRanger1Notable2_1|format=tablerow}}
-|}
+| Skill !! class="unsortable" | Modifiers
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

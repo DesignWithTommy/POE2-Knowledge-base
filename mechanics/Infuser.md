@@ -19,26 +19,8 @@ Each time an Infuser is used it will always add quality, then has a scaling chan
 
 An Infuser will never corrupt an item when used on an item with +0% bonus quality, providing one safe use of an Infuser on any compatible 20% quality item, resulting in an uncorrupted item with 21% to 22% quality (if randomly getting +2%). Odds are approximately +5% cumulative chance to corrupt per additional point of starting above 1%; from ~5% when used at 21% quality, scaling up to ~45% chance to corrupt when used at 29% quality.
 
-## List of infusers
-{{Drop enabled base item table
-|where = items.class_id = "StackableCurrency" AND items.name LIKE "Vaal%Infuser"
-|large=1
-|stack_size=1
-|description=1
-}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* There are now 4 types of Infusers, existing Vaal Infusers are now Vaal Armourer's Infusers, which can be applied to Armour.
-* All Infusers can only be used on items at or above 20% Quality.
-}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-## References
-{{reflist}}
+- 0.5.0: There are now 4 types of Infusers, existing Vaal Infusers are now Vaal Armourer's Infusers, which can be applied to Armour.; All Infusers can only be used on items at or above 20% Quality.
 
-{{Navbox Fate of the Vaal}}
+- 0.4.0: Introduced to the game.

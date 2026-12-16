@@ -12,8 +12,5 @@ Mystic Harvest is a notable Ascendancy passive skill for the Amazon that causes 
 This passive allows stats such as Leeches #% of Physical Damage as Life to also grant an equivalent amount of elemental damage leech. It has no further effect on generic sources of leech that already allow elemental damage to count towards the leech.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Introduced to the game.

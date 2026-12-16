@@ -4,246 +4,162 @@ last_edit: 2026-12-09T13:50:16Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Base items, Buff skill gems, Chaos skill gems, Conditional skill gems, Duration skill gems, Item tables without results
 
-{{Item
-|rarity_id                               = normal
-|name                                    = Mantra of Destruction
-|class_id                                = Active Skill Gem
-|size_x                                  = 1
-|size_y                                  = 1
-|tags                                    = gem, default
-|metadata_id                             = Metadata/Items/Gem/SkillGemMantraOfDestruction
-|help_text                               = Skills can be managed in the Skills Panel.
-|dexterity_percent                       = 50
-|intelligence_percent                    = 50
-|gem_tags                                = Buff, Chaos, Duration, Conditional
-|gem_tier                                = 9
-|skill_id                                = MantraOfDestructionPlayer
-|gem_description                         = Build Combo by successfully Striking Enemies with other skills. After reaching maximum Combo, use this skill to Empower your next Quarterstaff Attack, causing it to deal additional Chaos damage. Each kill with the Empowered Attack grants
+- name: Mantra of Destruction
+- dexterity_percent: 50
+- intelligence_percent: 50
+- gem_tags: Buff, Chaos, Duration, Conditional
+- gem_tier: 9
+- gem_description: Build Combo by successfully Striking Enemies with other skills. After reaching maximum Combo, use this skill to Empower your next Quarterstaff Attack, causing it to deal additional Chaos damage. Each kill with the Empowered Attack grants
 Purple Flames of Chayula for a duration.
-|active_skill_name                       = Mantra of Destruction
-|item_class_id_restriction               = Warstaff
-|equipment_requirement                   = Quarterstaff
-|cast_time                               = 0.6
-|static_cost_types                       = Mana
-|quality_type1_weight                    = 1
-|quality_type1_stat_text                 = Requires (0.05-1) fewer Combo to use
-|quality_type1_breakpoints               = 20.0
-|quality_type1_stat1_id                  = active_skill_required_number_of_combo_stacks
-|quality_type1_stat1_value               = -50
-|static_cost_amounts                     = 0
-|static_damage_multiplier                = 100
-|static_attack_speed_multiplier          = 100
-|static_duration                         = 8
-|static_stat1_id                         = base_deal_no_damage
-|static_stat1_value                      = 1
-|static_stat2_id                         = can_perform_skill_while_moving
-|static_stat2_value                      = 1
-|static_stat3_id                         = combo_only_stacks_from_hits_with_weapon_restriction
-|static_stat3_value                      = 1
-|static_stat4_id                         = mantra_of_destruction_purple_flame_all_damage_%_gained_as_chaos
-|static_stat4_value                      = 7
-|static_stat5_id                         = movement_speed_+%_final_while_performing_action
-|static_stat5_value                      = -70
-|static_stat6_id                         = movement_speed_acceleration_+%_per_second_while_performing_action
-|static_stat6_value                      = 160
-|static_stat7_id                         = movement_speed_while_performing_action_locked_duration_%
-|static_stat7_value                      = 50
-|static_stat8_id                         = skill_empowers_next_x_melee_attacks
-|static_stat8_value                      = 1
-|static_stat9_id                         = active_skill_required_number_of_combo_stacks
-|static_stat9_value                      = 8
-|static_stat10_id                        = quality_display_active_skill_required_number_of_combo_stacks_is_gem
-|static_stat10_value                     = 1
-|static_stat11_id                        = base_combo_stacks_decay_delay_ms
-|static_stat11_value                     = 8000
-|static_stat12_id                        = base_skill_effect_duration
-|static_stat12_value                     = 8000
-|static_stat13_id                        = base_secondary_skill_effect_duration
-|static_stat13_value                     = 20000
-|stat_text                               = Requires 8 Combo to use
+- active_skill_name: Mantra of Destruction
+- item_class_id_restriction: Warstaff
+- equipment_requirement: Quarterstaff
+- cast_time: 0.6
+- static_cost_types: Mana
+- quality_type1_stat_text: Requires (0.05-1) fewer Combo to use
+- quality_type1_breakpoints: 20.0
+- static_cost_amounts: 0
+- static_damage_multiplier: 100
+- static_attack_speed_multiplier: 100
+- static_duration: 8
+- stat_text: Requires 8 Combo to use
 This Skill loses Combo if it generates no Combo for 8 seconds
 Empowered Attack gains (50-69)% of Damage as Chaos
 Buff duration is up to 8 seconds, or until your next Attack
 Purple Flames of Chayula Duration is 20 seconds
-|level1                                  = 1
-|level1_level_requirement                = 0
-|level1_dexterity_requirement            = 0
-|level1_intelligence_requirement         = 0
-|level1_stat_text                        = Empowered Attack gains 50% of Damage as Chaos
-|level1_stat1_id                         = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level1_stat1_value                      = 50
-|level2                                  = 2
-|level2_level_requirement                = 3
-|level2_dexterity_requirement            = 0
-|level2_intelligence_requirement         = 0
-|level2_stat_text                        = Empowered Attack gains 51% of Damage as Chaos
-|level2_stat1_id                         = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level2_stat1_value                      = 51
-|level3                                  = 3
-|level3_level_requirement                = 6
-|level3_dexterity_requirement            = 9
-|level3_intelligence_requirement         = 9
-|level3_stat_text                        = Empowered Attack gains 52% of Damage as Chaos
-|level3_stat1_id                         = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level3_stat1_value                      = 52
-|level4                                  = 4
-|level4_level_requirement                = 10
-|level4_dexterity_requirement            = 13
-|level4_intelligence_requirement         = 13
-|level4_stat_text                        = Empowered Attack gains 53% of Damage as Chaos
-|level4_stat1_id                         = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level4_stat1_value                      = 53
-|level5                                  = 5
-|level5_level_requirement                = 14
-|level5_dexterity_requirement            = 17
-|level5_intelligence_requirement         = 17
-|level5_stat_text                        = Empowered Attack gains 54% of Damage as Chaos
-|level5_stat1_id                         = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level5_stat1_value                      = 54
-|level6                                  = 6
-|level6_level_requirement                = 18
-|level6_dexterity_requirement            = 20
-|level6_intelligence_requirement         = 20
-|level6_stat_text                        = Empowered Attack gains 55% of Damage as Chaos
-|level6_stat1_id                         = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level6_stat1_value                      = 55
-|level7                                  = 7
-|level7_level_requirement                = 22
-|level7_dexterity_requirement            = 24
-|level7_intelligence_requirement         = 24
-|level7_stat_text                        = Empowered Attack gains 56% of Damage as Chaos
-|level7_stat1_id                         = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level7_stat1_value                      = 56
-|level8                                  = 8
-|level8_level_requirement                = 26
-|level8_dexterity_requirement            = 28
-|level8_intelligence_requirement         = 28
-|level8_stat_text                        = Empowered Attack gains 57% of Damage as Chaos
-|level8_stat1_id                         = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level8_stat1_value                      = 57
-|level9                                  = 9
-|level9_level_requirement                = 31
-|level9_dexterity_requirement            = 32
-|level9_intelligence_requirement         = 32
-|level9_stat_text                        = Empowered Attack gains 58% of Damage as Chaos
-|level9_stat1_id                         = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level9_stat1_value                      = 58
-|level10                                 = 10
-|level10_level_requirement               = 36
-|level10_dexterity_requirement           = 37
-|level10_intelligence_requirement        = 37
-|level10_stat_text                       = Empowered Attack gains 59% of Damage as Chaos
-|level10_stat1_id                        = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level10_stat1_value                     = 59
-|level11                                 = 11
-|level11_level_requirement               = 41
-|level11_dexterity_requirement           = 41
-|level11_intelligence_requirement        = 41
-|level11_stat_text                       = Empowered Attack gains 60% of Damage as Chaos
-|level11_stat1_id                        = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level11_stat1_value                     = 60
-|level12                                 = 12
-|level12_level_requirement               = 46
-|level12_dexterity_requirement           = 46
-|level12_intelligence_requirement        = 46
-|level12_stat_text                       = Empowered Attack gains 61% of Damage as Chaos
-|level12_stat1_id                        = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level12_stat1_value                     = 61
-|level13                                 = 13
-|level13_level_requirement               = 52
-|level13_dexterity_requirement           = 51
-|level13_intelligence_requirement        = 51
-|level13_stat_text                       = Empowered Attack gains 62% of Damage as Chaos
-|level13_stat1_id                        = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level13_stat1_value                     = 62
-|level14                                 = 14
-|level14_level_requirement               = 58
-|level14_dexterity_requirement           = 57
-|level14_intelligence_requirement        = 57
-|level14_stat_text                       = Empowered Attack gains 63% of Damage as Chaos
-|level14_stat1_id                        = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level14_stat1_value                     = 63
-|level15                                 = 15
-|level15_level_requirement               = 64
-|level15_dexterity_requirement           = 62
-|level15_intelligence_requirement        = 62
-|level15_stat_text                       = Empowered Attack gains 64% of Damage as Chaos
-|level15_stat1_id                        = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level15_stat1_value                     = 64
-|level16                                 = 16
-|level16_level_requirement               = 66
-|level16_dexterity_requirement           = 64
-|level16_intelligence_requirement        = 64
-|level16_stat_text                       = Empowered Attack gains 65% of Damage as Chaos
-|level16_stat1_id                        = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level16_stat1_value                     = 65
-|level17                                 = 17
-|level17_level_requirement               = 72
-|level17_dexterity_requirement           = 70
-|level17_intelligence_requirement        = 70
-|level17_stat_text                       = Empowered Attack gains 66% of Damage as Chaos
-|level17_stat1_id                        = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level17_stat1_value                     = 66
-|level18                                 = 18
-|level18_level_requirement               = 78
-|level18_dexterity_requirement           = 75
-|level18_intelligence_requirement        = 75
-|level18_stat_text                       = Empowered Attack gains 67% of Damage as Chaos
-|level18_stat1_id                        = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level18_stat1_value                     = 67
-|level19                                 = 19
-|level19_level_requirement               = 84
-|level19_dexterity_requirement           = 80
-|level19_intelligence_requirement        = 80
-|level19_stat_text                       = Empowered Attack gains 68% of Damage as Chaos
-|level19_stat1_id                        = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level19_stat1_value                     = 68
-|level20                                 = 20
-|level20_level_requirement               = 90
-|level20_dexterity_requirement           = 86
-|level20_intelligence_requirement        = 86
-|level20_stat_text                       = Empowered Attack gains 69% of Damage as Chaos
-|level20_stat1_id                        = mantra_of_destruction_grant_all_damage_%_to_gain_as_chaos_with_attacks
-|level20_stat1_value                     = 69
-|skill_icon                              = Mantra of Destruction
-|release_version                         = 0.1.0
-}}
+- level1: 1
+- level1_level_requirement: 0
+- level1_dexterity_requirement: 0
+- level1_intelligence_requirement: 0
+- level1_stat_text: Empowered Attack gains 50% of Damage as Chaos
+- level1_stat1_value: 50
+- level2: 2
+- level2_level_requirement: 3
+- level2_dexterity_requirement: 0
+- level2_intelligence_requirement: 0
+- level2_stat_text: Empowered Attack gains 51% of Damage as Chaos
+- level2_stat1_value: 51
+- level3: 3
+- level3_level_requirement: 6
+- level3_dexterity_requirement: 9
+- level3_intelligence_requirement: 9
+- level3_stat_text: Empowered Attack gains 52% of Damage as Chaos
+- level3_stat1_value: 52
+- level4: 4
+- level4_level_requirement: 10
+- level4_dexterity_requirement: 13
+- level4_intelligence_requirement: 13
+- level4_stat_text: Empowered Attack gains 53% of Damage as Chaos
+- level4_stat1_value: 53
+- level5: 5
+- level5_level_requirement: 14
+- level5_dexterity_requirement: 17
+- level5_intelligence_requirement: 17
+- level5_stat_text: Empowered Attack gains 54% of Damage as Chaos
+- level5_stat1_value: 54
+- level6: 6
+- level6_level_requirement: 18
+- level6_dexterity_requirement: 20
+- level6_intelligence_requirement: 20
+- level6_stat_text: Empowered Attack gains 55% of Damage as Chaos
+- level6_stat1_value: 55
+- level7: 7
+- level7_level_requirement: 22
+- level7_dexterity_requirement: 24
+- level7_intelligence_requirement: 24
+- level7_stat_text: Empowered Attack gains 56% of Damage as Chaos
+- level7_stat1_value: 56
+- level8: 8
+- level8_level_requirement: 26
+- level8_dexterity_requirement: 28
+- level8_intelligence_requirement: 28
+- level8_stat_text: Empowered Attack gains 57% of Damage as Chaos
+- level8_stat1_value: 57
+- level9: 9
+- level9_level_requirement: 31
+- level9_dexterity_requirement: 32
+- level9_intelligence_requirement: 32
+- level9_stat_text: Empowered Attack gains 58% of Damage as Chaos
+- level9_stat1_value: 58
+- level10: 10
+- level10_level_requirement: 36
+- level10_dexterity_requirement: 37
+- level10_intelligence_requirement: 37
+- level10_stat_text: Empowered Attack gains 59% of Damage as Chaos
+- level10_stat1_value: 59
+- level11: 11
+- level11_level_requirement: 41
+- level11_dexterity_requirement: 41
+- level11_intelligence_requirement: 41
+- level11_stat_text: Empowered Attack gains 60% of Damage as Chaos
+- level11_stat1_value: 60
+- level12: 12
+- level12_level_requirement: 46
+- level12_dexterity_requirement: 46
+- level12_intelligence_requirement: 46
+- level12_stat_text: Empowered Attack gains 61% of Damage as Chaos
+- level12_stat1_value: 61
+- level13: 13
+- level13_level_requirement: 52
+- level13_dexterity_requirement: 51
+- level13_intelligence_requirement: 51
+- level13_stat_text: Empowered Attack gains 62% of Damage as Chaos
+- level13_stat1_value: 62
+- level14: 14
+- level14_level_requirement: 58
+- level14_dexterity_requirement: 57
+- level14_intelligence_requirement: 57
+- level14_stat_text: Empowered Attack gains 63% of Damage as Chaos
+- level14_stat1_value: 63
+- level15: 15
+- level15_level_requirement: 64
+- level15_dexterity_requirement: 62
+- level15_intelligence_requirement: 62
+- level15_stat_text: Empowered Attack gains 64% of Damage as Chaos
+- level15_stat1_value: 64
+- level16: 16
+- level16_level_requirement: 66
+- level16_dexterity_requirement: 64
+- level16_intelligence_requirement: 64
+- level16_stat_text: Empowered Attack gains 65% of Damage as Chaos
+- level16_stat1_value: 65
+- level17: 17
+- level17_level_requirement: 72
+- level17_dexterity_requirement: 70
+- level17_intelligence_requirement: 70
+- level17_stat_text: Empowered Attack gains 66% of Damage as Chaos
+- level17_stat1_value: 66
+- level18: 18
+- level18_level_requirement: 78
+- level18_dexterity_requirement: 75
+- level18_intelligence_requirement: 75
+- level18_stat_text: Empowered Attack gains 67% of Damage as Chaos
+- level18_stat1_value: 67
+- level19: 19
+- level19_level_requirement: 84
+- level19_dexterity_requirement: 80
+- level19_intelligence_requirement: 80
+- level19_stat_text: Empowered Attack gains 68% of Damage as Chaos
+- level19_stat1_value: 68
+- level20: 20
+- level20_level_requirement: 90
+- level20_dexterity_requirement: 86
+- level20_intelligence_requirement: 86
+- level20_stat_text: Empowered Attack gains 69% of Damage as Chaos
+- level20_stat1_value: 69
+- release_version: 0.1.0
+
 Mantra of Destruction is a chaos buff skill which requires a quarterstaff. It can be activated after building enough Combo to gain a buff that empowers your next attack, granting it extra chaos damage and causing kills made with the attack to grant you Purple Flames of Chayula for 8 seconds, a stacking buff that grants extra chaos damage.
 
 ## Skill functions and interactions
-The Purple Flame of Chayula buff shares the same limit as the Purple Flames from {{sl|Into the Breach}}. However, the duration is different and the buff from this skill does not scale with Remnant effect.
-
-## Gem level progression
-{{Skill progression
-}}
-
-## Recommended support gems
-{{Recommended support gems
-|t1_1 = Prolonged Duration I
-|t2_1 = Delayed Gratification
-|t2_2 = Lifetap
-|t3_1 = Prolonged Duration II
-|t5_1 = Chaos Mastery
-}}
-
-{{Item acquisition}}
-
-{{Alternate skill effect list}}
+The Purple Flame of Chayula buff shares the same limit as the Purple Flames from Into the Breach. However, the duration is different and the buff from this skill does not scale with Remnant effect.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Is now considered a Spell.
-}}
-{{Version history table row|0.3.0|
-* Mantra of Destruction: Quality now provides Requires 0-1 fewer Combo to use (previously 0-2).
-}}
-{{Version history table row|0.2.0|
-* Mantra of Destruction's Purple Flames of Chayula now has a duration of 8 seconds (previously 6).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Skills}}
+- 1.0.0: Is now considered a Spell.
+
+- 0.3.0: Mantra of Destruction: Quality now provides Requires 0-1 fewer Combo to use (previously 0-2).
+
+- 0.2.0: Mantra of Destruction's Purple Flames of Chayula now has a duration of 8 seconds (previously 6).
+
+- 0.1.0: Introduced to the game.

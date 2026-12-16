@@ -4,20 +4,13 @@ last_edit: 2025-09-24T02:46:55Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Base items, Consumable items
 
-{{Item
-|rarity_id                               = normal
-|name                                    = The Third Edict Mystery Box
-|class_id                                = Microtransaction
-|size_x                                  = 2
-|size_y                                  = 2
-|tags                                    = not_for_sale, default
-|metadata_id                             = 
-|stack_size                              = 1
-|description                             = Contains an unknown item.
-|cosmetic_theme                          = Consumable
-|cosmetic_type                           = Consumable
-|release_version                         = 0.3.0
-}}
+- name: The Third Edict Mystery Box
+- stack_size: 1
+- description: Contains an unknown item.
+- cosmetic_theme: Consumable
+- cosmetic_type: Consumable
+- release_version: 0.3.0
+
 The Third Edict Mystery Box is a mystery box. It is available to purchase during The Third Edict expansion.
 
 There are 25 types of microtransactions in this mystery box. In the first pull, it has equal chance (1/25) to get one of the type. But each type may have more than one microtransactions, and the chance is not equal to acquire individual variants. There are 56 microtransactions in total. After the first pull, there is a duplicate prevention mechanism.
@@ -94,8 +87,3 @@ There are 25 types of microtransactions in this mystery box. In the first pull, 
 ** Doryani's Freeze Ray Rare Finisher Effect (1.2%)
 ** Doranyi's Laser Beam Rare Finisher Effect (0.8%)
 ** Doryani's Refracted Lasers Rare Finisher Effect (0.4%)
-
-## References
-{{reflist}}
-
-{{sister|poewiki}}

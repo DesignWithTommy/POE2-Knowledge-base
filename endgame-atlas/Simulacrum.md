@@ -4,11 +4,8 @@ last_edit: 2026-07-13T00:45:12Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Areas, Articles with missing files, Atlas, Delirium, Map areas
 
-{{about|the encounter|the item used to add the encounter|Simulacrum (map fragment)}}
-{{Query area infoboxes
-|where=areas.id LIKE "Delirium_Act1%"
-|cats=yes
-}}
+Simulacrum (map fragment)
+
 The Simulacrum is a map that can be accessed via Delirium encounters. 
 
 __TOC__
@@ -27,8 +24,8 @@ Once the You can't just wake up from this one. Notable Atlas passive skill is al
 * Pure Emotions: Adds additional monster packs to the encounter.
 
 ## Monsters
-* {{c|unique|Kosis, The Revelation}}
-* {{c|unique|Omniphobia, Fear Manifest}}
+* Kosis, The Revelation
+* Omniphobia, Fear Manifest
 * Malice
 * Rage
 * Spite
@@ -41,107 +38,59 @@ Each wave drops at least one Liquid Emotion at the end of the wave. Waves contai
 
 One Simulacrum-exclusive unique item drops after completing the 7th (final) wave of the simulacrum. Additionally, 1 to 2 page=Raven's Reflection will also drop.
 
-{{Mbox|text= Estimated drop rates from version 0.5.0. n=59Actual drop rates may vary.
-}}
+| !! Reward !! Drop rate
 
-{| class="wikitable" 
-! !! Reward !! Drop rate
-|-
-|  rowspan="9" | Guaranteed
+| rowspan="9" | Guaranteed
 Unique
-|
-* Assailum
+| * Assailum
 | 42%
-|-
-|
-* Perfidy
+
+| * Perfidy
 | 33%
-|-
-|
-* Collapsing Horizon
+
+| * Collapsing Horizon
 | 10%
-|-
-|
-* Melting Maelstrom
+
+| * Melting Maelstrom
 | 4%
-|-
-|
-* Strugglescream
+
+| * Strugglescream
 | 2%
-|-
-|
-* Megalomaniac (2 mod)
+
+| * Megalomaniac (2 mod)
 | 3%
-|-
-|
-* Megalomaniac (3 mod)
+
+| * Megalomaniac (3 mod)
 | 3%
-|-
-|
-* Voices
+
+| * Voices
 | ~1%?
-|-
-|
-* Tangmazu's Reliquary Key 
+
+| * Tangmazu's Reliquary Key 
 | <1%
-|-
-|  rowspan="3" | Additional
+
+| rowspan="3" | Additional
 drops
-|
-* page=Raven's Reflection
+| * page=Raven's Reflection
 | 80% (1x)
 20% (2x)
-|-
-|
-* Liquid emotions
-|}
+
+| * Liquid emotions
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.3|
-* Simulacrums now start at 100% Delirious, scaling up to 200%. This was previously intended to be 0% scaling up to 100%, but was actually not working at all.
-* Simulacrum Maps are no longer spawned immediately when spreading Delirium fog on the Atlas. Instead, they are now spawned when reaching 100% Deliriousness in the fog bank.
-* The You can't just wake up from this one Notable Delirium Passive Skill now also provides Simulacrums now spawn Shards between Waves, allowing a single selection:
-** Escalating Threats: Adds an additional Modifier to the area. These modifiers generally add danger and reward.
-** Apex Predators: Adds an additional Boss to the Encounter.
-** Pure Emotions: Adds additional monster packs to the encounter.
-}}
-{{Version history table row|0.5.1|
-* (Hotfix 5) Simulacrums that had generated on Map Nodes which grant Atlas Passive Skill Points now return to their original area upon completion, these Simulacrums do not require any Deliriousness to enter. This does not include the quest version of Simulacrum.
-}}
-{{Version history table row|0.5.0|
-* Simulacrum has been updated, and is now a 7-wave encounter.
-* Completing a Simulacrum will now give you a key to face the new Delirium Pinnacle Boss
-}}
-{{Version history table row|0.4.0|
-* Boss Waves in the Simulacrum also drop a guaranteed Liquid Emotion with a chance of being a higher tier Liquid Emotion.
-}}
-{{Version history table row|0.3.0|
-* Currently, access to most Pinnacle Content requires the same key at the easiest, and most difficult version of the content. This creates a negative feeling where at lower difficulties, instead of wanting to run the content, you're often better off just selling it to someone who can run it at maximum difficulty.
-* To address this, each content (excluding The Arbiter of Ash) will now drop Splinters, which will not form into singular Items. Instead of using the singular, combined item in the Realmgate, you can now just bring your Splinters. Upon inserting the splinters into the Realmgate, an interface will appear allowing you to pick your difficulty, each with a different entry cost.
-** Reduced the number of difficulties from 0-4 to 1-3. {{Undocumented}}
-* As a result of this change, the corresponding Atlas Passive Trees no longer affects the difficulty of the content, and has been changed to purely affect the content in the Maps on the Atlas.
-* Now ranges from Area/Monster Level 78-82, instead of 80-82. {{Undocumented}}
-}}
-{{Version history table row|0.2.0|
-* The modifier in Simulacrum for Rare Monsters having an additional Modifier no longer appears.
-* All Bosses that are affected by Difficulty and Simulacrum can now drop all of their specific unique items at any Difficulty, however rare uniques are even rarer at lower difficulties. This also applies to the drop chances for Reliquary keys from this content.
-* Pinnacle boss content now takes roughly half the amount of time to unlock compared to before. In addition, Pinnacle bosses have been made much easier at Difficulty 0 as well. It's our intention to allow you to face Difficulty 0 of this content much earlier in your endgame progression while still preserving the difficulty of Difficulty 4.
-* Players no longer lose experience from dying in Simulacrum, The Twisted Domain, Olroth's arena inside Logbooks, the Crux of Nothingness, or The Burning Monolith. Players also no longer gain experience from killing monsters in these areas.
-* Moved the location of the stash in Simulacrum to make it harder to accidentally start the encounter when trying to open the stash.
-}}
-{{Version history table row|0.1.1|
-* Reduced the damage scaling of Monsters in Simulacrum encounters with added Difficulty.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-## References
-{{Reflist|refs=
-}}
+- 0.5.3: Simulacrums now start at 100% Delirious, scaling up to 200%. This was previously intended to be 0% scaling up to 100%, but was actually not working at all.; Simulacrum Maps are no longer spawned immediately when spreading Delirium fog on the Atlas. Instead, they are now spawned when reaching 100% Deliriousness in the fog bank.; The You can't just wake up from this one Notable Delirium Passive Skill now also provides Simulacrums now spawn Shards between Waves, allowing a single selection:; ; Escalating Threats: Adds an additional Modifier to the area. These modifiers generally add danger and reward.; ; Apex Predators: Adds an additional Boss to the Encounter.; ; Pure Emotions: Adds additional monster packs to the encounter.
 
-{{Navbox Delirium}}
-{{Navbox Endgame}}
-{{sister|poewiki=Simulacrum}}
+- 0.5.1: (Hotfix 5) Simulacrums that had generated on Map Nodes which grant Atlas Passive Skill Points now return to their original area upon completion, these Simulacrums do not require any Deliriousness to enter. This does not include the quest version of Simulacrum.
+
+- 0.5.0: Simulacrum has been updated, and is now a 7-wave encounter.; Completing a Simulacrum will now give you a key to face the new Delirium Pinnacle Boss
+
+- 0.4.0: Boss Waves in the Simulacrum also drop a guaranteed Liquid Emotion with a chance of being a higher tier Liquid Emotion.
+
+- 0.3.0: Currently, access to most Pinnacle Content requires the same key at the easiest, and most difficult version of the content. This creates a negative feeling where at lower difficulties, instead of wanting to run the content, you're often better off just selling it to someone who can run it at maximum difficulty.; To address this, each content (excluding The Arbiter of Ash) will now drop Splinters, which will not form into singular Items. Instead of using the singular, combined item in the Realmgate, you can now just bring your Splinters. Upon inserting the splinters into the Realmgate, an interface will appear allowing you to pick your difficulty, each with a different entry cost.; ; Reduced the number of difficulties from 0-4 to 1-3.; As a result of this change, the corresponding Atlas Passive Trees no longer affects the difficulty of the content, and has been changed to purely affect the content in the Maps on the Atlas.; Now ranges from Area/Monster Level 78-82, instead of 80-82.
+
+- 0.2.0: The modifier in Simulacrum for Rare Monsters having an additional Modifier no longer appears.; All Bosses that are affected by Difficulty and Simulacrum can now drop all of their specific unique items at any Difficulty, however rare uniques are even rarer at lower difficulties. This also applies to the drop chances for Reliquary keys from this content.; Pinnacle boss content now takes roughly half the amount of time to unlock compared to before. In addition, Pinnacle bosses have been made much easier at Difficulty 0 as well. It's our intention to allow you to face Difficulty 0 of this content much earlier in your endgame progression while still preserving the difficulty of Difficulty 4.; Players no longer lose experience from dying in Simulacrum, The Twisted Domain, Olroth's arena inside Logbooks, the Crux of Nothingness, or The Burning Monolith. Players also no longer gain experience from killing monsters in these areas.; Moved the location of the stash in Simulacrum to make it harder to accidentally start the encounter when trying to open the stash.
+
+- 0.1.1: Reduced the damage scaling of Monsters in Simulacrum encounters with added Difficulty.
+
+- 0.1.0: Introduced to the game.

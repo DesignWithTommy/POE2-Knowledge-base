@@ -7,8 +7,5 @@ categories: Small passive skills
 Lightning Damage and Electrocute Buildup is a small passive skill found in the Electrotherapy cluster.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0e|
-* Added a new Lightning Damage and Electrocute Cluster to the passive tree in between the Ranger and Monk sections.
-}}
-{{Version history table end}}
+
+- 0.1.0e: Added a new Lightning Damage and Electrocute Cluster to the passive tree in between the Ranger and Monk sections.

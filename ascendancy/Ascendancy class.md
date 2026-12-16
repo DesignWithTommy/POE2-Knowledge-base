@@ -19,28 +19,13 @@ Some ascendancy classes have hidden passives that are unlocked by fulfilling cer
 Alternate versions of existing ascendancy classes can also be unlocked. Currently, the Abyssal Lich is the only alternate ascendancy available and is unlocked by defeating Vessel of Kulemak at full power while the player has already ascended into a Lich.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Existing multi-choice nodes on Ascendancy Classes have been updated to display as a list instead of the previous radial options. Existing characters with these nodes will need to reselect their choices.
-}}
-{{Version history table row|0.3.0|
-* Added the new Abyssal Lich Alternate Ascendancy Class.{{undocumented}}
-}}
-{{Version history table row|0.2.0f|
-* Redoing an Ascendancy Trial now allows you to respec which Ascendancy Class you have chosen at the Ascension device, but only if the Trial would grant you the number of points you already have.
-* In order to respec your Ascendancy class, you must have zero points allocated in it, but you can now talk to Balbala or The Trialmaster to Refund Passive Points.
-* Trials of Chaos that have 7 chambers and thus grant up to 4 Ascendancy Passive Skill Points now can be attempted from level 55, down from 60.
-* Trials of Chaos that have 10 chambers and thus grant up to 6 Ascendancy Passive Skill Points can now be attempted from level 65, down from 75.
-}}
-{{Version history table row|0.1.0d|
-* Inscribed Ultimatums and Djinn Baryas now display whether you will obtain Ascendancy Skill Points upon completing the Trial of Chaos or Trial of the Sekhemas respectively.
-* Added "Ascendancy Skill Points" as a keyword, which details how sets of Ascendancy Points are obtained.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Sister|poewiki}}
+- 1.0.0: Existing multi-choice nodes on Ascendancy Classes have been updated to display as a list instead of the previous radial options. Existing characters with these nodes will need to reselect their choices.
 
-{{Navbox Characters}}
+- 0.3.0: Added the new Abyssal Lich Alternate Ascendancy Class.
+
+- 0.2.0f: Redoing an Ascendancy Trial now allows you to respec which Ascendancy Class you have chosen at the Ascension device, but only if the Trial would grant you the number of points you already have.; In order to respec your Ascendancy class, you must have zero points allocated in it, but you can now talk to Balbala or The Trialmaster to Refund Passive Points.; Trials of Chaos that have 7 chambers and thus grant up to 4 Ascendancy Passive Skill Points now can be attempted from level 55, down from 60.; Trials of Chaos that have 10 chambers and thus grant up to 6 Ascendancy Passive Skill Points can now be attempted from level 65, down from 75.
+
+- 0.1.0d: Inscribed Ultimatums and Djinn Baryas now display whether you will obtain Ascendancy Skill Points upon completing the Trial of Chaos or Trial of the Sekhemas respectively.; Added "Ascendancy Skill Points" as a keyword, which details how sets of Ascendancy Points are obtained.
+
+- 0.1.0: Introduced to the game.

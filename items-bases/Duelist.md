@@ -3,20 +3,8 @@ source: https://www.poe2wiki.net/wiki/Duelist
 last_edit: 2026-12-15T03:41:30Z
 categories: Character classes, Newly released content, Pages with broken item links
 
-{{New content|1.0.0}}
-{{Infocard
-| header = The Duelist
-| 1= 
-| 2= 
-{{c|default|Gender:}} {{c|normal|M}}
+1.0.0
 
-{{c|default|Strength:}} {{c|normal|11}}
-
-{{c|default|Dexterity:}} {{c|normal|11}}
-
-{{c|default|Intelligence:}} {{c|normal|7}}
-
-}}
 The Duelist is a strength/dexterity-oriented class that specializes in sword skills.
 
 __TOC__
@@ -32,8 +20,6 @@ Duelists can specialize into one of these three Ascendancy classes:
 ## Lore
 The Duelist was raised in the slums of Oriath and fought his way out of poverty in its brutal arenas. He wields his blade to seek vengeance and bring justice on the fights who have abused their power.
 
-## Dialogues
-### Entering locations
 #### Act 1
 * The Riverbank: 
 * Clearfell Encampment: 
@@ -97,7 +83,6 @@ The Duelist was raised in the slums of Oriath and fought his way out of poverty 
 * The Ziggurat Refuge: 
 * The Temple of Chaos:
 
-### Boss defeated
 #### Act 1
 * The Bloated Miller: 
 * Beira of the Rotten Pack: 
@@ -156,7 +141,6 @@ The Duelist was raised in the slums of Oriath and fought his way out of poverty 
 * Reaching level 90: 
 * Reaching level 100:
 
-### Miscellaneous
 #### Full inventory
 * That won't fit.
 * I can't carry that.
@@ -166,15 +150,11 @@ The Duelist was raised in the slums of Oriath and fought his way out of poverty 
 * Not the time nor the place. 
 * Where are my manners?
 
-#### Using well
 #### Respec passive point
 * A chance to better myself. 
 * Even a champion must adapt. 
 * Out with the old.
 * Time for something different.
-
-## Gameplay video
-{{#ev:youtube|BwYNNQJO-AE}}
 
 ## Gallery
 File:Duelist beta art.png | Unused Duelist character art
@@ -183,11 +163,5 @@ File:Duelist beta art.png | Unused Duelist character art
 * The Duelist was originally called the Gladiator, but this was changed shortly before the start of Early Access. Early recorded dialogue and the art book still reflects the old class name.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Characters}}
-{{sister|poewiki}}
+- 1.0.0: Introduced to the game.

@@ -8,21 +8,10 @@ Stats: Grand Expeditions may have up to 3 Modifiers / Grand Expeditions have +1 
 
 The Quest Continues is a Notable Expedition Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.4|
-* Renamed from Detailed Records.
-* Grand Expeditions may have up to 3 Modifiers
-* Grand Expeditions have +1 Area Level
-}}
-{{Version history table row|0.3.0|
-* The Detailed Records Expedition Notable Passive Skill now provides +1 to Level of Expedition Logbooks found in your Maps, and Expedition Logbooks found in your Maps always have 4 Implicit Modifiers (previously 3). It no longer provides 30% increased Quantity of Logbooks dropped by Runic Monsters in your Maps.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Expedition}}
-{{Navbox Endgame}}
+- 0.5.4: Renamed from Detailed Records.; Grand Expeditions may have up to 3 Modifiers; Grand Expeditions have +1 Area Level
+
+- 0.3.0: The Detailed Records Expedition Notable Passive Skill now provides +1 to Level of Expedition Logbooks found in your Maps, and Expedition Logbooks found in your Maps always have 4 Implicit Modifiers (previously 3). It no longer provides 30% increased Quantity of Logbooks dropped by Runic Monsters in your Maps.
+
+- 0.1.0: Introduced to the game.

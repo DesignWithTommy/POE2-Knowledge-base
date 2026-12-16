@@ -9,11 +9,7 @@ Stats: Meta Skills gain 35% more Energy / Meta Skills have 50% increased Reserva
 The Soul Springs Eternal is a notable Ascendancy passive skill for the Invoker that causes Meta skills to gain more Energy and have increased reservation efficiency.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* The Soul Springs Eternal now additionally grants Meta Skills have 50% increased Spirit Reservation Efficiency.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: The Soul Springs Eternal now additionally grants Meta Skills have 50% increased Spirit Reservation Efficiency.
+
+- 0.1.0: Introduced to the game.

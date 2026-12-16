@@ -10,5 +10,3 @@ Orb of Sacrifice is a type of currency that can be acquired from Atziri, the Red
 * Kopec's Orb of Sacrifice
 * Yaomac's Orb of Sacrifice
 * Yugul's Orb of Sacrifice
-
-{{disambiguation}}

@@ -12,11 +12,5 @@ Ecological Shift is a Keystone Atlas passive skill.
 It causes your maps to have more chance for random extra content encounters (shrines, strongboxes, essences, rogue exiles, and Azmeri spirits) but less monster packs.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-* The Deadly Evolution Atlas Keystone has been replaced by a new Keystone called Ecological Shift which causes your Maps to have 40% more chance to contain Random Extra Content, and 20% less number of Monster Packs in your Maps.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.2.0: Introduced to the game.; The Deadly Evolution Atlas Keystone has been replaced by a new Keystone called Ecological Shift which causes your Maps to have 40% more chance to contain Random Extra Content, and 20% less number of Monster Packs in your Maps.

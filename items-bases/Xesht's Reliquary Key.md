@@ -4,24 +4,14 @@ last_edit: 2025-12-09T15:25:06Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Base items, Vault keys
 
-{{Item
-|rarity_id                               = normal
-|name                                    = Xesht's Reliquary Key
-|class_id                                = VaultKey
-|size_x                                  = 1
-|size_y                                  = 1
-|flavour_text                            = They knew the truth, but had no choice
+- name: Xesht's Reliquary Key
+- flavour_text: They knew the truth, but had no choice
 Generations hence, perhaps, one day,
 there would be a chance
-|drop_level                              = 35
-|tags                                    = fake_currency, default
-|metadata_id                             = Metadata/Items/MapFragments/VaultKeyBreach
-|help_text                               = Open a Reliquary portal by using this item at The Reliquary Vault. Can only be used once.
-|implicit1                               = VaultKeyReliquarySetBreach
-|drop_text                               = Has a chance to drop from Xesht, We That Are One. This item's drop rate updates dynamically depending on the rarity of submitted Foil unique items.
-|is_drop_restricted                      = true
-|release_version                         = 0.2.0
-}}
+- drop_level: 35
+- implicit1: VaultKeyReliquarySetBreach
+- drop_text: Has a chance to drop from Xesht, We That Are One. This item's drop rate updates dynamically depending on the rarity of submitted Foil unique items.
+- release_version: 0.2.0
 
 Xesht's Reliquary Key is a reliquary key that grants access to the Reliquary Vault via the Atlas, which drops a foil version of Xesht, We That Are One's uniques selected by players who have purchased the Liberator of Wraeclast Supporter Pack. It is possible to have multiple entries that award the same foil unique item; each submission contributes to the relative appearance rate for the item. Each submission grants the author the option to add custom text to output to chat when the vault chest is opened.
 
@@ -33,15 +23,6 @@ Xesht's Reliquary Key is a reliquary key that grants access to the Reliquary Vau
 
 You do not need to purchase the Liberator of Wraeclast supporter pack to use or acquire this item. Anyone can use it by opening it through the Reliquary Vault interface on the Atlas. They can be used as soon as a player enters the Epilogue and can access the Atlas.
 
-{{item acquisition}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-## References
-{{reflist|refs=
-}}
+- 0.2.0: Introduced to the game.

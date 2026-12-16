@@ -9,14 +9,9 @@ Stats: 20% of Physical Damage taken as Chaos Damage / 20% of Cold Damage taken a
 Altered Flesh is a notable Ascendancy passive skill for the Infernalist that causes a portion of Physical, Cold and Lightning damage to be taken as Fire damage.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* The Altered Flesh Ascendancy Passive Skill now grants 15% of Physical Damage is taken as Fire Damage (previously 20% of Physical Damage is taken as Chaos Damage).
-}}
-{{Version history table row|0.3.1b|
-* Fixed a bug where the Infernalist's Altered Flesh Skill did not display stats on the character sheet correctly.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: The Altered Flesh Ascendancy Passive Skill now grants 15% of Physical Damage is taken as Fire Damage (previously 20% of Physical Damage is taken as Chaos Damage).
+
+- 0.3.1b: Fixed a bug where the Infernalist's Altered Flesh Skill did not display stats on the character sheet correctly.
+
+- 0.1.0: Introduced to the game.

@@ -9,8 +9,5 @@ Stats: Enemies in your Presence are Slowed by 20%
 Apex of the Moment is a notable Ascendancy passive skill for the Chronomancer that slows all enemies in your Presence.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

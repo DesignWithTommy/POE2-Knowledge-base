@@ -9,8 +9,5 @@ Stats: Non-Unique Time-Lost Jewels have 40% increased radius
 Baryanic Leylines is a notable Ascendancy passive skill for the Disciple of Varashta that grants increased radius for non-unique time-lost jewels.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

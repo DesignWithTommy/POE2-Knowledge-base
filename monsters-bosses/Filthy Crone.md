@@ -4,18 +4,13 @@ last_edit: 2025-01-27T11:17:01Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 3 monsters, Monsters, Normal monsters
 
-{{MonsterBox
-| name = Filthy Crone
-| image = FilthyCroneCropped.jpg
-| rarity = Normal
-| location = Apex of Filth
-| quest = 
-| resistance = 
-| weakness =
-| damage = Physical, Chaos
-| skill = Hexes
-| aura = 
-}}
+- name: Filthy Crone
+- image: FilthyCroneCropped.jpg
+- rarity: Normal
+- location: Apex of Filth
+- damage: Physical, Chaos
+- skill: Hexes
+
 Filthy Crone is a monster type encountered in the Apex of Filth in Act 3.
 
 ## Explorer's Guide to Utzaal
@@ -32,13 +27,7 @@ Not all are hostile. They speak in a mostly unintelligible dialect, but communic
 - Oswald, circa 1619 IC
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.1|
-* Filthy Crone no longer uses their Projectile Vomit skill point blank in front of you (because that's just rude), and now has a basic projectile attack.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Monsters}}
+- 0.1.1: Filthy Crone no longer uses their Projectile Vomit skill point blank in front of you (because that's just rude), and now has a basic projectile attack.
+
+- 0.1.0: Introduced to the game.

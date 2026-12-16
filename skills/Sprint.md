@@ -22,45 +22,20 @@ Sprinting will remove Stealth.
 
 ## Related unique items
 These unique items have effects related to sprint:
-{{Drop enabled unique item table
-|where= items.stat_text LIKE "%sprint%"
-|large=1
-|base_item=1
-|level=1
-|stat=1
-}}
 
 ## Related passive skills
 The following passive skills are related to sprint:
-{{Query base passive skills
-|where=passive_skill_stats.id LIKE "%sprint%"
-}}
 
 ### Ascendancy passive skills
 The following Ascendancy passive skills are related to sprint:
-{{Query ascendancy passive skills
-|where= passive_skills.stat_text LIKE "%sprint%"
-}}
 
 ### Keystones
 The following Keystones are related to sprint:
-{{Query keystone passive skills
-|where=
-     passive_skills.stat_text LIKE "%sprint%"
-}}
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Sprinting no longer prevents heavy stun buildup decay.
-}}
-{{Version history table row|0.3.0c|
-* There is now a short grace period at the start of a sprint where being hit will not heavy stun you. This is equal to the minimum sprint duration, so you can now never be stunned out of an accidental sprint. The minimum sprint duration has been increased slightly to support this change.
-* Fixed a bug where you could be unable to dodge roll out of sprinting with the "Keep Sprinting While Moving" option selected.
-}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-* When holding down the dodge roll button, your character will now go into a sprint after they finish the roll. Sprint is available on all character classes, and there is no limitation to how long you can sprint for.
-* The primary purpose of this sprint feature is to make navigating areas faster when out of combat, though if you do take a hit while sprinting, you will fall to the ground.
-}}
-{{Version history table end}}
+
+- 0.4.0: Sprinting no longer prevents heavy stun buildup decay.
+
+- 0.3.0c: There is now a short grace period at the start of a sprint where being hit will not heavy stun you. This is equal to the minimum sprint duration, so you can now never be stunned out of an accidental sprint. The minimum sprint duration has been increased slightly to support this change.; Fixed a bug where you could be unable to dodge roll out of sprinting with the "Keep Sprinting While Moving" option selected.
+
+- 0.3.0: Introduced to the game.; When holding down the dodge roll button, your character will now go into a sprint after they finish the roll. Sprint is available on all character classes, and there is no limitation to how long you can sprint for.; The primary purpose of this sprint feature is to make navigating areas faster when out of combat, though if you do take a hit while sprinting, you will fall to the ground.

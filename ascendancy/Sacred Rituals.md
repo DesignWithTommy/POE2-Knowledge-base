@@ -12,8 +12,5 @@ Sacred Rituals is a notable Ascendancy passive skill for the Disciple of Varasht
 Note that this effect does not actually grant armour and only affects calculations when receiving damage.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

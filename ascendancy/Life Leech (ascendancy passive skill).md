@@ -7,8 +7,5 @@ categories: Ascendancy minor passive skills
 Life Leech is a minor Ascendancy passive skill for the Blood Mage that grants 12% increased amount of Life Leeched.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

@@ -6,7 +6,7 @@ categories: Keystone passive skills
 
 Stats: (not in wiki data)
 
-{{Keyword infobox|LifeRecharge}}
+LifeRecharge
 
 Eternal Youth is a keystone passive skill that causes energy shield recharge to apply to life at the cost of less life recovery from flasks. 
 
@@ -28,19 +28,11 @@ Unlike for Energy Shield Recharge however, it allows the player to retain the ef
 Eternal Youth is located on the top right side of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Fixed a bug where having the Eternal Youth allocated while having 0 Energy Shield would result in your Life Recharge ignoring the Energy Shield Recharge delay. 
-}}
-{{Version history table row|0.3.0|
-* The Eternal Youth Keystone Passive Skill no longer causes your Life Flasks to recover Energy Shield instead, and now causes your Life Flasks to have 50% less recovery.
-}}
-{{Version history table row|0.2.0|
-* Fixed a bug which could incorrectly limit when you could use Life Flasks with Eternal Youth.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.5.0: Fixed a bug where having the Eternal Youth allocated while having 0 Energy Shield would result in your Life Recharge ignoring the Energy Shield Recharge delay.
+
+- 0.3.0: The Eternal Youth Keystone Passive Skill no longer causes your Life Flasks to recover Energy Shield instead, and now causes your Life Flasks to have 50% less recovery.
+
+- 0.2.0: Fixed a bug which could incorrectly limit when you could use Life Flasks with Eternal Youth.
+
+- 0.1.0: Introduced to the game.

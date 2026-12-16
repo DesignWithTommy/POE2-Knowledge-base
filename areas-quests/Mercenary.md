@@ -4,31 +4,6 @@ last_edit: 2026-06-13T18:26:50Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Character classes
 
-{{Infocard
-| header = The Mercenary
-| 1= 
-| 2= 
-{{c|default|Gender:}} {{c|normal|M}}
-
-{{c|default|Strength:}} {{c|normal|11}}
-
-{{c|default|Dexterity:}} {{c|normal|11}}
-
-{{c|default|Intelligence:}} {{c|normal|7}}
-
-{{c|default|Weapon:}} {{c|normal|Crossbow}}
-* Makeshift Crossbow
-* Fragmentation Rounds
-
-|3 = {{c|default|Ascendancies:}}
-
- Witchhunter
-
- Gemling Legionnaire
-
- Tactician
-
-}}
 You've got a weapon. I'll wield it. Just tell me where to point it. I've seen the highs and horrors of war, and I'll do whatever it takes to survive. If you've got coin, I'm your man.
 
 The Mercenary is a strength/dexterity-oriented class that specializes in crossbow and grenade skills.
@@ -46,8 +21,6 @@ Mercenaries can specialize into one of these three Ascendancy classes:
 ## Lore
 The Mercenary is a seasoned mercenary from the land of Trarthus, a place infamous for its crime and degeneracy.
 
-## Dialogues
-### Entering locations
 #### Act 1
 * The Riverbank: I can't believe... that actually worked...
 * Clearfell Encampment: Well, doubt these folk will have much gold...
@@ -109,7 +82,6 @@ The Mercenary is a seasoned mercenary from the land of Trarthus, a place infamou
 * The Ziggurat Refuge: I had the worst dream... I was – ah, shite.
 * The Temple of Chaos: Another chance at ancient wisdom, eh.
 
-### Boss defeated
 #### Act 1
 * The Bloated Miller: I've fought some big buggers before, but... blimey.
 * Beira of the Rotten Pack: —
@@ -170,7 +142,6 @@ The Mercenary is a seasoned mercenary from the land of Trarthus, a place infamou
 ** I've reached my full potential!
 ** Well ,well... who would've thought!
 
-### Miscellaneous
 #### Full inventory
 * Gotta stay quick on my feet.
 * No room.
@@ -196,9 +167,6 @@ The Mercenary is a seasoned mercenary from the land of Trarthus, a place infamou
 * Need to make some changes.
 * Hopefully this will help.
 
-## Gameplay video
-{{#ev:youtube|mU7mLtj7nxU}}
-
 ## Gallery
 File:Mercenary wanted poster.webp | The mercenary's wanted poster.
 File:Mercenary character class.jpg | 
@@ -207,13 +175,7 @@ File:Mercenary character class.jpg |
 In the official Path of Exile 2 Artbook, the Mercenary is described as "a veteran of Oriathan's secular military". However, in-game the Mercenary is Trarthan.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Added the new Tactician Ascendancy Class for the Mercenary.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Characters}}
+- 0.2.0: Added the new Tactician Ascendancy Class for the Mercenary.
+
+- 0.1.0: Introduced to the game.

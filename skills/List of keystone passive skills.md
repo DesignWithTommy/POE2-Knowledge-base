@@ -6,55 +6,43 @@ categories: Passive skill lists
 
 The table below lists keystone passive skills.
 
-{{Query keystone passive skills
-|where = passive_skills.id NOT LIKE "%atlas%" 
-AND passive_skills.id NOT LIKE "%kalguur_keystone%"
-AND passive_skills.id NOT LIKE "%abyss_keystone%"
-}}
-
 ### List of Timeless Jewel keystones
 Heroic Tragedy will replace any keystone passives in radius based on the name on the jewel mod.
 
-{| class="wikitable sortable"
-|+ 
-|-
-! Keystone !! Venerated
+| + 
+
+| Keystone !! Venerated
 name !! Stats
-|-
-| {{psl|Circular Teachings|large=yes}} || Medved || Gain no inherent bonus from Dexterity
+
+| Circular Teachings || Medved || Gain no inherent bonus from Dexterity
 1% increased Armour per 2 Dexterity
-|-
-| {{psl|Knightly Tenets|large=yes}} || Olroth || Gain no inherent bonus from Intelligence
+
+| Knightly Tenets || Olroth || Gain no inherent bonus from Intelligence
 1% increased Evasion Rating per 2 Intelligence
-|-
-| {{psl|Black Scythe Training|large=yes}} || Vorana || Gain no inherent bonus from Strength
+
+| Black Scythe Training || Vorana || Gain no inherent bonus from Strength
 1% increased Energy Shield per 2 Strength
-|}
 
 Undying Hate will replace any keystone passives in radius based on the name on the jewel mod.
 
-{| class="wikitable sortable"
-|+ 
-|-
-! Keystone !! Venerated
+| + 
+
+| Keystone !! Venerated
 name !! Stats
-|-
-| {{psl|Sacrifice of Flesh|large=yes}} || Amanamu || When taking damage from Hits, 20% of Life Loss is prevented, then 150% of Life Loss prevented this way is Lost over 4 seconds
-|-
-| {{psl|Sacrifice of Sight|large=yes}} || Ulaman || Projectiles do one of the following at random:
+
+| Sacrifice of Flesh || Amanamu || When taking damage from Hits, 20% of Life Loss is prevented, then 150% of Life Loss prevented this way is Lost over 4 seconds
+
+| Sacrifice of Sight || Ulaman || Projectiles do one of the following at random:
 • Fork an additional time
 • Chain an additional time
 • Chain from Terrain an additional time
 • Cannot collide with targets
-|-
-| {{psl|Sacrifice of Mind|large=yes}} || Kurgal || Mana Recovery from Regeneration Overflows maximum Mana
-50% less Mana Regeneration Rate
-|-
-| {{psl|Sacrifice of Blood|large=yes}} || Tecrod || Regenerate 1 Life per second per 16 Life spent in the past 4 seconds
-20% more Life Cost of Skills
-|-
-| {{psl|Sacrifice of Loyalty|large=yes}} || Kulemak || You deal 1% more Damage per 2 total Power of your Undead Minions
-Undead Minions have 25% less maximum Life
-|}
 
-{{sister|poewiki}}
+| Sacrifice of Mind || Kurgal || Mana Recovery from Regeneration Overflows maximum Mana
+50% less Mana Regeneration Rate
+
+| Sacrifice of Blood || Tecrod || Regenerate 1 Life per second per 16 Life spent in the past 4 seconds
+20% more Life Cost of Skills
+
+| Sacrifice of Loyalty || Kulemak || You deal 1% more Damage per 2 total Power of your Undead Minions
+Undead Minions have 25% less maximum Life

@@ -9,8 +9,5 @@ Stats: Every Third Slam skill that doesn't create Fissures which you use yoursel
 Mountain Splitter is a notable Ascendancy passive skill for the Titan that occasionally causes your slams that do not create Fissures to create 3 spread-out Aftershocks instead.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

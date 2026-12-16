@@ -7,8 +7,5 @@ categories: Ascendancy minor passive skills
 Elemental Damage is a minor Ascendancy passive skill for the Stormweaver and Invoker that grants 12% increased Elemental Damage.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

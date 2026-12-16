@@ -9,8 +9,5 @@ Stats: Stun Threshold is based on 30% of your Energy Shield instead of Life
 Asceticism is a notable passive skill.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

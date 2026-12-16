@@ -17,33 +17,8 @@ There are 6 main categories of gloves:
 ** "Cuffs" - Strength/Intelligence - Armour/Energy Shield
 ** "Wraps" - Dexterity/Intelligence - Evasion/Energy Shield
 
-## List of gloves
-{{main|List of gloves}}
-{{:List of gloves}}
-
-### Unique gloves
-{{main|List of unique gloves}}
-
-## Related passive skills
-{{Query base passive skills
-|where=passive_skill_stats.id LIKE "%gloves%"
-}}
-
-### Ascendancy passive skills
-{{Query ascendancy passive skills
-|where=passive_skills.stat_text LIKE "%gloves%"
-}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Belts, Gloves, and Boots can now only roll up to +105-124 to Maximum Mana.
-* The "Debuffs you inflict have 20-30% increased magnitude of Slows" Corrupted modifier on Gloves can no longer roll.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Armours}}
-{{sister|poewiki}}
+- 0.2.0: Belts, Gloves, and Boots can now only roll up to +105-124 to Maximum Mana.; The "Debuffs you inflict have 20-30% increased magnitude of Slows" Corrupted modifier on Gloves can no longer roll.
+
+- 0.1.0: Introduced to the game.

@@ -4,10 +4,6 @@ last_edit: 2026-06-04T14:35:56Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 1 areas, Areas
 
-{{Query area infoboxes
-|where=areas.id="G1_4"
-|cats=yes
-}}
 The Grelwood is an area in Act 1. This area has a waypoint and is connected to Clearfell, The Red Vale, The Grim Tangle, and Lost Catacombs.
 
 __TOC__
@@ -24,28 +20,16 @@ The area is an open layout, with the entrance to the Grim Tangle accessed throug
 * Count's Sentencing at the Tree of Souls
 
 ## Quests
-* {{Ql|Secrets in the Dark}}
+* Secrets in the Dark
 
 ## Monsters
-* {{c|unique|The Brambleghast}}
-* {{c|rare|Areagne, Forgotten Witch}}
+* The Brambleghast
+* Areagne, Forgotten Witch
 * Werewolf Prowler 
 * Pack Werwolf
 * Fungal Zombie
 * Vile Imp
 
-{{Area item drops|area_id=G1_4}}
-
-## Videos
-{{#ev:youtube|TjKLxwhUtps|||OST: Grelwood (Early Access)}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox World}}
-
-{{DEFAULTSORT:Grelwood, The}}
+- 0.1.0: Introduced to the game.

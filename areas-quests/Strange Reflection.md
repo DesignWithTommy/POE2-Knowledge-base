@@ -4,23 +4,18 @@ last_edit: 2026-09-09T09:13:18Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act epilogue quests, Articles with missing files, Quests, Stubs
 
-{{stub}}
-{{Quest
-|name = Strange Reflection
-|required = Yes
-|start = Find Elder Madox in a map
-|objective = 
-|completion = Defeat The Raven Trickster
-|act = epilogue
-}}
+- name: Strange Reflection
+- required: Yes
+- start: Find Elder Madox in a map
+- completion: Defeat The Raven Trickster
+- act: epilogue
+
 Strange Reflection is an Endgame quest related to Delirium. It is automatically obtained after randomly discovering Elder Madox trapped by a Delirium mirror in a map.
 
-## Rewards
-## Quest log
 ### Free Elder Madox
 Free Elder Madox.
 
-Elder Madox: {{quote|No! No! I will not cut their throats... They are but babes!}}
+Elder Madox: No! No! I will not cut their throats... They are but babes!
 
 Player: 
 (Druid) What are ye talkin' about?  
@@ -39,7 +34,7 @@ Player:
 
 (Witch) Is this a game? 
 
-Elder Madox: {{quote|The only judgement I face is that of the Spirit! The Winter Owl sees me for who I am!}}
+Elder Madox: The only judgement I face is that of the Spirit! The Winter Owl sees me for who I am!
 
 Player: 
 (Druid) He's gone stark ravin' mad. 
@@ -67,7 +62,7 @@ Fight off the Madness.
 ### Speak to Elder Madox
 Speak to Elder Madox.
 
-Elder Madox: {{quote|Thank you. I know not where I was. You saved me from utter madness.}}
+Elder Madox: Thank you. I know not where I was. You saved me from utter madness.
 
 Met Elder Madox:
 
@@ -112,7 +107,7 @@ Elder Madox:
 
 (Druid, not met) As am I! Now... 
 
-Elder Madox: {{quote|I am Elder Madox of the Azmeri of Mount Kriar. The Winter Owl spoke to me. His enemy returns. The Raven Trickster... He of many names and many faces.}}
+Elder Madox: I am Elder Madox of the Azmeri of Mount Kriar. The Winter Owl spoke to me. His enemy returns. The Raven Trickster... He of many names and many faces.
 
 Freed Tangmazu:
 
@@ -143,7 +138,7 @@ Elder Madox:
 
 (Other classes, not freed Tangmazu) Indeed. 
 
-Elder Madox: {{quote|With the land now tormented, his power will only grow. He must be stopped.}}
+Elder Madox: With the land now tormented, his power will only grow. He must be stopped.
 
 * Warrior: What must be done?  
 * Witch: Fine, I'll help. What do you need?  
@@ -154,9 +149,9 @@ Elder Madox: {{quote|With the land now tormented, his power will only grow. He m
 * Monk: Then stop him we shall.  
 * Druid: What d'ye need from me? 
 
-Elder Madox: {{quote|Your aid would be most welcome. I am retracing the Raven Trickster's tale, 'The Raven and the Hare'. Not all the Elders believe it is a true retelling of his story... But I believe it, because I have seen where it took place.}}
+Elder Madox: Your aid would be most welcome. I am retracing the Raven Trickster's tale, 'The Raven and the Hare'. Not all the Elders believe it is a true retelling of his story... But I believe it, because I have seen where it took place.
 
-Elder Madox: {{quote|We must go to that original site. There, the Winter Owl will reveal more to us, I know it.}}
+Elder Madox: We must go to that original site. There, the Winter Owl will reveal more to us, I know it.
 
 * Warrior: Not to worry, Elder. I can accompany you.   
 * Witch: I'm positively dying to hear what he has to say.   
@@ -167,9 +162,9 @@ Elder Madox: {{quote|We must go to that original site. There, the Winter Owl wil
 * Monk: If this owl has wisdom to share, I would gladly hear it.   
 * Druid: So this is what it's come to... takin' advice from a ruddy owl. But if he's wisdom to offer, then so be it.  
 
-Elder Madox: {{quote|You will not hear his words. But there is still much you can learn from him.}}
+Elder Madox: You will not hear his words. But there is still much you can learn from him.
 
-* Mercenary: {{quote|Bollocks... Had me excited there for a minute. Ah, well. Guess I'm in anyway.}}
+* Mercenary: Bollocks... Had me excited there for a minute. Ah, well. Guess I'm in anyway.
 
 ### Travel to The Withered Willow
 Travel to The Withered Willow.
@@ -178,10 +173,5 @@ Travel to The Withered Willow.
 Quest Complete - You've learned the truth of the Raven and the Hare.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Quests}}
+- 0.5.0: Introduced to the game.

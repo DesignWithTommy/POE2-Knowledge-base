@@ -8,16 +8,8 @@ Stats: (not in wiki data)
 
 I'm not afraid of you! is a Notable Delirium Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.1|
-* The "I'm not afraid of you!" Delirium Atlas Passive Skill now grants "Delirium Bosses in your Maps drop 100% increased Simulacrum Splinters" (previously 50%).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Delirium}}
-{{Navbox Endgame}}
+- 0.1.1: The "I'm not afraid of you!" Delirium Atlas Passive Skill now grants "Delirium Bosses in your Maps drop 100% increased Simulacrum Splinters" (previously 50%).
+
+- 0.1.0: Introduced to the game.

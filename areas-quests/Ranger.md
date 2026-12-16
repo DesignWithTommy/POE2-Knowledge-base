@@ -4,30 +4,6 @@ last_edit: 2026-06-13T18:04:04Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Character classes
 
-{{Infocard
-| header = The Ranger
-| 1= 
-| 2= 
-{{c|default|Gender:}} {{c|normal|F}}
-
-{{c|default|Strength:}} {{c|normal|7}}
-
-{{c|default|Dexterity:}} {{c|normal|15}}
-
-{{c|default|Intelligence:}} {{c|normal|7}}
-
-{{c|default|Weapon:}} {{c|normal|Bow}}
-* Crude Bow
-* Broadhead Quiver
-* Lightning Arrow
-
-|3 = {{c|default|Ascendancies:}}
-
- Deadeye 
-
- Pathfinder 
-
-}}
 I've lived in this forest all my life, and if there's one thing I've learned, it's that a ranger must never miss.
 
 The Ranger is a dexterity-oriented class that specializes in agility and bow skills.
@@ -46,8 +22,6 @@ Rangers can specialize into one of these three Ascendancy classes:
 ## Lore
 The Ranger is a reclusive Ezomyte who once lived in The Grelwood.
 
-## Dialogues
-### Entering locations
 #### Act 1
 * The Riverbank: It'll take a better snare than that to catch me.
 * Clearfell Encampment: This place reeks of desperation. Best be careful who I trust.
@@ -109,7 +83,6 @@ The Ranger is a reclusive Ezomyte who once lived in The Grelwood.
 * The Ziggurat Refuge: 
 * The Temple of Chaos: I will overcome.
 
-### Boss defeated
 #### Act 1
 * The Bloated Miller: Man or beast - they die the same.
 * Beira of the Rotten Pack: —
@@ -167,7 +140,6 @@ The Ranger is a reclusive Ezomyte who once lived in The Grelwood.
 * Reaching level 90: Few could challenge me now.
 * Reaching level 100: The wilds shall hold no secrets from me now!
 
-### Miscellaneous
 #### Full inventory
 * Stay light, stay alive.
 * That would only slow me down.
@@ -192,22 +164,11 @@ The Ranger is a reclusive Ezomyte who once lived in The Grelwood.
 * A shift in my training can't hurt.
 
 ## Gameplay video
-{|
-{{#ev:youtube|TCGYmk5Srv4}}
-|
-{{#ev:youtube|iw870QM1V5k}}
-|}
 
-## Gallery
+| ## Gallery
 File:Ranger wanted poster.webp | The ranger's wanted poster.
 File:Ranger character class.jpg | 
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Characters}}
-{{sister|poewiki}}
+- 0.1.0: Introduced to the game.

@@ -9,11 +9,7 @@ Stats: 8% increased maximum Mana / 10% increased Mana Cost of Skills
 Raw Mana is a notable passive skill.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* The Raw Mana Notable Passive Skill now provides 8% increased maximum Mana (previously 12%).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: The Raw Mana Notable Passive Skill now provides 8% increased maximum Mana (previously 12%).
+
+- 0.1.0: Introduced to the game.

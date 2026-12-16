@@ -8,15 +8,8 @@ Stats: 1 Rare Monster per Area is Duplicated
 
 Twin Threats is a Notable Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.1c|
-* Fixed a bug where the Twin Threats Atlas Passive Skill could sometimes duplicate monsters incorrectly, resulting in monsters that could not be damaged.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.1.1c: Fixed a bug where the Twin Threats Atlas Passive Skill could sometimes duplicate monsters incorrectly, resulting in monsters that could not be damaged.
+
+- 0.1.0: Introduced to the game.

@@ -21,22 +21,13 @@ Any effects that cause damage to bypass your energy shield (e.g. Heavy Buffer no
 Chaos Inoculation is located on the top right side of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Fixed a bug where Chaos Inoculation overriding maximum life to one incorrectly affected calculation of stun and ailment thresholds for the player as well. The most notable manifestation of this was characters with the Chaos Inoculation Keystone Passive Skill allocated with some kinds of Stun Threshold modifiers becoming immune to Heavy Stuns.
-}}
-{{Version history table row|0.2.0e|
-* Chaos Inoculation now additionally makes you immune to bleeding.
-}}
-{{Version history table row|0.2.0|
-* Setting a stat to a specific value (such as Chaos Inoculation setting your life to 1 or Blood Magic setting your mana to 0) now occurs before conversion is applied to that stat, rather than being ignored by conversion.
-}}
-{{Version history table row|0.1.0e|
-* (Hotfix 6) Fixed a bug where allocating Chaos Inoculation would incorrectly count you as being on Low Life.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.5.0: Fixed a bug where Chaos Inoculation overriding maximum life to one incorrectly affected calculation of stun and ailment thresholds for the player as well. The most notable manifestation of this was characters with the Chaos Inoculation Keystone Passive Skill allocated with some kinds of Stun Threshold modifiers becoming immune to Heavy Stuns.
+
+- 0.2.0e: Chaos Inoculation now additionally makes you immune to bleeding.
+
+- 0.2.0: Setting a stat to a specific value (such as Chaos Inoculation setting your life to 1 or Blood Magic setting your mana to 0) now occurs before conversion is applied to that stat, rather than being ignored by conversion.
+
+- 0.1.0e: (Hotfix 6) Fixed a bug where allocating Chaos Inoculation would incorrectly count you as being on Low Life.
+
+- 0.1.0: Introduced to the game.

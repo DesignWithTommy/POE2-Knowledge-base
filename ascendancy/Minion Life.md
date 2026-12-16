@@ -9,8 +9,5 @@ Stats: Minions have 10% increased maximum Life
 Minion Life is a small passive skill that grants increased life for minions.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Added to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Added to the game.

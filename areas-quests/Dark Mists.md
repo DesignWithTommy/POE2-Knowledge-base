@@ -4,24 +4,23 @@ last_edit: 2026-09-06T20:38:42Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 4 quests, Newly released content, Quests
 
-{{new content|0.3.0}}
-{{Quest
-|name = Dark Mists
-|required = Yes
-|start = Sailing to Kedge Bay
-|objective = Explore Kedge Bay
-|completion = Speak to Tujen in Kingsmarch
-|act = 4
-}}
+0.3.0
+- name: Dark Mists
+- required: Yes
+- start: Sailing to Kedge Bay
+- objective: Explore Kedge Bay
+- completion: Speak to Tujen in Kingsmarch
+- act: 4
+
 Dark Mists is one of the secondary main story quests in Act 4, where you're travelling one of the many islands. 
 
 It is begun by speaking with Tujen at Kingsmarch, who entrusts you with clearing up the fog surrounding Kedge Bay. By speaking with Makoru you are able to set sail towards Kedge Bay.
 
-After traversing Kedge Bay, Tujen is able to be summoned at the entrance of Journey's End, where you find Freya Hartlin trapped within a rune cage. She tasks you with finding her son, who became this area's boss {{c|unique|Captain Hartlin}}.
+After traversing Kedge Bay, Tujen is able to be summoned at the entrance of Journey's End, where you find Freya Hartlin trapped within a rune cage. She tasks you with finding her son, who became this area's boss Captain Hartlin.
 
-Defeating {{c|unique|Captain Hartlin}} rewards {{c|quest|Verisium Ingots}}, which needs to be brought back to Kingsmarch to Dannig, who uses the Verisium to craft {{c|quest|page=Verisium Spikes}}. 
+Defeating Captain Hartlin rewards Verisium Ingots, which needs to be brought back to Kingsmarch to Dannig, who uses the Verisium to craft quest. 
 
-These spikes can be used back in Journey's End to free Freya Hartlin by using them on the Karui Totems around her. After freeing her, she sheds her disguise and reveals herself to be the Trickster God Tangmazu. This will trigger a tutorial Delirium encounter with a guaranteed {{c|unique|Omniphobia, Fear Manifest}} spawn.
+These spikes can be used back in Journey's End to free Freya Hartlin by using them on the Karui Totems around her. After freeing her, she sheds her disguise and reveals herself to be the Trickster God Tangmazu. This will trigger a tutorial Delirium encounter with a guaranteed Omniphobia, Fear Manifest spawn.
 
 ## Rewards
 * 7,500 Gold
@@ -31,7 +30,7 @@ These spikes can be used back in Journey's End to free Freya Hartlin by using th
 ## Quest log
 Speak to Tujen to start the quest.
 
-Tujen: {{quote|Before you go... perhaps I can ask a favour. See, Kingsmarch trade has seen better days. Ships go out and they don't come back. And that kinda shite is bad for business...}}
+Tujen: Before you go... perhaps I can ask a favour. See, Kingsmarch trade has seen better days. Ships go out and they don't come back. And that kinda shite is bad for business...
 
 * Ranger: The water is not my home... but what do you need?  
 * Huntress: What's the problem then?  
@@ -41,7 +40,7 @@ Tujen: {{quote|Before you go... perhaps I can ask a favour. See, Kingsmarch trad
 * Warrior: What's the cause of this?  
 * Mercenary: Alright. Who I gotta kill? 
 
-Tujen: {{quote|A local island we call 'Journey's End' is spewing out blasted fog all over the sea, as thick as mud! The Karui know all about it, but won't seem to touch it. Somethin' has to be done.}}  
+Tujen: A local island we call 'Journey's End' is spewing out blasted fog all over the sea, as thick as mud! The Karui know all about it, but won't seem to touch it. Somethin' has to be done.  
 
 * Ranger: How can we get there?  
 * Huntress: But how will we fare through that fog?  
@@ -51,7 +50,7 @@ Tujen: {{quote|A local island we call 'Journey's End' is spewing out blasted fog
 * Warrior: How will we find our way through the fog?  
 * Mercenary: Sure. But how we gettin' there? 
 
-Tujen: {{quote|Makoru can do it. She's Karui, and grew up on these waters. If anyone can get you there, it's her, no doubt.}}
+Tujen: Makoru can do it. She's Karui, and grew up on these waters. If anyone can get you there, it's her, no doubt.
 
 * Ranger: I'll look into it.  
 * Huntress: Spirit guide me, this fog won't linger.  
@@ -61,7 +60,7 @@ Tujen: {{quote|Makoru can do it. She's Karui, and grew up on these waters. If an
 * Warrior: I'll do what I can.  
 * Mercenary: A job's a job. Sure thing. 
 
-Tujen: {{quote|We'd be in your debt! And... I've got somethin' special with your name on it... ... if you can clear that bloody fog!}}
+Tujen: We'd be in your debt! And... I've got somethin' special with your name on it... ... if you can clear that bloody fog!
 
 ### Speak to Makoru to travel to Kedge Bay
 Speak to Makoru to travel to Kedge Bay
@@ -89,7 +88,7 @@ Find Captain Hartlin.
 ### Kill Captain Hartlin
 Captain Hartlin has, unfortunately, died and become an undead horror. Slay him and put him out of his misery.
 
-Captain Hartlin: {{c|quest|Do not... believe his lies...}}
+Captain Hartlin: Do not... believe his lies...
 
 ### Pick up the Verisium
 Captain Hartlin is dead, but you have found the Verisium needed to release Freya from her trap. Pick it up.
@@ -122,7 +121,7 @@ Obtain Verisium Spikes.
 ### Return to Freya Hartlin
 Dannig has forged the Verisium you found into runed spikes that can hopefully release Freya Hartlin from her trap at Journey's End. Bring them to her.
 
-Freya Hartlin: {{quote|You have the Verisium spikes? Quickly, impale these totems!}}
+Freya Hartlin: You have the Verisium spikes? Quickly, impale these totems!
 
 ### Free Freya Hartlin
 Use the runed Verisium spikes to free Freya Hartlin.
@@ -132,15 +131,15 @@ Click one the five Karui Totems surrounding Freya Hartlin.
 ### Survive the Madness
 Freya Hartlin was not all that she appeared to be. Survive the madness.
 
-Freya Hartlin: {{c|quest|Heh heh... thank you kindly... I am finally free!}}
+Freya Hartlin: Heh heh... thank you kindly... I am finally free!
 
-Tujen: {{c|quest|Oh, shite! What's going on? Ugh, we've been played, 'aven't we? I'm out of here!}}
+Tujen: Oh, shite! What's going on? Ugh, we've been played, 'aven't we? I'm out of here!
 
 Freya Hartlin transforms into Tangmazu and disappears into the Delirium Mirror.
 
-The Raven: {{c|quest|It was only a matter of time before someone like you played the hero.}}
+The Raven: It was only a matter of time before someone like you played the hero.
 
-The Raven: {{c|quest|I hope you enjoy my parting gift. I'll see you soon...}}
+The Raven: I hope you enjoy my parting gift. I'll see you soon...
 
 Complete the Delirium encounter and defeat Omniphobia, Fear Manifest.
 
@@ -159,13 +158,7 @@ Use the Mist-shrouded Tome.
 Quest Complete - You have survived the mist and slain Omniphobia, Fear Manifest.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* The Blind Beast no longer drops a Bile-soaked Tome. Instead, the Dark Mists quest now grants a Mist-shrouded Tome (which grants two Weapon Set Passive Skill Points) in addition to its existing rewards (Uncut Skill Gem and Gold).
-}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Quests}}
+- 0.4.0: The Blind Beast no longer drops a Bile-soaked Tome. Instead, the Dark Mists quest now grants a Mist-shrouded Tome (which grants two Weapon Set Passive Skill Points) in addition to its existing rewards (Uncut Skill Gem and Gold).
+
+- 0.3.0: Introduced to the game.

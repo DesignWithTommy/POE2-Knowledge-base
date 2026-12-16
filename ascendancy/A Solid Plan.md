@@ -9,8 +9,5 @@ Stats: Persistent Buffs have 50% less Reservation
 A Solid Plan is a notable Ascendancy passive skill for the Tactician that grants less reservation cost to Persistent Buff skills.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: Introduced to the game.

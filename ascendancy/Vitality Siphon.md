@@ -9,11 +9,7 @@ Stats: 20% of Spell Damage Leeched as Life
 Vitality Siphon is a notable Ascendancy passive skill for the Blood Mage that grants life leech from spell damage.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* The Vitality Siphon Notable Passive Skill now grants 20% of Spell Damage Leeched as Life (previously 10%).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.5.0: The Vitality Siphon Notable Passive Skill now grants 20% of Spell Damage Leeched as Life (previously 10%).
+
+- 0.1.0: Introduced to the game.

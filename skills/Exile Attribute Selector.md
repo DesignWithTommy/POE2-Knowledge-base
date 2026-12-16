@@ -6,14 +6,8 @@ categories: Atlas notable passive skills
 
 Stats: (not in wiki data)
 
-Exile Attribute Selector is a Notable Atlas passive skill. Once allocated, the player can select one of the following options: {{psl|Warrior Culture}}, {{psl|Intelligensia}}, or {{psl|Rugged Individualism}}.
+Exile Attribute Selector is a Notable Atlas passive skill. Once allocated, the player can select one of the following options: Warrior Culture, Intelligensia, or Rugged Individualism.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.2.0: Introduced to the game.

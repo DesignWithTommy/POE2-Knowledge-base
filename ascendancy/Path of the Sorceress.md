@@ -11,8 +11,5 @@ Path of the Sorceress is an Ascendancy passive skill for the Pathfinder that gra
 This passive requires Path Seeker to be allocated first. It is mutually exclusive with Path of the Warrior.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Introduced to the game.

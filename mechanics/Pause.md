@@ -19,23 +19,13 @@ If you lag (client does not respond for >100ms), the server gets paused, regardl
 The game cannot be paused while in certain content: Pinnacle encounters, and during the Zarokh, the Eternal and Trialmaster boss fights.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* While the game is paused, you can now open and inspect your inventory, character screen, and skill screen, and hover over any buffs or debuffs present on you or bosses you are fighting.
-* The pause menu can now be minimised by pressing the arrow button in the top right corner.
-}}
-{{Version history table row|0.3.0|
-* When using a controller you can now remove buffs from your character when the game is paused.
-}}
-{{Version history table row|0.2.0d|
-* (Hotfix 2) The game now automatically pauses while a respawn is in progress.
-}}
-{{Version history table row|0.1.1|
-* The game now pauses by default if a controller becomes disconnected, with an option in the Game tab to instead disconnect.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 1.0.0: While the game is paused, you can now open and inspect your inventory, character screen, and skill screen, and hover over any buffs or debuffs present on you or bosses you are fighting.; The pause menu can now be minimised by pressing the arrow button in the top right corner.
+
+- 0.3.0: When using a controller you can now remove buffs from your character when the game is paused.
+
+- 0.2.0d: (Hotfix 2) The game now automatically pauses while a respawn is in progress.
+
+- 0.1.1: The game now pauses by default if a controller becomes disconnected, with an option in the Game tab to instead disconnect.
+
+- 0.1.0: Introduced to the game.

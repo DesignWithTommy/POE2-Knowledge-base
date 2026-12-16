@@ -18,25 +18,10 @@ Giant's Blood is located on the bottom left side of the passive skill tree.
 ## Related unique items
 These unique items have the Giant's Blood modifier, which grants the effects of this keystone. These effects do not double up by also having the keystone allocated.
 
-{{Drop enabled unique item table
-|tables=item_stats
-|join=items._pageID=item_stats._pageID
-|where=items.stat_text LIKE "%Giant%Blood%%" OR items.stat_text LIKE "%Random%Keystone%"
-|large=1
-|base_item=1
-|level=1
-|stat=1
-}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.3.0|
-* The Giant's Blood Keystone Passive Skill now halves the amount of Life granted by Strength.
-}}
-{{Version history table row|0.2.0|
-* The Giant's Blood Keystone Passive Skill now has "Triple Attribute requirements of Martial Weapons". This previously only affected Axes, Maces and Swords, but was described as "weapons".
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.3.0: The Giant's Blood Keystone Passive Skill now halves the amount of Life granted by Strength.
+
+- 0.2.0: The Giant's Blood Keystone Passive Skill now has "Triple Attribute requirements of Martial Weapons". This previously only affected Axes, Maces and Swords, but was described as "weapons".
+
+- 0.1.0: Introduced to the game.

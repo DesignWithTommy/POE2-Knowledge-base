@@ -19,11 +19,7 @@ The ignites are dealing chaos damage over time with this keystone, this means th
 Blackflame Covenant is located on the north-west of the Witch/Sorceress side of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.1|
-* (Hotfix 5) Fixed a bug where the Blackflame Covenant keystone passive skill's "Ignite inflicted with Fire Spells deals Chaos Damage instead of Fire Damage" stat still checked whether you could inflict ignite based on whether you were capable of dealing fire damage. It now checks whether you are capable of dealing chaos damage.
-}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.5.1: (Hotfix 5) Fixed a bug where the Blackflame Covenant keystone passive skill's "Ignite inflicted with Fire Spells deals Chaos Damage instead of Fire Damage" stat still checked whether you could inflict ignite based on whether you were capable of dealing fire damage. It now checks whether you are capable of dealing chaos damage.
+
+- 0.3.0: Introduced to the game.

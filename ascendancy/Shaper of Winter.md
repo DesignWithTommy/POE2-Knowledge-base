@@ -9,8 +9,5 @@ Stats: All Damage from Hits Contributes to Chill Magnitude
 Shaper of Winter is a notable Ascendancy passive skill for the Stormweaver that lets all damage types from hits to contribute towards Chill magnitude. 
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

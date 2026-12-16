@@ -15,16 +15,9 @@ This keystone allows you to place totems without spending the required charges t
 Ancestral Bond is located on the top left side of the passive skill tree.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* The Ancestral Bond Keystone Passive now has: Your Totem Limit is doubled, No Charge requirement for placing Totems, Totems reserve 75 Spirit each. To clarify, despite Spell Totem having the Spell tag, summoning the totem itself is not a spell so costs added to spells are not added to summoning a Spell Totem.
-}}
-{{Version history table row|0.3.0|
-* The Ancestral Bond Keystone Passive Skill now has Totems reserve 75 Spirit each (previously 100).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{sister|poewiki}}
+- 0.5.0: The Ancestral Bond Keystone Passive now has: Your Totem Limit is doubled, No Charge requirement for placing Totems, Totems reserve 75 Spirit each. To clarify, despite Spell Totem having the Spell tag, summoning the totem itself is not a spell so costs added to spells are not added to summoning a Spell Totem.
+
+- 0.3.0: The Ancestral Bond Keystone Passive Skill now has Totems reserve 75 Spirit each (previously 100).
+
+- 0.1.0: Introduced to the game.

@@ -14,10 +14,9 @@ Collected Hiveblood is stored at The Genesis Tree in the Monastery of the Keeper
 Hiveblood is consumed when using Wombgifts at the Genesis Tree to create currency, rings, amulets, belts, and other Breach-related rewards.
 
 ## Version history
-{| class="wikitable"
-! Version
-! Changes
-|-
+
+| Version
+| Changes
+
 | 0.5.0
 | Introduced to the game.
-|}

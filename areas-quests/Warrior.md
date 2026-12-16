@@ -4,32 +4,6 @@ last_edit: 2026-06-13T18:54:14Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Character classes
 
-{{Infocard
-| header = The Warrior
-| 1= 
-| 2= 
-{{c|default|Gender:}} {{c|normal|M}}
-
-{{c|default|Strength:}} {{c|normal|15}}
-
-{{c|default|Dexterity:}} {{c|normal|7}}
-
-{{c|default|Intelligence:}} {{c|normal|7}}
-
-{{c|default|Weapon:}} {{c|normal|Mace}}
-* Wooden Club
-* Splintered Tower Shield
-* Rolling Slam
-
-|3 = {{c|default|Ascendancies:}}
-
- Titan
-
- Warbringer
-
- Smith of Kitava
-
-}}
 I wanted very little for myself. A forge, a bed. They took that all away when they burned down my home. Give me one good hammer, and they will find that there is nothing more dangerous than a man of peace roused to war.
 
 The Warrior is a strength-oriented class that specializes in mace and shield skills.
@@ -48,8 +22,6 @@ Warriors can specialize into one of these three Ascendancy classes:
 ## Lore
 The Warrior is an orphan born into a family of Karui slaves, but was separated from them as a young child. He washed up on the shores of Ogham and was found by the blacksmith Renly, who adopted and raised him in Clearfell as an Ezomyte.
 
-## Dialogues
-### Entering locations
 #### Act 1
 * The Riverbank: Have to... keep moving...
 * Clearfell Encampment: 
@@ -111,7 +83,6 @@ The Warrior is an orphan born into a family of Karui slaves, but was separated f
 * The Ziggurat Refuge: I take it that wasn't a nightmare...
 * The Temple of Chaos: I can handle any challenge.
 
-### Boss defeated
 #### Act 1
 * The Bloated Miller: I'm sorry Branoc... It was me or you...
 * Beira of the Rotten Pack: —
@@ -172,7 +143,6 @@ The Warrior is an orphan born into a family of Karui slaves, but was separated f
 ** I run with the First Ones!
 ** I have perfected the craft!
 
-### Combat
 #### Using skill
 * Crush them!
 * Destruction!
@@ -199,7 +169,6 @@ The Warrior is an orphan born into a family of Karui slaves, but was separated f
 * Cower!
 * Fear will best you!
 
-### Miscellaneous
 #### Act 3
 * Using first lever in The Matlan Waterways: It still works!
 * Using final lever in The Matlan Waterways: Craiceann, relinquish your waters!
@@ -261,7 +230,6 @@ The Warrior is an orphan born into a family of Karui slaves, but was separated f
 * Back to the forge with this one.
 * I have a different plan.
 
-## Gameplay video
 ## Gallery
 File:Warrior wanted poster.webp | The warrior's missing persons poster.
 File:Warrior character class.jpg | 
@@ -270,13 +238,7 @@ File:Warrior character class.jpg |
 The Warrior class was originally called "the Brute".
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Added the new Smith of Kitava Ascendancy Class for the Warrior.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Characters}}
+- 0.2.0: Added the new Smith of Kitava Ascendancy Class for the Warrior.
+
+- 0.1.0: Introduced to the game.

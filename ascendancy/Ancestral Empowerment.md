@@ -14,8 +14,5 @@ It does not apply to Slam skills used by your Totems.
 When used with Fist of War III, Every second Slam Skill you use yourself is Ancestrally Boosted bypasses the 14 second wait period while still benefitting from the doubled Ancestral Boost bonus from the support gem.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Introduced to the game.

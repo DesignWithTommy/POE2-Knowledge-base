@@ -8,13 +8,9 @@ Stats: (not in wiki data)
 
 Indomitable Will is a keystone passive skill that changes your modifiers to stun and ailment thresholds based on Energy Shield to be based on Mana instead.
 
-## Mechanics
 ## Location
 Indomitable Will is located to the north-west of the Witch/Sorceress starting location.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: Introduced to the game.

@@ -8,17 +8,8 @@ Stats: Expeditions may now contain Verisium Sentries
 
 Buried Ambition is a Notable Expedition Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.4|
-* Renamed from Timed Detonations.
-* Expeditions may now contain Verisium Sentries
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Expedition}}
-{{Navbox Endgame}}
+- 0.5.4: Renamed from Timed Detonations.; Expeditions may now contain Verisium Sentries
+
+- 0.1.0: Introduced to the game.

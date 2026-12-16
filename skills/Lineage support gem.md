@@ -18,28 +18,8 @@ Lineage support gems cannot be engraved using an Uncut Support Gem and can only 
 ### Global drop lineage supports
 The following lineage support gems can drop anywhere:
 
-{{Drop enabled gem table
-|where=items.class_id="Support Skill Gem"
-   AND skill_gems.gem_tags HOLDS "Lineage"
-   AND items.is_drop_restricted = false
-   OR items.name = "Bhatair's Vengeance"
-|gem_tier=false
-|drop_level=1
-}}
-
 ### Drop-restricted lineage supports
 The following lineage support gems can only be found from certain encounters or bosses:
-
-{{Drop enabled gem table
-|where=items.class_id="Support Skill Gem"
-   AND skill_gems.gem_tags HOLDS "Lineage"
-   AND items.is_drop_restricted = true
-   AND items.drop_text LIKE "%Drops%"
-   OR items.name = "Zarokh's Revolt"
-|orderBy = items.drop_text, items.name
-|gem_tier=false
-|drop=1
-}}
 
 ## Drop-disabled lineage supports
 The following lineage support gems are no longer obtainable:
@@ -47,16 +27,9 @@ The following lineage support gems are no longer obtainable:
 * Brutus' Brain
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* World-Drop Lineage Supports are now less common overall. Specific Lineage supports have been adjusted relative to others.
-}}
-{{Version history table row|0.3.1|
-* Enabled the Romira's Requital and Kalisa's Crescendo Lineage Support Gems, which were mistakenly not able to drop. They are now in the global drop pool.
-}}
-{{Version history table row|0.3.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Skills}}
+- 0.4.0: World-Drop Lineage Supports are now less common overall. Specific Lineage supports have been adjusted relative to others.
+
+- 0.3.1: Enabled the Romira's Requital and Kalisa's Crescendo Lineage Support Gems, which were mistakenly not able to drop. They are now in the global drop pool.
+
+- 0.3.0: Introduced to the game.

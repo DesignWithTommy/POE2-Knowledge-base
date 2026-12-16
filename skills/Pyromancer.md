@@ -9,11 +9,7 @@ Stats: 20% increased Fire Damage / 10% increased Cast Speed while Ignited / 5% r
 Pyromancer is a notable passive skill.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.4|
-* Fixed a bug where there were two "Arsonist" Passive Skills, one has been renamed to "Pyromancer".
-}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.5.4: Fixed a bug where there were two "Arsonist" Passive Skills, one has been renamed to "Pyromancer".
+
+- 0.5.0: Introduced to the game.

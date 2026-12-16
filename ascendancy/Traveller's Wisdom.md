@@ -14,14 +14,7 @@ Instead of +5 to Strength, Dexterity, or Intelligence, you can select these alte
 * 5% increased Cost Efficiency
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Traveller's Wisdom now requires Path Seeker. Traveller's Wisdom now instead grants Attribute Passive Skills offer additional Options:
-** 5% increased Damage
-** 5% increased Global Defences
-** 5% increased Cost Efficiency
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Traveller's Wisdom now requires Path Seeker. Traveller's Wisdom now instead grants Attribute Passive Skills offer additional Options:; ; 5% increased Damage; ; 5% increased Global Defences; ; 5% increased Cost Efficiency
+
+- 0.1.0: Introduced to the game.

@@ -8,12 +8,6 @@ Stats: 5% increased effect of Explicit Modifiers on Tablets
 
 Tablet Effect is an Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.1.0: Introduced to the game.

@@ -4,10 +4,6 @@ last_edit: 2025-10-07T10:41:06Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Act 3 areas, Areas
 
-{{Query area infoboxes
-|where=areas.id="G3_12"
-|cats=yes
-}}
 Temple of Kopec is an area in Act 3. This area has a waypoint and is connected to Ziggurat Encampment.
 
 __TOC__
@@ -22,29 +18,17 @@ The area has a triangular indoor layout composed of three floors and a boss aren
 The exit of the second floor is on the side with the rift in the ground.
 
 ## Quests
-* {{Ql|Legacy of the Vaal}}
+* Legacy of the Vaal
 
 ## Monsters
-* {{c|unique|Ketzuli, High Priest of the Sun}}
+* Ketzuli, High Priest of the Sun
 * Priest of the Sun
 * Bloodrite Guard
 * Bloodrite Priest
 * Adorned Miscreation
 
-{{Area item drops|area_id=G3_12}}
-
-## Videos
-{{#ev:youtube|p7nT9CyxSLE|||OST: Temple of Kopec (Early Access)}}
-
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.1|
-* Improved performance of areas with very bright lights that cast many shadows (notably the Temple of Kopec and The Ziggurat Refuge).
-* Fixed an issue where the checkpoint for the Temple of Kopec Boss fight could sometimes take you to the first checkpoint in the area.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox World}}
+- 0.1.1: Improved performance of areas with very bright lights that cast many shadows (notably the Temple of Kopec and The Ziggurat Refuge).; Fixed an issue where the checkpoint for the Temple of Kopec Boss fight could sometimes take you to the first checkpoint in the area.
+
+- 0.1.0: Introduced to the game.

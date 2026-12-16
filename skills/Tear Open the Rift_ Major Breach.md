@@ -8,13 +8,6 @@ Stats: Revealing Breach Strongholds will consume an additional Breachstone if ab
 
 Tear Open the Rift: Major Breach is a Breach Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Breach}}
-{{Navbox Endgame}}
+- 0.5.0: Introduced to the game.

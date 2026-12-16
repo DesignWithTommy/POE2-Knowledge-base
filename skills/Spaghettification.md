@@ -12,11 +12,7 @@ Spaghettification is a notable passive skill.
 This passive skill is a reference to the spaghettification phenomenon. Additionally, all of the stats have a value equal to a prime number.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* The Spaghettification Notable Passive Skill now grants +13 to all Attributes, instead of 7% increased Attributes. It also now provides -7% to Chaos Resistance (previously -13%).
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: The Spaghettification Notable Passive Skill now grants +13 to all Attributes, instead of 7% increased Attributes. It also now provides -7% to Chaos Resistance (previously -13%).
+
+- 0.1.0: Introduced to the game.

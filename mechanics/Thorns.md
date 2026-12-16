@@ -4,8 +4,8 @@ last_edit: 2026-10-29T15:54:35Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Combat mechanics
 
-{{Keyword infobox|Thorns}}
-{{Keyword infobox|ThornsRetaliation}}
+Thorns
+ThornsRetaliation
 Thorns is a stat that deals damage to enemies that hit you with a melee attack. Mechanically, this works as if enemies are "hitting" themselves and triggers "all damage" effects back at them. Thorns damage is not attack damage or spell damage and is not affected by modifiers specific to those.
 
 __TOC__
@@ -20,7 +20,7 @@ Thorns is not an attack or spell. It is its own separate thing.
 ### Retaliating with thorns
 When you have any thorns damage, you automatically retaliate with thorns after any melee hit you take, including blocked hits and hits that deal no damage, but not evaded hits.
 
-The Thorns can Retaliate against all Hits modifier on Crown of the Pale King causes you to automatically retaliate with thorns after any hit, not just melee ones. Undying Hate can roll the {{psl|Toll of Agony}} desecrated notable skill, which has a similar 25% chance for Thorns to Retaliate against Non-Melee Hits if you have at least 200 Tribute modifier.
+The Thorns can Retaliate against all Hits modifier on Crown of the Pale King causes you to automatically retaliate with thorns after any hit, not just melee ones. Undying Hate can roll the Toll of Agony desecrated notable skill, which has a similar 25% chance for Thorns to Retaliate against Non-Melee Hits if you have at least 200 Tribute modifier.
 
 Retaliation is not a skill, or part of a skill. It is not an attack, or melee, or a hit with any weapon, nor is it a spell. Only global modifiers and thorns modifiers apply to it.
 
@@ -42,7 +42,7 @@ However, thorns is not an attack or spell, so modifiers to attack or spell damag
 Though thorns damage is never a hit with any weapon or kind of weapon, when Dealing your Thorns Damage with a weapon, that weapon's attack speed, and all modifiers to it, can be very relevant to your actual damage per second.
 
 ### Critical hits
-The default Thorns Critical Hit Chance is 0%, so thorns will never score a critical hit on its own. The +x% to Thorns Critical Hit Chance modifier, found on the notable passive {{psl|Thornhide}} (+6%) as well as the unique items page=Briarpatch (+25%) and Heart of the Well (one of many random modifiers, +(2-4)%), grant Thorns a base chance to critically hit. Because the base chance granted by page=Briarpatch is very large (and can be improved further by the others), it is very easy to achieve 100% Thorns Critical Hit Chance.
+The default Thorns Critical Hit Chance is 0%, so thorns will never score a critical hit on its own. The +x% to Thorns Critical Hit Chance modifier, found on the notable passive Thornhide (+6%) as well as the unique items page=Briarpatch (+25%) and Heart of the Well (one of many random modifiers, +(2-4)%), grant Thorns a base chance to critically hit. Because the base chance granted by page=Briarpatch is very large (and can be improved further by the others), it is very easy to achieve 100% Thorns Critical Hit Chance.
 
 ### Ailments
 Thorns damage can inflict all ailments like any other damage. Modifiers affecting the chance or magnitude of ailments, or allowing more damage types to contribute to an ailment, work normally with thorns damage.
@@ -56,171 +56,28 @@ Brambleslam, page=Briarpatch (skill gem), Caltrops, and Trail of Caltrops do not
 ## Gems
 A list of gems that interact with thorns damage:
 
-### Gaining thorns damage
-{{Drop enabled gem table
-|where=(
-  items.stat_text REGEXP "\\(\\d+-\\d+\\) \\[\\[thorns" 
-  OR items.stat_text REGEXP "gain .* \\[\\[thorns"
-  OR items.stat_text REGEXP "grants .* thorns"
-)
-|orderBy=skill_gems.gem_tier, skill_gems.primary_attribute
-|responsive=1
-}}
-
-### Scaling thorns damage
-{{Drop enabled gem table
-|where=(items.stat_text REGEXP "increased \\[\\[thorns")
-|orderBy=skill_gems.gem_tier, skill_gems.primary_attribute
-|responsive=1
-}}
-
-### Dealing thorns damage
-{{Drop enabled gem table
-|where=(items.stat_text REGEXP "deals? your \\[\\[thorns" OR items.name = "Quill Burst")
-|orderBy=skill_gems.gem_tier, skill_gems.primary_attribute
-|responsive=1
-}}
-
 ### Scaling with thorns damage
 The following gems do not deal or affect thorns damage, but modifiers to thorns damage can affect them.
 
-{{Drop enabled gem table
-|where=(items.stat_text REGEXP "to \\[?\\[?thorns\\]?\\]? damage apply .* this skill")
-|orderBy=skill_gems.gem_tier, skill_gems.primary_attribute
-|responsive=1
-}}
-
-## Related items
 ### Related modifiers
 A prefix granting # to # Physical Thorns Damage can roll on magic and rare belts, body armours, and shields.
 
-### Essences
-{{Drop enabled base item table
-|where = items.class_id = "StackableCurrency"
-   AND items.name LIKE "Essence of Hysteria%"
-|large=1
-|drop_level=1
-|stack_size=1
-|description=1
-|drop_text=1
-}}
-
-### Augments
-{{Drop enabled base item table
-|tables=augments
-|join=items._pageID=augments._pageID
-|where = items.class_id = "SoulCore"
-   AND (augments.stat_text LIKE "%thorns%" OR augments.stat_text_bonded LIKE "%thorns%")
-|large=1
-|drop_level=1
-|augment_stats=1
-|augment_limit=1
-|augment_stats_bonded=1
-}}
-
-### Unique Items
-#### Added physical thorns damage
-{{Drop enabled unique item table
-|tables = item_stats
-|join = item_stats._pageID=items._pageID
-|where = 
-    items.stat_text REGEXP "\\d+\\)? \\[\\[physical\\]\\] \\[\\[thorns"
-    OR items.stat_text REGEXP "gain \\[?\\[?physical\\]?\\]? \\[?\\[?thorns"
-    OR items.stat_text REGEXP "added \\[?\\[?physical\\]?\\]? \\[?\\[?thorns"
-|stat=1
-|large=1
-}}
-
-#### Added elemental thorns damage
-{{Drop enabled unique item table
-|tables = item_stats
-|join = item_stats._pageID=items._pageID
-|where = 
-    items.stat_text REGEXP "\\d+\\)? \\[\\[fire\\]\\] \\[\\[thorns"
-    OR items.stat_text REGEXP "\\d+\\)? \\[\\[cold\\]\\] \\[\\[thorns"
-    OR items.stat_text REGEXP "\\d+\\)? \\[\\[lightning\\]\\] \\[\\[thorns"
-    OR items.stat_text REGEXP "thorns damage\\]\\] equal to"
-|stat=1
-|large=1
-}}
-
-#### Dealing thorns damage
-{{Drop enabled unique item table
-|tables = item_stats
-|join = item_stats._pageID=items._pageID
-|where = 
-    items.stat_text REGEXP "deal your \\[\\[thorns"
-|stat=1
-|large=1
-}}
-
-#### Increased thorns damage
-{{Drop enabled unique item table
-|tables = item_stats
-|join = item_stats._pageID=items._pageID
-|where = 
-    items.stat_text REGEXP "increased \\[\\[thorns\\]\\] damage"
-|stat=1
-|large=1
-}}
-
-#### Thorns base critical hit chance
-{{Drop enabled unique item table
-|tables = item_stats
-|join = item_stats._pageID=items._pageID
-|where = 
-    items.stat_text REGEXP "to thorns \\[\\[critical hit\\]\\] chance"
-|stat=1
-|large=1
-}}
-
 ## Related passive skills
 The following passive skills are related to thorns:
-{{Query base passive skills
-|where=
-  passive_skill_stats.id LIKE "%thorns%"
-}}
 
 ### Paths Not Taken passive skills
-The following passive skills are exclusive the Oracle with {{psl|The Unseen Path}} allocated:
-{{Passive skill table
-|q_tables=passive_skill_stats
-|q_join=passive_skills._pageID=passive_skill_stats._pageID
-|q_where=
-  passive_skills.id LIKE "oracle_%" AND passive_skills.stat_text > ""
-  AND passive_skill_stats.id LIKE "%thorns%"
-|large=1
-|stat_text=1
-}}
+The following passive skills are exclusive the Oracle with The Unseen Path allocated:
 
 ### Undying Hate passive skills
 item_name=Undying Hate can transform notable passives in its radius into the following passives related to thorns:
-{{Passive skill table
-|q_tables=passive_skill_stats
-|q_join=passive_skills._pageID=passive_skill_stats._pageID
-|q_where=
-  (passive_skills.id LIKE "Abyss_notable%" OR passive_skills.id LIKE "AbyssJewelHistoricOverride%")
-  AND passive_skills.stat_text > ""
-  AND passive_skill_stats.id LIKE "%thorns%"
-|large=1
-|stat_text=1
-}}
 
 ### Ascendancy passive skills
 The following Ascendancy passive skills are related to thorns:
-{{Query ascendancy passive skills
-|where=passive_skill_stats.id LIKE "%thorns%"
-}}
 
 ## Version History
-{{Version history table header}}
-{{Version history table row|0.2.0e|
-* Fixed a bug where it was possible to apply Thorns damage to yourself, such as through using the Crown of the Pale King and Fireflower Unique Items.
-}}
-{{Version history table row|0.2.0|
-* Physical Thorns damage on Rare item Modifiers has been buffed by up to 3.5 times for the highest tier modifier, scaling down to unchanged for the lowest tier modifier.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0e: Fixed a bug where it was possible to apply Thorns damage to yourself, such as through using the Crown of the Pale King and Fireflower Unique Items.
+
+- 0.2.0: Physical Thorns damage on Rare item Modifiers has been buffed by up to 3.5 times for the highest tier modifier, scaling down to unchanged for the lowest tier modifier.
+
+- 0.1.0: Introduced to the game.

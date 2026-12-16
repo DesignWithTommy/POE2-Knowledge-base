@@ -11,11 +11,7 @@ Imploding Impacts is a notable Ascendancy passive skill for the Warbringer that 
 The amount of broken Armour below 0 is capped at the enemy's base armour rating (Ex. An enemy with 750 Armour can have up to -750 Armour). The Fully Broken Armour debuff will still be applied as usual if Armour is broken to or below 0.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0|
-* Imploding Impacts now also grants Fully Broken Armour you inflict increases all Damage Taken from Hits instead.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.4.0: Imploding Impacts now also grants Fully Broken Armour you inflict increases all Damage Taken from Hits instead.
+
+- 0.1.0: Introduced to the game.

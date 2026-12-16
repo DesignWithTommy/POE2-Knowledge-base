@@ -4,10 +4,6 @@ last_edit: 2026-08-30T13:43:01Z
 status: NOT edited since 1.0.0 (Dec 11, 2026), check patches/Version 1.0.0.md
 categories: Areas, Articles with missing files, Map areas
 
-{{Query area infoboxes
-|where=areas.id="MapSunTemple"
-|cats=yes
-}}
 Sun Temple is a map location on the Atlas, found in the Vaal City biome.
 
 Its boss is Tonqui, Seer of the Sun.
@@ -29,10 +25,5 @@ There are 4 checkpoints:
 * 1 at the entrance of the third triangle (boss)
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.1.0: Introduced to the game.

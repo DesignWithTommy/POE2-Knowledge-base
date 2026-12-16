@@ -3,21 +3,17 @@ source: https://www.poe2wiki.net/wiki/Una
 last_edit: 2026-12-13T21:41:34Z
 categories: Act 1 NPCs
 
-{{NPC
-|portrait = Una portrait.png
-|name         = Una
-|fullname     = 
-|area1        = Clearfell Encampment (Act 1)
-|function     = Vendor
-|quest1       = Secrets in the Dark
-|image        = Una NPC screenshot.jpg
-}}
+- portrait: Una portrait.png
+- name: Una
+- area1: Clearfell Encampment (Act 1)
+- function: Vendor
+- quest1: Secrets in the Dark
+- image: Una NPC screenshot.jpg
 
 Una is an NPC that lives in the Clearfell Encampment in Act 1. She can also be summoned to The Grelwood and The Grim Tangle.
 
 As a vendor, she sells non-martial weapons and jewellery. She can also disenchant items with rarity.
 
-## Dialogues
 ### Introduction (Warrior)
 You're alive! I know you and I never met in the village, but Renly hasn't stopped worrying about you since he arrived here. This is the first bit of good news we've had!
 
@@ -171,9 +167,8 @@ So if we are to heal this land, we must find this 'Seed'. Beyond our clan graves
 ## Una's songs
 After completing the quest The Lost Lute by returning Una's Lute to Una, she can then play a selection of songs referencing stories and themes throughout Wraeclast.
  
-{{#ev:youtube|yDHhqAP_Duk|300||"A Siren's Call", referencing the story of Merveil, and the theme of [https://youtu.be/PnatAyWkS6M?si=IN1i32vQuAhKXUqt&t=166 Merveil's Caverns in PoE1].}}
 
-{{quote|Siren's call, strong as the tide,
+Siren's call, strong as the tide,
 
 none could save her, nor could she hide.
 
@@ -189,11 +184,9 @@ What fate had destined,
 
 his gift had wrought for her...
 
-Maddening love.}}
+Maddening love.
 
-{{#ev:youtube|HA9Tfj8Vt58|300||"Lioneye", referencing the story of Lioneye, and the theme of [https://www.youtube.com/watch?v=LEMJ5M1gc1Y Lioneye's Watch (Act 6) in PoE1].}}
-
-{{quote|Lioneye, see what shadows claimed that night
+Lioneye, see what shadows claimed that night
 
 when Kaom crowned your brow.
 
@@ -213,11 +206,9 @@ When Karui made their stand.
 
 Oh Lioneye, who will mourn you?
 
-Lioneye, you earned your fate.}}
+Lioneye, you earned your fate.
 
-{{#ev:youtube|T7XJT8n2CE8|300||"Lord of the Trial", referencing the story of Emperor Izaro and the Eternal Labyrinth.}}
-
-{{quote|Try as he may, he failed to sire
+Try as he may, he failed to sire
 
 and in his conceit, a challenge he designed.
 
@@ -227,19 +218,12 @@ The greatest descent, as the goddess may deem.
 
 Lord of the Trial, upon the Imperial throne.
 
-Betrayed to be Eternal, meet the goddess he atones.}}
+Betrayed to be Eternal, meet the goddess he atones.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* You can now summon Una into the Grim Tangle immediately after freeing the Hooded One from the Tree of Souls, rather than first having to return to Clearfell.
-}}
-{{Version history table row|0.1.1b|
-* Fixed a bug where Una was not playing the audio for her song selections.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox NPCs}}
+- 1.0.0: You can now summon Una into the Grim Tangle immediately after freeing the Hooded One from the Tree of Souls, rather than first having to return to Clearfell.
+
+- 0.1.1b: Fixed a bug where Una was not playing the audio for her song selections.
+
+- 0.1.0: Introduced to the game.

@@ -15,8 +15,5 @@ You deal no Damage over Time: This mod only affects the user with this keystone.
 Withering Disintegration is located to the north-east of the Witch/Sorceress starting location.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|1.0.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 1.0.0: Introduced to the game.

@@ -8,15 +8,8 @@ Stats: 50% increased Duration of Buffs granted by Shrines
 
 Seasonal Blessing is a Notable Atlas passive tree.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* No longer specifies it only increases the effect and duration of shrine buffs on players.{{Undocumented}}
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.2.0: No longer specifies it only increases the effect and duration of shrine buffs on players.
+
+- 0.1.0: Introduced to the game.

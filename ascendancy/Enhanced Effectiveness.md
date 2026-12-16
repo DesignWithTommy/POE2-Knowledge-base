@@ -16,11 +16,7 @@ With this passive, each attributes grants the following:
 Note that the effects which replace an attribute's inherent bonuses, such as the keystones from Heroic Tragedy and Irongrasp will not get doubled from this passive, as they have the line "Gain no inherent bonuses from Strength/Dexterity/Intelligence".
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* The Enhanced Effectiveness Ascendancy Passive Skill now also grants 20% less Attributes.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: The Enhanced Effectiveness Ascendancy Passive Skill now also grants 20% less Attributes.
+
+- 0.1.0: Introduced to the game.

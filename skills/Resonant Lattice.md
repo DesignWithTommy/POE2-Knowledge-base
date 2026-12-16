@@ -8,15 +8,8 @@ Stats: 30% increased chance to find Perfect Essences / 30% chance for minions of
 
 Resonant Lattice is a Notable Atlas passive skill. 
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* Now grants "Essences found in your Maps have 30% increased chance to be Perfect Essences" and "30% chance for minions of Essence Monsters in your Maps to be Magic" (previously "Imprisoned Monsters in your Maps have 15% chance to have 2 additional Essences").{{Undocumented}}
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Endgame}}
+- 0.2.0: Now grants "Essences found in your Maps have 30% increased chance to be Perfect Essences" and "30% chance for minions of Essence Monsters in your Maps to be Magic" (previously "Imprisoned Monsters in your Maps have 15% chance to have 2 additional Essences").
+
+- 0.1.0: Introduced to the game.

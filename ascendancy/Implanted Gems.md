@@ -14,11 +14,7 @@ After allocating this skill, one of these skills can then be allocated:
 * Motoric Implants: +2 to Level of all Skills with a Dexterity requirement
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.2.0|
-* The Implanted Gems Ascendancy Passive Skill no longer provides +1 to level of all Skills. Instead, it now provides a choice between +2 to level of all Skills with a Strength requirement, +2 to level of all Skills with a Dexterity requirement, or +2 to level of all Skills with an Intelligence requirement.
-}}
-{{Version history table row|0.1.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.2.0: The Implanted Gems Ascendancy Passive Skill no longer provides +1 to level of all Skills. Instead, it now provides a choice between +2 to level of all Skills with a Strength requirement, +2 to level of all Skills with a Dexterity requirement, or +2 to level of all Skills with an Intelligence requirement.
+
+- 0.1.0: Introduced to the game.

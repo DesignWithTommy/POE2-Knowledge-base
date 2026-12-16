@@ -9,8 +9,5 @@ Stats: Grants Skill: Vivid Stampede / Gain a Vivid Wisp for every 10 metres you 
 Vivid Stampede is a notable Ascendancy passive skill for the Spirit Walker that grants the skill Vivid Stampede. The skill generates a Vivid Wisp after the user moves enough distance. On attack, the wisps turn into Spirit Stags that stampede forward, dealing area damage around itself with each leap and creating shocked ground at maximum distance.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
+
+- 0.5.0: Introduced to the game.

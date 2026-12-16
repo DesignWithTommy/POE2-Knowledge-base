@@ -9,8 +9,5 @@ Stats: 10% increased Spell Damage
 Spell Damage is a small passive skill that the player grants increased spell damage.
 
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.1.0|
-* Added to the game.
-}}
-{{Version history table end}}
+
+- 0.1.0: Added to the game.

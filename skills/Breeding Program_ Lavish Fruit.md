@@ -8,13 +8,6 @@ Stats: 100% increased chance to find Lavish Wombgifts
 
 Breeding Program: Lavish Fruit is a Breach Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.5.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Breach}}
-{{Navbox Endgame}}
+- 0.5.0: Introduced to the game.

@@ -8,16 +8,8 @@ Stats: 50% increased chance for Abysses in your Maps to spawn monsters loyal to 
 
 From Out of the Pit is an Abyss Atlas passive skill.
 
-## Mechanics
 ## Version history
-{{Version history table header}}
-{{Version history table row|0.4.0d|
-* Fixed a bug where the atlas passive nodes for increasing the chance of spawning monsters loyal to Amanamu and Ulaman boosted the other faction.
-}}
-{{Version history table row|0.4.0|
-* Introduced to the game.
-}}
-{{Version history table end}}
 
-{{Navbox Abyss}}
-{{Navbox Endgame}}
+- 0.4.0d: Fixed a bug where the atlas passive nodes for increasing the chance of spawning monsters loyal to Amanamu and Ulaman boosted the other faction.
+
+- 0.4.0: Introduced to the game.
